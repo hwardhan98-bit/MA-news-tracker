@@ -1,12 +1,28 @@
 {
- "updatedAt": "2026-12-05T13:57:38+00:00",
- "dealCount": 34119,
+ "updatedAt": "2026-12-06T14:07:00+00:00",
+ "dealCount": 34173,
  "sources": [
   "Google News RSS",
   "UK CMA",
   "SEC EDGAR"
  ],
  "deals": [
+  {
+   "acquirer": "Six B’Yachad MKs",
+   "target": "Eisenkot’s Yashar party",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-12-06",
+   "status": "Announced",
+   "dealType": "Merger",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "Six B’Yachad MKs to merge with Eisenkot’s Yashar party",
+   "sourceName": "JNS",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUE9VWl9UQk9wRU45TWVMOEhhemxCUW1STzVETWh5OGlrUVgxOHZFS1NrMG9MS1NEak9vcnpwZ3ZSV2M1cXNLa0ZnMHA3dHdKVFFEeEVXYUpiWEpSTlI5RTJHU2p0anRHUEdGMGRGSE4tVFVyOTZSRXZmTXZRQkxkTUVwNk82ZHV3Z25KcnQwWDYzVHc?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
   {
    "acquirer": "Bruce Allen",
    "target": "stake in WHL’s Vancouver Giants",
@@ -21,7 +37,7 @@
    "sourceName": "Vancouver Sun",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS0VBRXg1MWJkcnJaS2hSeTBxa2xSLWE3RTNfY1JFaU1yOEY3OEl3ejFrbTJpS3h2dEN5Qk80c0tFbGJnYk5Id19zLTJGUG90NmppWkx2U0xwVndtT1pfMnF5UnFlMV9kNWpyaHM2MXRET3BoVlNrTDhmaVZGUjNNSEROWlRQMDdOZHZmaWZKX0txbkZGVHFHY2xvbmNhYjhqLXJ6b0wtTEM?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Höganäs",
@@ -36,6 +52,54 @@
    "headline": "Höganäs completes acquisition of Indian iron powder manufacturer IMP",
    "sourceName": "Manufacturing Today India",
    "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5UEVGb0dCZ1hBLXFNdnk0emstWW41RUlIRVpjTzhxQmU0RzVTMnViNFhhWU83RldwcFZwOE9raWg0ZloybzVUTndKVld3Qkx3Ym9SaWUyamxHczZsMkwyMEtPb3FPQnVzekUtWWZRZzFnQUxkdFFENw?oc=5",
+   "feed": "Google News",
+   "alsoReported": 1
+  },
+  {
+   "acquirer": "Federal government",
+   "target": "Delaney Hall",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-12-05",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "Federal government agrees to buy Delaney Hall from GEO Group",
+   "sourceName": "Project Salt Box",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZWkJRRGRUQm9KQnU2VzI1eEsxcU9XY2VfVzhsVUtpTjNJVFZSTmRGU2lLeDRiZEhsOHRPZFlZQzZKZlJsTUYzWXdZY0FDN0p4cHRoSmMydWVhRklWLU9oeE5xdi1ITnpiOFF0aXhQRGphdE0?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "Capital One",
+   "target": "AI Travel Startup Outfit Labs: Scoop",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-12-05",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Technology & Software",
+   "region": "Unspecified",
+   "headline": "Capital One Acquired AI Travel Startup Outfit Labs: Scoop",
+   "sourceName": "Skift",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc2ZheHlzUUtTUERDazZSLUdBdS1zUjV2OUZFZ0t3X01rNWtDTlUtY3ZVdVdEc1VUNXhjOUpGTnd5RUQxbHM5SGRELUlKVDdOLVZWQkpTTy1zQm10cklCaHczWWtSREo1Z1RNbU1nN24xc2ZVOHB0OVEzNVZIMHc5dkxpYjVGVnctLS1qUnYxYw?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "Lee Equity-backed Axis Insurance",
+   "target": "Treasures Insurance Edmonton",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-12-05",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Insurance",
+   "region": "Unspecified",
+   "headline": "Lee Equity-backed Axis Insurance acquires Treasures Insurance Edmonton",
+   "sourceName": "PEI Private Equity",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMUlwZkIwZ2dYak1wLU1LNG92TU13czlQNHE3ZDhoc3FqTGRmeUN1QmE5QndkTnFOZVZQZHIxZjMzTkJZMGIxd2liSm5EVUR5MkVyMTJMMXRjcXFmTkNBVnBUam93X3RyMWF3VGxfak0xRGZ5NWtSbDIyVTJhQklsV3hfNVlkSDUzMFYwamJ3OWtHYUFyVE1DcEhCellyZWhta0Ewc3BpMG1QM1A5WS1ReTc2NFhVeGc?oc=5",
    "feed": "Google News",
    "alsoReported": 0
   },
@@ -197,7 +261,7 @@
    "sourceName": "Yahoo Finance",
    "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR0tEZENrNlZRV0JIQklqNG9VSVVWa1NJWW1YUnBNNnVsZjZkcHowY3RHNEFxQnFBRnZ5QnhrV090OTdaY1EtQW4tbEhCNkZHcjFXOG50S2hnNTViMXN3eTFfN3hnNXQ0NUROQkVzMWdBajVVeVd6N2RTb2xKRnpycldsVG55LTBNYjZhWGNsRGE0U0phS01KWmJHNUU?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "China: CVC",
@@ -213,7 +277,7 @@
    "sourceName": "Investors in Healthcare",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUjEzeUJEUDdTeXd3MElMLVlmbXlHdUY1VnR4d2JELXFVTXE0MjZFQmlVS1ZyQ3B0aWhpN0U1dnRad040OEZCR3RQUTRMZjdLRXpTbDVwZEU5aUhOLXBxUHBYdGFJVUlRbVdlbzkzMjNVYnluaEktMlJGN1hISUgweWFDMXpvN1pJRUNiRnVudEZHQ3p3d3ZHWmREMWJCMm5Qd0xVZDRHMk9xZVZwQnpEZmxDYlFKWXFvdG1pUURCb0V1RjYtcUE4R1BFcUYzTUVxVTU4?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Valtes",
@@ -229,7 +293,7 @@
    "sourceName": "Tokyo Brief",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRXN3VXBVaUlNb1VJT09ydVVBcmNDTjVzLUduY3FJa2tadmlpNWc4NGtJRm5kc0J6MEhqRnJya3oxaXZkNDdJbFIxSUc4dDMwVUluZkF1UW9CSGI5TThEVGVDTno2aDJPYzlyY2FmZ2dhM3pXZzd0SlJHNlZEVjFJRm1n?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "F5 (FFIV)",
@@ -261,7 +325,7 @@
    "sourceName": "Williamsburg Yorktown Daily",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV0ZDcURLOXltOHF2c2dNRklPQnpvMnZhZ2c5eFo4cVN4b0UyaXNoamNKNjRNbG1Cb0t2cU05bmJ6RzItbUhqaTl2UTVsTGdudEZLTTUxM0puZlF6WFBlR2tNTHk1THA5aDNEc3pjUWMydTFpZmpaMHlfUVVxVHhLU19nUWlSaEVxOUF2cEE3WlI0SzgzZ2syaHNuZlRFU0NDMktQNmpibkR1ZWc?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Enterprise",
@@ -277,7 +341,7 @@
    "sourceName": "Business Travel Executive",
    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaVFFLWc0LTVPQXJlMkdNVnZwWjZKSjZhNlhtcmMyS09uTjg1UVVsaXZHeUI4WTJNS1Q0bHBPUlI5S2VlSWs0dlpTTnB3SmU0SzlocGNkdmtNeEZfREM3OFQzd2lkem4yWWNwb1BkZGtuTF92WG1XYXdUUU03SzZ6SU1adlUwSUpBc25DU2FIU0M2VG5VbDJndWkwSmN0NGZIUEVCdUgzRDJubVlnOW9fdEQyOXJWSEItUlM3cldR?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "FCP",
@@ -293,7 +357,7 @@
    "sourceName": "MultifamilyBiz",
    "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXhkTlQ4SzZNY0Y0cjVFQy1xYXo0WHlLdFFnSTYwdDZzSi1hUGdIR2Y4S3Y4ZUtvLVd3cnJpQVI3WW1meVFYZkhXeEFjbi1OaVlCZnV6MTFrakY5WG1iNlZLSHBiZm1vemo5Rnd4NG85VXZHVy1YaEZlMnlva0gxRGhKNnZaMXgta0RvakNuMEFUQ01xdG42MFRNUQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Pac-Dent",
@@ -309,7 +373,7 @@
    "sourceName": "Dentistry Today",
    "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMEpEQXN3RGFRZWQ4TjRtQzExZG43YVU0a2g4T3Y4czlTc0VILUhPQUtld0ZZTHJOdU5mM3MyTzNNbmdWU2tHak43Y1l2ejdiMThkSGs3OU9BcWlWcnkzSzM5bEdrdVJSdnRPbEJrNXpkemVVSmEtclVKSDZqYWIwSUFpQXVXUQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Clariant",
@@ -325,7 +389,7 @@
    "sourceName": "Manufacturing Today",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFg4MmNBVzhvUFhDSlBsemRuRlk1LW0xODJIU1BFMnlwV0tGaUpGV3N4UDJ0Y25nSHhVcFNqRDZLNWNvVVV0UWE4Y3NtcjhmdW1Nd25FWERTOEg4dUlVakZvM0pXWXQxSjM2SnpFUzdlaVJaTDY3SmZGZGNjYmo5Sl95Q3pwdEFoM3pNNTVXMTdYOEFfVnAzSXptZThZOXhxUHc?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "BYRG signs LOI",
@@ -341,7 +405,7 @@
    "sourceName": "Investing.com Canada",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOM1dBQTdXd1NpLWlxTlB4M0s1ZlI3a3FDMHJrMXhFSkFuTUgyQjM1NzFWS1ZXNDdQUWxSRGItbnE0VV9GZF8wSlh0eDZDLWdmaFNweWF6YWtJTDNJZFktMWZ6SXFRRlVwS2h2eTViNkJaS0VaUjlrR3JIRUJKdllueGdiRExRZFAtVXA5SmRhR1EwYzM1NkpLTlFOd2JxTTRiZy1lZFp4VXFjbENyTzd3MHNsZHdsNlpsWUVtUjVNNGI?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Private equity firm",
@@ -373,7 +437,7 @@
    "sourceName": "IPE Real Assets",
    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaGtadWJyaXVZSVk3ekxFdGFQSnY5MWdEaFROWkdkYTZkWmNxOFRFVktJbzlhaU5SVm1aZm9WUE5ra3ZVOE55N0k4U1hCOEFPaXRWUHluTTNoN3d6amViempObU5pTzFxYnB0UjhJZEoyM19wRVNwTGNBNUFTNmNDZDJZYkpPcjE0SFowMVRnRklDMUpQLXRjaFNGWnVxdlN3VXJ5MkZHNmVJVFBJTGZBWktUbEZxdjQ0NFFEcQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Open Pine Capital",
@@ -389,7 +453,7 @@
    "sourceName": "Pulse 2.0",
    "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObzBseXh1ZEZ0X3Y2T1JLbUpfRUFuakJjcGE0TEFXRndQTnY1b0hLeWJyOVk4bmR3c2dsUDlIdlA3OWNhYWpUOVl3c1RGc1h0SWxyMWdPNC1aQVdneGppeDV0dlZfNjVuS1NmVGF2NXVBLVlsOE5vb0h6cmZXODdnUXpGank?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Clifford Chance spin-off Redcliffe Partners",
@@ -405,7 +469,7 @@
    "sourceName": "The Lawyer",
    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNVJrREU2eU90Um85UmQwdnU3WDdOR01HX2VzWktWQUdFeDhLX3FXR0t0VGRLV1FPcTAxRXgwQmxHUTdBaW13SmwwS000UDFKVU1rRXduTjFhQzR3TE5rbnQ2Z3RrQmV0YzdJQnFtVEw3NWlOX2NZcjhSRkNfX2VGdTBRbXZCVFRFT29uY1QtRm5Jdm92aDJ5RVg0Q1pCZDZN?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Zetwerk",
@@ -437,7 +501,7 @@
    "sourceName": "BW Disrupt",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSzJpa3JSVndwendmZmRoYUtqdk9vMDBaaGxoc2xnVkhHdFo5SW5pWFVsa0pZd3V0RzZWMjlsX3VEZ3hJbmNUeFdha1pBdm9VZ0tnR3lYRXV5dFE1NU5NVFZLVDN3d3AxN1hNdVpFUElDVnNpOHdnemhMZXAybEw4Znk0R3A2MXJ0TTVjbDNWdFZJSWJkT3hBNE50d3pSZEhqTkpNM1lMV0xNY1k?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Zetwerk",
@@ -453,7 +517,7 @@
    "sourceName": "Business Standard",
    "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZnVQX3FUWDYzbzI5eEgwVFgtQlFyTnVaWFVrNFMyMHo2QmFIeFR4NzNuWUVYTGhnb3FQd2UzT19fSDNkLUtBbWtfaDBxdmJ6V2ZDR0NsSVg0aU51RVRHRl8yaW5JdEpnUXZ6N19LUEtzenMyeEJmMGVqMlRhQTRNajc4LTVlSGdFX242dlg2S0xQOXphX1RaLTZuakJvXy02N0F6WnEtOHlRdk5maWF5WDlNdGxpeUM3ZnBab1V3Ykp5bVZIaGhaTDdUWmnSAdIBQVVfeXFMTTMwTXR2M1FmejRjTDdfSC1oUE9uZ2x3SWNEWHNRTTBRUERWbktTUlVyWVlidlQwWDdrd1dTQndVaDNyLVNudzYyM09DUy1HQWNGLXhDTndaSm5xWDBDQnFYNkVFMnJlTUZ3VWRiLW9fNWRobGgydkoxZFBXQUlnaXJqZDhQd3h0NXlWQ3RmemVHakc2UnZSWUJkLVdqV2RkMEJZM00xQXdWdjJiY0JDRU1HLXlHMHlBQTNtV2loSEVGWV83Z2FrZXZiRkZUWlZUTzR3?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 3
   },
   {
    "acquirer": "ITC in final talks",
@@ -485,7 +549,7 @@
    "sourceName": "International Mining",
    "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45NG8zaVV4czJRZ0VvOUprOV8tb3hYMUUzZ3NDVjQxdW82NUtmTVhOSkFaYmVjY2NIZ0JDbUdIZnpHcnU1d3lpQnFpWGhFaDlDWjg0MG9rRVpFd01iUTBDT29CNDhqT3QwTXl6SF9DQXJGX2VGZ0E?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Authentic Brands Group in exclusive talks",
@@ -517,7 +581,7 @@
    "sourceName": "TradingView",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcDdRWWpxQTFpT2c2WkM2blBTNmNFRUdyOUwwTTJRZHhWMmxFM0lObGpVWm9lUW03aEpXQ2VsdU9RMVU3eXhSQ2lzdXg3TGF0SmYzMmNENXJqY0VfSW9KbFA3NG04RXB5TktSMnAtektqb2U5LVlmYnlZblRyOVZ6REs1WE1Dc3FXWnNySmZXc21tVHlxQ0Y0N3gzWGIzdWNfdjRYRXp3Nzc0UmZJNnBvM1RyU2pkT1l4NmsxSHVNVVR5Q21TWTE5a1VRbEQzZ25ZMVMzMy1jcmxOQQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Yimutian",
@@ -533,7 +597,7 @@
    "sourceName": "TradingView",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNa1kyQjNWVGdSbk9oWGg1MmpIQXJiRFU3bTA2MkdDRzFvbF8tWWI1ZEd4MWJvZ1Z2d3h6U3FzY2tSMEk0WjRZUXRET2JucHVubFM2WkYwbk1IUTVrZWV2REN0bXo3NnpaQjJzemRaUW92amZOX09na0w3T25tb1VjcVZ3a0pHUTE3UlpMZDVxeEpHY0tZMDNvbUxvRjF0LWl6VUpfbUJpeEVBQ25mSEl1OTFtb1paQzJEQ0JCcXdIeTlFbVN1RE5qQjY4SWx0bmlqYzI3dlNIVTRmbnZONWUxcmNzYmVxVmUyTXRWX0pJMnZDaHpsM24tWndSclc?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Optex",
@@ -549,7 +613,7 @@
    "sourceName": "Tokyo Brief",
    "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2JBazR3c0xmREZMVE1QSnctZmVUR3dRTmNxYk5RX3poX2pNeVd6bnRSYWl6VjFXbkYyMVJpNmVvMG1VY2F0dVBHaU1VdlA3S09YX1Bpbl93amhIc1ZNa2x1TnZRVHlEN1phWXZna3YwbW92TVpQX0FyaHdRbFExdXh2YWVEZzg?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Petronas",
@@ -565,7 +629,7 @@
    "sourceName": "Baird Maritime",
    "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMElYWC1tUkVBMVNlejJoQ3JnRnhlVmdMbmljbWxPYVphNWpWLTNfbmhiMXJPVGFqb0FHd2dHSFhwNzQ5R0M5RkNjTlFmZGVoZ3FaQ1BSNFNqa0J5V1l0R0ptS1ZyV2d0czZoYmxxMzk2TU4yYXRtMUJTQWY1SzFLNWYzeUNsOEpWWnRyLXZB0gGbAUFVX3lxTE8yUHVPc0szeWFFZGI1b3djOGIyUnBMaWpBeEU0SEF5OEpFMUJUZkRzUUtNTUZMZkdxSnhlTnVOVWp3X3Jfb1NaMHRPaVpCREVEVXBWeVpNdWFrdXZnSkhJMmhPd2FDN3o0OEpGSHpQUzRPaDRpUnJKZ0Jnb3hWSnktQjJMVWdaYmt2YjBRZktYeGFSbmw1V2kwWG5V?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Sweden's Hoganas",
@@ -581,7 +645,7 @@
    "sourceName": "ET Manufacturing",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMmY0WEhJTjVmZ2dxb1JLM3REQnJWSlhwSVRlVnUtX2hDSnJiWU15bFdrMTM0bExtd1hpcXNzUHVSMDA0Sk5Ednlqc0lfRGhoSEx5bFBQd1JIRXY1QXM5Rk1pVnk0NWI2UGFHcmxNREtuT0dONTJtQ3dkZ3BBYmtTRk9uYkVXa0NlRndZdWlnT0gyQW1CalFSRkc3eUg2VW1VeUJKSmlJTFRQVTc1cjZEc3lTWkJZVlhLaFVUUEE2eC02TFRyaTdBeUtkandadndsWjd4T3E1OEpFYXJQRUZOby1KTHZLTDhJdXdZR2tqY3VPaXFH0gH6AUFVX3lxTE5LTnI5WHVScFg2eUR1VDZfRzFSZ1R5Z0tlb3pkM1ozR29QTzlJb3Jrd3NCbFF3V1BZMk54RGg4THZhYXAyNFlWVmE0YVRBVDUxVDBLdmJnMzlzcVFFSF9tQkp4enc2NnprMlFVU0RJZDhyeUpCWHp2SHpRVEdPb2dHOHViTkpRMEh3eEN4MmVhVVA3M1VxeWd4aHRSRWYxQzZrMUtQMTlEZ1VyZ0dPSkRvdTZaSHAzd00wTjZ4eHA5RlhGMFJLM2FTRzdkdGZpekxlZnlDd2NDejNHcDcxUlRqdmoyZFdOZHV0OVBQMGU2Q1JSR3RSZjZ3c3c?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Höganäs",
@@ -592,12 +656,12 @@
    "status": "Completed",
    "dealType": "Acquisition",
    "industry": "Other",
-   "region": "Unspecified",
+   "region": "India",
    "headline": "Höganäs Completes Acquisition of IMP",
    "sourceName": "Machine Maker",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sWlBXdTUyWWd4M09lRDJGVzdHLWFBSlB5eUlpUEcxYlVSM2ROalZSZkxLcllNenZId3padzZQU1E5VGlZVVRpV0Fmazh1UW9GbEN3WXQ2MzhaSVl2eUxaUDEwQ3lnTVk1VERudWpxQW0yQldMQTBUSVNn?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Eternal",
@@ -613,7 +677,7 @@
    "sourceName": "Exchange4Media",
    "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcnQ0eXNIZGlNY082dHVNMGpBM2Z1S3lxQy1HQlFqVzl2eUZLM1Q1aC1SMEswZ053VmVFVFJfQ1R3bFJXaFRGb1QzTk13LWVmVG9CcGg3eXkwOVY4eTNFOTY1NXFHQVlrdm1wcW1sdDhKbVBCTnFhWmVYTHJZUVlzVVota0twTWtyR0JHcW9YYXFBbkFKTXFBdnQ4U0c5NEo2R1BwNWVzdw?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Highvern",
@@ -629,7 +693,7 @@
    "sourceName": "Channel Eye",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd0ZJNVpGV25Nc1lWOHhXSjh6MUdYQTRTaGhSZTZGaDRPUWp2REwzaTk3UDJ4RVZMdGpJakhBM1ZWN2tDTVJ1REpmZ19lUGo2UUlkaTd5N2dqT0dOS29LNTNfQjZFQ0g3WHlsTkx3VTFFTTR6SEw1dnZBNWJiTTB2YjF6ejZNUGJfYXVB?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Eternal",
@@ -661,7 +725,7 @@
    "sourceName": "BigGo Finance",
    "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CZDRWRVlzZ1BaM2lIOUFNaFRtRGlEcEVUZkhJamFkUEFjSFc4WThFem1FWlp2TFJERm04b2luMDdseWVFZjNMNzRNSTBuc0pUR2I0UjFFYm5sWjhNcndEUlVKMkpNUjdxRkdVSXhtbldMejNDQUE?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "OmniVision",
@@ -677,7 +741,7 @@
    "sourceName": "BigGo Finance",
    "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MazBsbE9rUGNiSld3bm4wTTQ1aHJXbjRfZXZZb3dqTHlsdHJDQ04wYjN1alk4czlNakliZFBSTWN4LUZiSlM4MHB1blJfUU5YQWEyVXdBR2QyaW1CWC1vQVVlXzJ2d0NDeWlSMjc4X0tHWExIdGc?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Zetwerk",
@@ -693,7 +757,7 @@
    "sourceName": "Energetica India Magazine",
    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQanE2NHVhUFhKV1Y0LVJjaU9ZQ0xJenZRNXhWZVhUc0oxd0hsVmlnOHRncGZYU3h4ckJWczdKbG1Jd2ZyZ1A0Q3BwODdIODRGUmhidlMzVzZ4aW9Pb0VtZlE3RmdxRWRacnRteVBZWDdDYWxXRDVvMmJ0YlZyMFJrSnRoc05QMDlZd24xUHlVU0RMWW1VQUp5aVhvVHdxWlNKanpfTXBXUmpTOFFoaVlr?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 2
   },
   {
    "acquirer": "Suvidhaa Infoserve promoter",
@@ -709,7 +773,7 @@
    "sourceName": "scanx.trade",
    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMTlWRzlRSU5kMVlmaUE4eE56ekswSDlVdUtac25uYVBOd0U2eC1XYW9uR2IzejUwN0JDd09paGQ0QWs5RFNZYUo1bkY1bkFHd1otenBRc0VrUDBLdGg2bUlGZDJYVTNPUThXVXNGLS0wcFFtVXU3NEkxdmJfNGFMdjY0MEZybm1KTnVJbnZTREdRUXV5UlByWFV1V0l1M3B2ZGV1UzZHUmhHdjc3MUp4ZkhHQUd4V0plUWNBQ2EwMA?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Zetwerk",
@@ -725,7 +789,7 @@
    "sourceName": "Deccan Herald",
    "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV0JKRXpueUlGYXZ1UkQwd1NDcXVPak8tcEFNa0ZCREpyZGt6ZWszNm50RWt0em9Cd0ZOMjhENkRiS2xrcnBxb2czdXo1aThlXzlmbU9FVTBvVHgtRmpiU3RJOFVBdXJabjJxNi0yYm1mbHhrV25XbEJUVlJ6QkRDQkVxblBRYnJ2b2xLQVdQVDdhUC1WNkczZzloM0dZdFR6WElETHFnNVlVRGotdk1IWWZ0TTRBRmtkYlhMY3dwbncwZUdPa1JsdE1WU05ZUQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Zetwerk",
@@ -741,7 +805,7 @@
    "sourceName": "Indian Startup News",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONGYtYXNfT0wyMlNlczN1R3Jib1h6RUxQZmhoMUltMldCU0xsUFJxeENEMXJhSEpmRHdINXZBWExlckYyOUswUTR1X0w2S2VPaHVyeUpwd1I3YTBmc3RlaTVVQjFUSGFoZjh2Q3Jlc3A4OGhqRFhvODVCWWN0QXB2YndkUFZiR1BwM1FFalZySHhPbURseWg1UnhXaE01SDFvWmJDdVg5d1dSbjJqVFFvYVVTc2U0Q2dDZWQzUjN4Y2V4Nlo2WFBpM1lhY296eHNvbmlJ0gHTAUFVX3lxTE40Zi1hc19PTDIyU2VzM3VHcmJvWHpFTFBmaGgxSW0yV0JTTGxQUnF4Q0QxcmFISmZEd0g1dkFYTGVyRjI5SzBRNHVfTDZLZU9odXJ5SnB3UjdhMGZzdGVpNVVCMVRIYWhmOHZDcmVzcDg4aGpEWG84NUJZY3RBcHZid2RQVmJHUHAzUUVqVnJIeE9tRGx5aDVSeFdoTTVIMW9aYkN1WDl3V1JuMmpUUW9hVVNzZTRDZ0NlZDNSM3hjZXg2WjZYUGkzWWFjb3p4c29uaUk?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 2
   },
   {
    "acquirer": "Premji Invest-backed Emversity",
@@ -773,7 +837,7 @@
    "sourceName": "Business Review",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQ0Nydjd0TEZrX3I2UHRMYjRwUTVFcngycVgwM2dETUJwUG9LVXA4VDlzbVVrZmxHTVRidHg1UURzaUdRbENLQzZXYmg4TXBmUXN6T0NmZTY2ZEs0RTJ6UGd1SUFBN29TV2IzekczTVUwc0x6S3d4SVQxYW1oVFZYYko1WThsczFnZGZBUDYxeVItVWVpYTBtTTVTSG9rN2RhNXB0b2VUOHJTOVFSRjlPV3Utc2Vya191ZmlPSGxKR1QxemZVckhidHFscDFvTmxTRE80WElSYlpaQUk?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Strabag",
@@ -789,7 +853,7 @@
    "sourceName": "Romania Insider",
    "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMWJYdkhMNTJ6WU1HV0FHQVQ1dVdwVjJ1ZlZFNGxBeTZ6dTdqWnhqLVhmTkJoUVNRTlNtdzdxM0ZZX1FEVFBmNFg3QnplNGxPck9kQTdxMkJaQW9VbHV2Q05NZFVTWm03VDdtWEpZZDRmc0NvUzNzdnNhT3REVGxHQWhTc0pMMzB2alVGblAwZUhqM0ZUQlVlY2pWOG1EYkt1ZFQwSw?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "OKEA",
@@ -804,6 +868,102 @@
    "headline": "OKEA to buy Lime's Brage and Bestla stakes for $190 million",
    "sourceName": "World Oil",
    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRTVqNmlkeHBvVVdjak5hZUIxYklkdm1pdGtPOW9XMTBkMkU0TkVhYlc5UnR0aDNzd0VCRzk3MkppdW9EOHU0Ym5EaUlLeUUwclFJSFhIYTktaVFuYnpPU2EtNkRHSml2cDBVcV9HNC1hYTVsMWk5WnhxWGlRRkRZTVpkMzRYMDJKcE1kNTBXbEItakU5eThMZkQ3a0tISEVZ?oc=5",
+   "feed": "Google News",
+   "alsoReported": 1
+  },
+  {
+   "acquirer": "F5",
+   "target": "AI agent security specialist Zenity",
+   "dealValue": "$700M",
+   "valueUsdM": 700.0,
+   "announcedDate": "2026-12-04",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Technology & Software",
+   "region": "Unspecified",
+   "headline": "F5 to acquire AI agent security specialist Zenity for $700M",
+   "sourceName": "SiliconANGLE",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOek1FWUlzV3JrRFRDNzB3UVBsY1JKeU1SSWhxQ1pmZ0ZjVTM4VjNGODBxa1BVUVRKMXRfN1czU2t0UXRrS1NzQzhrTmc4eXNSUHdlbk11N25kdnM1OUFoLUxib2htQkxYclUyZW9yWE1jZDJUNE5DcXBYbXRHeGFfSTZOd19pdk03TzVfU05Wd3JxMUd1WWs0czJhdw?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "F5 (FFIV)",
+   "target": "AI agent security firm Zenity",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-12-04",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Technology & Software",
+   "region": "Unspecified",
+   "headline": "F5 (FFIV) agrees to buy AI agent security firm Zenity",
+   "sourceName": "Mugglehead Investment Magazine",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wWjhKX3pmZHJ1MHkwVVRnbzZLZkM0cmRiQXliZTF5d2NiU1YyWFB4V2xLN0k3dVM5M2tadGcybkZuekpnQmFqRW5scnJDR2s3OVVreXBMTmF4dEpxQ0RFSUl0b2ZBYXRnTkJxYkRSakpONy1vcFdLTTZfMkE?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "Valero",
+   "target": "LyondellBasell’s Former Houston Refinery",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-12-04",
+   "status": "Completed",
+   "dealType": "Acquisition",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "Valero Completes Acquisition of LyondellBasell’s Former Houston Refinery - citybiz",
+   "sourceName": "citybiz",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN1kxWDZVc0xfWll5d2xLU1g0S0ZTWmxvOXJSc09iSHpZZE00eXdHMnUwczNIQmJiTnJzNDBkRk40bXQ1MndTQ0hma1BEOEozY2MyMzNPdFBWV0dDb0dkNXZ6NmlUdnlrcDRVc1NlOTNmbGJiYmtfQXZpMFZSV01NLXJsUDRSTm83dGtoYTRFdWdCYTNwSzFvNmQ3R2tkYnhmVGxCVkZ5Q1hfVWR2Q2RV?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "Private equity firm",
+   "target": "stake in Australian agency",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-12-04",
+   "status": "Announced",
+   "dealType": "Majority stake",
+   "industry": "Other",
+   "region": "Asia-Pacific",
+   "headline": "Private equity firm buys stake in Australian agency",
+   "sourceName": "Business Insurance",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdzRMdmdsd0l1TUhTUTF4VGpIVVFkSVhiX0tZaklnQm8wN1FRZi1iWmpfYXRERzRheWFUZEFZTmhaTU1ic3pKQ2VCeS11ZGJJNlZlajV2b2thNng3aVVtMnhCX3NJZFBickpMSHhTcGlRdVM1TnN1ZklrQ3dCa2x3RUlWVEpJTC1SNnZsdGx5OA?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "MatHolding",
+   "target": "70% of Netafim",
+   "dealValue": "$1.2B",
+   "valueUsdM": 1200.0,
+   "announcedDate": "2026-12-04",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "MatHolding agrees to buy 70% of Netafim from Orbia for $1.2B",
+   "sourceName": "StreetInsider",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLWlzOGdFRlpNRFVLR1J1NE9RNkxCVjNQeFhUa3NLdkhyQzFUVEU5VV84YzhVVkpTcWtLcGFxUElwTmxuWXlDLWpROWJEVXRXSFlxZzFEVWpxSlV5UVBqQ05FQnpuaXBrODRQakt1QUc3d0VrLUVKNl9mTkh1UF9JT2pVZ1dmNzV4b0FmVTFjcjJwUFh3TE5SdTFYV3ZrbVoxWnM1RTVhNS1vRlBHTmNwelBxY2UzeW9zSW5ZMTFZc1c?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "Sustainable Energy First",
+   "target": "Blackpool renewables advisory Trident Utilities",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-12-04",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Energy & Utilities",
+   "region": "Unspecified",
+   "headline": "Sustainable Energy First acquires Blackpool renewables advisory Trident Utilities",
+   "sourceName": "Consultancy.uk",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeFVyVi1tSUNKTmRwQ25TS1ljNUJBUXFxOU9POFhlNGY3RDF4SXNpeWU0Ym1HbG1EdnhQQkhMVkRaQzV0bXFQUEpFX2dKd3NPazlCeWc3OGw2bTcxdTFnSF9WVXFidjFBaVhVNHNVZUdOZE9BLVUtS0RXVms2VG43LXVVU3Vzb21QZjhSM3FNRkZWUU9yY1VqNDZORW84dUlOa3BuN05lLXNCREZMcXdic0JvR2JTc01HekFr0gHAAUFVX3lxTE16RFFPclViUUpJYXVVNlNBN1FHdDhhQl9NR21TUFlFS0gxUkdfVHBGN0ZaQm9RbFM4bU1iMS1YVVdRMlRieXZCNlNXaFJIZ1NNZ1J3U21BZE9JS3pfTnQ3Rm1TT2Z0dkZYQURNbUQ5eGRFRGFXajhUZW9aX2NOX2JSem8tM2pFLWFDcmFhNlpRMl8xbi1pdXByVUJyaXBLcjBJYWpGc19yMFBxZjI0cFlIYXIzN3U3V1l0U1JUZC1qNA?oc=5",
    "feed": "Google News",
    "alsoReported": 0
   },
@@ -885,7 +1045,7 @@
    "sourceName": "scanx.trade",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUW45aURheGI5eHlxclZLb0xwSVIwenFDREVfbnZULWZYZlE2akhfZXU0am5ibnloaGl2aXRxdmpobFdfUlpRQnhXek0xTEFLd3dFclVldkZHNGpfYWUzc0pFQjY0QjNjWGtpMnNocThETGw4NHhLcG1Wc3cwQWQ2akJ0Y3NValBpZ3htY3ozWlVJdjRhOHpELWI4aC13LWV0QnhzbEVGMkR2VzJmdC1JeUNMMUE4ZXdGT00w?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 3
   },
   {
    "acquirer": "PhysicsWallah",
@@ -949,7 +1109,7 @@
    "sourceName": "Business Insurance",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbU5nc3VzVVBHOTBpR0llMlFlcHZNNUtCTjk5bVNJdVFKZzFtNTJMY3lXQXM3VGVqQUd4RGFqcnQzWHBpYnFEWTJheGFreGh4bzROaDBZVUVqZVBJcU9uLVF0UHo3LTU0SXVuSFVQdnF1UEtpb3RlT0U4a216bDRWMUJ3?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Chiron",
@@ -965,7 +1125,7 @@
    "sourceName": "Seniors Housing Business",
    "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbGI2WmRXTHVnUlZpcXEtMWdqbmI0QUhBVkhJOWRZNF9qQnJmY2VCYURUQW5haHlZdUVEYVJ1YXBMaXkzbHE0Vmt1TVUwcXhuQi0tbXhvalBlWHR4UmF2TVgzUDVEM3M4Ykx6el9MYXg3ckU0eFlRMUhWa1c3RkFWOWxtenNaNXBUMTN0RnU2Y3dnZw?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Food City",
@@ -1023,13 +1183,13 @@
    "announcedDate": "2026-12-03",
    "status": "Announced",
    "dealType": "Acquisition",
-   "industry": "Other",
+   "industry": "Semiconductors",
    "region": "Unspecified",
    "headline": "STMicroelectronics N.V. to Acquire PICadvanced by End 2026",
    "sourceName": "Nasdaq",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaTBocWJDcTAtalFXVmM1bDN0bnBpa201Z1RUZ0lmX1h2ZHNrUDZtWTB5QmJ1eWR2cENfbWh5X08ybWtEenR6Y2F3eGpoYjFMUno5aV8xeVVfYTM3bVVac25vVVhvaXRFSmR2Y0luemgxZVNLYmFpYmx3RnFaV2JHRlVnOWhFQ0hfSHc?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 2
   },
   {
    "acquirer": "Hongli Group",
@@ -1093,7 +1253,7 @@
    "sourceName": "CPA Practice Advisor",
    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZm1MV0hfMlpueHk1X0JRcW9HSnF0Zlh0MGN4M1BHWXEtdVZXQlNZVEJyRHozc2RsT1AzUkgyWWNaMEdRWjM2WWpUVHI5cUhNRkhFUmdJaDFYRWFOVWNJTTVkaXlnTFY4UUExWWZPTWhnTURDWjk2bnlsTnluZFY2RGdrVjd4QVVqRWlfVFVzdU1yRk1kYm9ncVdiZFZtSVUtZ1BHSWYyMEdmR2lmMkR5WWNvQWpKM2lXaERRLXdR?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 3
   },
   {
    "acquirer": "Truckee set",
@@ -1157,7 +1317,7 @@
    "sourceName": "IPE Real Assets",
    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNajNQaW81UFF2WVRfR3piUmxMMlo5bEdqM0lZMTZlMG9nYlVraXU2U3NDT21LanBpR2twQTNtOUI4emEzRDFvWnFpWkdjTFVVQlktSnhPTUV0Z3RNTDhPemtXYmkxcGw4TjhtejBHTVVXOHNqSUg2WW9SNVpzbTdkTEc4U3lxZGlMX2dtNjhQYUlMWG9xWFRLaExsSnFzQ2g5X1M4UV90MHNyMjdudnI4?oc=5",
    "feed": "Google News",
-   "alsoReported": 5
+   "alsoReported": 4
   },
   {
    "acquirer": "South Bend Schools respond to request",
@@ -1221,7 +1381,7 @@
    "sourceName": "BeautyMatter",
    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZFJFZEJ2b2I5bWo3RFZaU1M0ZVJYVDVfVHVKOFpvRmlhbE0tdERZdkdUZzlSeW5QSnFJQ1BVWjJYbDdUYU53QS0yZ3BQU1d3T01TdU8tdnRBWDUyWkhmczBnUDFVT3pwNkZMelJReGtUbW83eExMX1dxU2FFNFV2VjkxZklwUjRWX1c2Z1lldjU2cENt?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Madison Dearborn Partners-Backed OMNI",
@@ -1301,7 +1461,7 @@
    "sourceName": "citybiz",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTWtLYUo5VHhoV3hCREYxQ0swcDNWT1ZQVlJsWC14YjU4VVZxbW1pa292U3lWdW0tQV9OTDlFZ2MxdUtZUmdQbzFYRC1CNkRwR0VTVWJaWFBOdjltaGppTy1aOHNQTWlmNW1neE5adHlNTnk4OUxFNjA5NENyejNTb050aDRRSTZUNkpaVnVWMENOWFQzVDMwb3pEaXJLcTNkNFE?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 1
   },
   {
    "acquirer": "Hasbro’s Wizards of the Coast",
@@ -1333,7 +1493,7 @@
    "sourceName": "citybiz",
    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSkNYSDlqNW9qV2JpekZBZ3BnUUJETDF4bVJTbm02MGpDSTFSR3paVTBBLUtheHhkNVRIejlnY2s3MElvLVRCbEVXaXFZM05DWVAzeTlZb2dkNkRvVUZ0ekNnMHpHQkZVdmliSmY1TnFiVEdSend2cWxCY09ZNW0xNWFrWU9pMlRrd181d1djNnEzNExwemg1dGJleGRfUnNkVVA4dlB3TWNlSnJkZFNQYkcxdkpOZnM?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Interlink Electronics",
@@ -1445,7 +1605,7 @@
    "sourceName": "Telecompaper",
    "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ19yNklxYlVvYW92ME0yamg4NHY3ZFNXYVNfcWRjQUltYmpmVFl1ZlpScmNjNFMzZ0hJX1NYZTRnbVFZaWU4WWU4S1N5V3Fsc1JSenhOMElLNVU4dzVaNzQ1LW42ZHpuYjFVUTdzdldTY3hONUxLRDIyeEVSbmc3aw?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Thunes",
@@ -1477,7 +1637,7 @@
    "sourceName": "Shanghai Metals Market",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaE1sSE9nSzdEOWt5MVIyWnRKLUprcFpxU3cxSU9NdS1UOUhXQkhjQkFtUURUTWhwYUdjWmhLbDlvUFR3N2tSN1A0WnhvVlFnWDRSV1FLRmFFZ3dDUlJfdGo1LURRTUZVMURCVGJJSHpXLXFHQjhxb0VRVjlPMW5YX3JMOFZXRVIzVWNJRVJ6Vm8zMXBqaHRBT2JVa2xnbHRPczhxaVlucTc5d2hCWUphY3Z5eW52czlOMmpEWTNVME40SF9VUDFodEhrUzVhM3lVT0JzQ2ZJc1BxXy1vUENGVURxcjB2T1BXVFRzN0hNNFhxdF9t?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "US insurance firm",
@@ -1589,7 +1749,7 @@
    "sourceName": "WSJ",
    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ0pTbnFVamxNVTBoUUhRVWxPeGloZVFsNzJFWmdkeXplajVHdkpWMG1zM0hPR2Y5RWMxUU9YaUpZMUcxNzJiUHh4V21hZFZ0Zm85NXR6Z3M1THhXV01kMnpCNi1HZ2NWQlhsSy1ZMzgwdGwyUE1YZlFWclcwZi1wRFN4NUtvTDkzRmxOLWtGaVJNN090QTVmTWh2blRyZ2RMRDd5bzJPeEdKNHlSc1RPY296Q04?oc=5",
    "feed": "Google News",
-   "alsoReported": 5
+   "alsoReported": 6
   },
   {
    "acquirer": "HLP: Hongli",
@@ -1733,7 +1893,7 @@
    "sourceName": "Nasdaq",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONDl2YzJhaFdpZkljdlpMRGl6aklOaGZGUFZ2c2VGaUE2YzYwMlF0Ry1fWWhINWpXVm1TRHp1SjlBdGRUNWNWX1YyV3dRRk52Qm9PbUdoSWd1blpoOEJGX2prR1pqNnhjWWdaSlctdEp0d0FpT2RmejJjdUdVNUMxa3FjZ3Vhd09zZGlVcTl0eEtUSkdkV0VRRVRwSGxaOHBSSU45LXhvaHAwVkJkUmIyVFVWTlctaFpMYnFn?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Theon",
@@ -1749,7 +1909,7 @@
    "sourceName": "www.marketscreener.com",
    "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUkZoRHdVRUZMYkJlSmpQeHVlcE5nX19lQ0JTUFAtcnVIQlctaV9XVXpMYjdGVFRUOFFSdzBrei1USkVXNWZ6cEZkVDJQbm5TYU5nZFVfSmQ5UUtUaGxzZ25BNVpuWGNfd2xYMm9MR1lrY2JqY1NUYnRKaEc1MkRSSzVMV0hONktreW1lcDBUTUhlRjAxd2MzWQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Eventer",
@@ -1829,7 +1989,7 @@
    "sourceName": "citybiz",
    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVDByTzkwLUp5M1hxSk02RUFwNHNaNENWT3NpZ1NUczZpbVBzTHIzRVhzSmhLbTYtNVpwMUNMWmZ1OU1pUWhZbVVRSzFtLUpOdnQ1a2lZNUpRTTRZbXZyeTBHLVBsVlhCSmRFVDdha1FDcERCNWVvMy0zLWJpc285LWUxeGZ5S0luWWZ0REs1alA3cnZnUUhHRG5QUWVDczltdVhOSjgySGU4S2dGMGNhQ2hvRjdGUU1WZ1BueEEwWQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Peace SPAC agrees",
@@ -1845,7 +2005,7 @@
    "sourceName": "TradingView",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV2RkNnNzWmR2WDZ2WFZ4LWJwYndQMEg4TnhxQUNLaUlJbVk4NnVxUC1oQWQ5RDhtVEVPTFlrZUdJZ2N6STl5WkZsT2RTQnRvWjZHTkE3MkdNYUxIR29qczdqS1F3Ym5Bbkh4d1NrV0Q4ak1jVTNreExkdGRidHpJaFI5TkFlNEIwSDNsdWp0QWRoTU4wSDM5cVI5eDU5dEd6N3F6dXNZZllPSDFkLU5ObUJIeE5vbnBY?oc=5",
    "feed": "Google News",
-   "alsoReported": 4
+   "alsoReported": 5
   },
   {
    "acquirer": "Halder Venture Signs Definitive Agreements",
@@ -2133,7 +2293,7 @@
    "sourceName": "Chester Standard",
    "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN0s3UFBrZElwaGVtUVRfQ1VhY1BGNkxVQnVubFh0amJtWFVpbUZBNFBHRXNCMkR0V3R2em9JaWg2WS1HaS10d0FUR0NrU2ptdjA4TVBtMEswMmJKMzlELTNNdTBPTGI2dHBuTHFtTWltLUladnhKTHltQTJwdTRlaEtEbS1hOFJ0UUZHbU9zbHFCWHJSMzJSRnVpUVU0ZWJiU1NzdFY3WQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Strategic Fiber Networks",
@@ -2208,12 +2368,12 @@
    "status": "Announced",
    "dealType": "Acquisition",
    "industry": "Consumer & Retail",
-   "region": "Unspecified",
+   "region": "North America",
    "headline": "Hershey Company announces intent to acquire protein bar brand",
    "sourceName": "ABC27",
    "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSXBBS20zMHNHc2ZUNEVwa29Yc1hNaEppbGU3UjQ3TmdteGtvUXlReTRBTEdWM19HNkl2Ri1rS3JNM09JT0tmNVZ2dTgyM2lpRTMwQVdYY2MzTzd5NFViY1E0WndJRlVwLTMwSjlmWjliaXFmZlpsX0pWMWZJX0htWE5YVlFCQ285UGM1VkhLdmY3ODlueVpz0gGcAUFVX3lxTE1XczdmT1hmbTFybVUtSWJ5cFZFTXZ0UnhlUWtxX0FMYkU2aXlreUJubThQVEVQNm04eFVwWTJZcl9kMm1SdTlkVm9Fc1M4aWxXNlI1V3UwaVdmSzBtc3FzcFc3NW9YYkhNaGVDQ096eVc2MHlkSy13N2R5YzVRTEs3RG9BYnRaRmFHR2tNYktMN2xCU2dPR2J5SW9reg?oc=5",
    "feed": "Google News",
-   "alsoReported": 8
+   "alsoReported": 9
   },
   {
    "acquirer": "F5",
@@ -2229,7 +2389,7 @@
    "sourceName": "RuntimeWire",
    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeDBCV21waFhQYURFQ2dyeTRZaVM2UmFreDZxSVBjQS1RQXZLbTNNNEgtdkVnZTdfdnRrcHhLaDFQbjN6a1JPeHU4aUw1VmpWWk90V2VVQ1NpMTluWTRkMXRMeEl3THFXNHRIUDROWjM4X04xSXZqUV9oUnFLZC04VEowR3Fpb0hqTVpCOEVDMjZWbGFM?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "San Francisco Equity Partners",
@@ -2244,6 +2404,22 @@
    "headline": "San Francisco Equity Partners Acquires California Cereal Products, a Leading Manufacturer of Specialty Grain Ingredients for the Food Industry",
    "sourceName": "Business Wire",
    "sourceUrl": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNaTNOa3FXYlUzb3dwT3pERFdlV2lFVVdycEE1VndSOWhxY2tqT25EVUFTdFRmV1B5QVhhY2hTM1F1bUxleVA1Q3h1ZlhtRDBWazV6eGxPSWY1T2pXam94RG9NcmhxV3B3aUhEdGF2bU1YdTlsdldOWllSUWVfNlBSWXlSZ015Vkx3Q0QwZ1VKMDQ4aGhiUG1XdW9rclJLOURXT1Y2RFlNWGJhTFVvX1VXd0E1YlNHU1RrTU5HUlg1WW15d2tjWGpvZXZ3a0NpTVZRQVgtNXppQ3lNN0o4QU5fS2pzaUY4U1B5anVyaHhJWDZ3b3FBVHhySE5MdjM5VDdENDJyUERSY1U0UnYzMTdzMEQyWlkwS0xUR1BTREl6dXotTm8x?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "IM Cannabis signs definitive agreement",
+   "target": "51% of Space Defense Innovations",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-12-03",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Aerospace & Defence",
+   "region": "Unspecified",
+   "headline": "IM Cannabis signs definitive agreement to acquire 51% of Space Defense Innovations",
+   "sourceName": "MMJDaily",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeXY0aHp5WGNqRkFoOHN1c2R5a0ZaZlFpaE5DRUFhdGhRd2NLZ053M21oRGhfci1fRUJVWVdvUk1PUkZRdkpEOVlJbWVsUEZYd1d6UnhZTk9NTkVwX1E1UFQ5dnlJSHNnOVV0SE1BNmhlZ014djI3U01RbG5mT1dhUWlxd09UOGRXTXBwQlluWEtzVUoxSlJvNVVRS200SWwtRjNLaG5IWjAwQkx6LWZzZHdaUGk3OG9DNl9fQnBxS3Y?oc=5",
    "feed": "Google News",
    "alsoReported": 0
   },
@@ -2309,7 +2485,7 @@
    "sourceName": "Advertising Specialty Institute",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPODZHXzloLXRWSXRrXzdNb2hHUnhuUFhycEVUZHJHYVdpOGxaWWVPdjRWVWV1d2IzVVFyUGZ1a0lqekhZOEVSWWsxclpnWklyQ3NmU2c2cXZvblBBRDlOeWJrLU51T2kySzFRWndKWTQ4SnBCQ28wZ2JxWW84blEzZ3lLYjBHX3ljd2NSOHNsOE9EdG1Iel94ZEJXUWFwcld5MlZmMl9YSWxqbURMeDhZNEltb3lqLTZHbk1TbDFMb0U3Wm8?oc=5",
    "feed": "Google News",
-   "alsoReported": 8
+   "alsoReported": 6
   },
   {
    "acquirer": "Foth",
@@ -2373,7 +2549,7 @@
    "sourceName": "TechCrunch",
    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeDhvb0VHcFh5OGdYLTlSSFFYcEJVOWNSLUw5NHZzLTRJQUtIZHJpVmpYWGE3NGhzZ3NJeEpROXJTR3l2ajc3aTVJa21zRkNJRlh5RWR4TmlRb0k1bVlkbFo3eVBkRU1fRkxzT3liZ3ZwUWRZdjEwTG1KZzlFOE9Rc0ZvWDVydXFzM0VVZmtLek1nYUQ1RHRNSzVpN3pXQktLeWdLTGp3OWdiTlF6TkE?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "TotalEnergies",
@@ -2421,7 +2597,7 @@
    "sourceName": "TribLIVE.com",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPamNybTdLZ0xFaVN0TDd3WkhnVnhUSXBSZGVWX2o2bE1FcF9yVGl0cG1fQWRrM0x6bjlVWVBOeTFUcnFoaUJJUHdIMGdvRUdtRXVKTDRpSGQ4Uy1iY2xwc3JXWXlxUENtcGg4Qmk2RWpoYWxQQk9PSFk0aExsT0ptN29ycFY2OXpQQVEtMmhjNThPcnlzdDhNQkJqN3o5WEJwRkpjaEE5R1RWRUpJV0NIZzFvZzlBT0hlZGFuZktrTUhLbTVmUlhrdDhtaVJ4Mkx6Y19rbEhMRnQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "WuXi Biologics",
@@ -2517,7 +2693,7 @@
    "sourceName": "Pipeline and Gas Journal",
    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeGN1ZGZEbUtpNGFFaXdILXQ3TXc2ajctQjZPdFh4c3RsZnk3cks3VW1Za25GZUVhOG1ZV2NlNDRzUGQwYUNONW9PcmhxcmlzRmN1WDYtaV9JVXdBUDFiUEpUSk5tZkUzVWR5M2dUWFlEV2pTQkppMDlCeF9SYndLc01jX2szTW02STZaOE5zUDBacDAxMTNmMkFuZ3FGV1cwMDlNZFBSajdvNUhyTTNCS1RlQjY2eXVGV1BwY3d3?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Simon-affiliated company in line",
@@ -2581,7 +2757,7 @@
    "sourceName": "Unite.AI",
    "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX3RqVkVKZVNzT1JtazExTExWTWdobS1rUlFEanN6SlE2UVBYdkRHODBMVmdMeFlndm9yTEhYZE5FY3FxM1kyZ2xJbnNtMlFsTEJSVjJRMFFSTkJvbnpFVGdVSENqRVhiQWl1bG5FM242NjhwOVlNYmd0bHFPNm5RMG5pWmFkaWpzQnpnVFZ2bw?oc=5",
    "feed": "Google News",
-   "alsoReported": 3
+   "alsoReported": 2
   },
   {
    "acquirer": "Proforma",
@@ -2949,7 +3125,7 @@
    "sourceName": "Reuters",
    "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdlZub3R2ZFowY0FSRnU3M0FITEVSYjFrMzlTVlhrTzJKOTJhckU1RWdtcFZvTXRkOWVVMW1Hbjltb1UyOU9TQ0VDd3YzMXRTWUZ3bzJmeklueDMwUUJibmpfNzdOS1VCeEJSWi1yLVY1SjJwY1diTjF6QTRwTS1ja2xqX3hwUUxUWTl1MFNZR2RNcVNqbTJrekZ4YmRiNmwyV3BqdXFCbTRiV0pEMG9QQlNzM0RfVnVIWHpIRmp5MDRCaXVKN3c?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 3
   },
   {
    "acquirer": "Hoffmann",
@@ -2981,7 +3157,7 @@
    "sourceName": "Zag Daily",
    "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM0NCRmFyc3ZlWHd6MGZLOWxPM2tpT1pKaDI2dE9ScGZzS1ZFQ2dIV3BPZV8tWEFhdmtOejFjcXM0RlN2ZzdjZDBGZTlCQzl0MXZlNUozZDZtMTV0d3BJRHI2TGY0STF1RzFnN1JxbU9EOWd4c2xVcUwzcFVNTFp3aE9WX25GVDE0aVYyYUVGNEY1TDBUZDQ0MA?oc=5",
    "feed": "Google News",
-   "alsoReported": 9
+   "alsoReported": 7
   },
   {
    "acquirer": "Cognizant",
@@ -3013,7 +3189,7 @@
    "sourceName": "Hydrocarbon Engineering",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU3Fia2RRLTdDaHlZamk3R192OHpwaTJmcGxQMlBnLUNtNGEtREdvaDFhdTRFQVdmanI0VWIzVWptd2xXVUJiT3VhZHlydFhrVlpEUzlNd2NpYlZkTmVTSU1pSExzNlh2eHdkM2dzZ0xiSm9RUmZuRnQ1Q0xLZmlNaXB6TzB1SFFWamxUMWw0XzJHUWlxNWROalkybjNnQ1kxSjVWRVhyVWYzeHQzYjBvNGtUcnZuNXVsMG5TQWl0Rnozdl90SEp4UWk2SGotN2JVN2c?oc=5",
    "feed": "Google News",
-   "alsoReported": 3
+   "alsoReported": 2
   },
   {
    "acquirer": "Lone Star Funds",
@@ -3061,7 +3237,7 @@
    "sourceName": "SeeNews",
    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaEs4aFZQcGJzWXpGTzlKWExtelJNekkxS2hpM1RCa3ZJV05Ga0NINHNudTJsZVNhS29ROHluVDFDaXg4dkVjakxQRS1LQ09WNXl0V0FNQjZOd2I1a2FyM0xnMFFibTFReFFHZV95V0VEUTNiZ1FEcGZ0UzU3WTRiMGFDVDVQVXV5aDhDdERydkVqSjlZbmg2bVJtRlJTc25sUFg3WXVZZW9ZNnJ1bmIwMHR3Z1RwYzVKMk5jVGZR?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Trelleborg",
@@ -3365,7 +3541,7 @@
    "sourceName": "SeeNews",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVk1ab3JEZjZER2RNQnFpclRRZk1qZG1PUDBaekl6SVllTXhSX3hnbGFpcmdrRF81RnBUZ2FrdGJWVXZ6ZlZudHUwLTlTWTBsR2V1bkxtbXRqLW8zRk50Q0xlZ1RoRjdxaU80bWJydGpnR2J3eUgybmt3YnRqaUZnSFhiR2RQRndQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Rexel",
@@ -3445,7 +3621,7 @@
    "sourceName": "ETLegalWorld.com",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTUJpTXlRWi05UnVrRV9BNTlOVFVqaVRreGV6al96R2hTc0lDeVpsYlZCM3RNUkJpZzlRTlBCbDE4T0ZEY1QxODhma0pHOTJWdmZHYVlWeHota1pSV1Q2MEhsendaSGtWaFRJZTNWX1czYlpiTndZdF9kQVZHdFl1UGJ1T2JheHZwWEpNNG8wQ3JWRks5RUhnUDBjSHV3cTBYcDRJSnZWbTU3RkR4TlplV0pNLUxtUExsUTJQR3psTTZQNGZzVDlFSXB0NkNBMkh0LW1faTVSTXlVRkNYTlRoSExR0gHiAUFVX3lxTE9NQmlNeVFaLTlSdWtFX0E1OU5UVWppVGt4ZXpqX3pHaFNzSUN5WmxiVkIzdE1SQmlnOVFOUEJsMThPRkRjVDE4OGZrSkc5MlZ2ZkdhWVZ4ei1rWlJXVDYwSGx6d1pIa1ZoVEllM1ZfVzNiWmJOd1l0X2RBVkd0WXVQYnVPYmF4dnBYSk00bzBDclZGSzlFSGdQMGNIdXdxMFhwNElKdlZtNTdGRHhOWmVXSk0tTG1QTGxRMlBHemxNNlA0ZnNUOUVJcHQ2Q0EySHQtbV9pNVJNeVVGQ1hOVGhITFE?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Adventure",
@@ -3461,7 +3637,7 @@
    "sourceName": "TRAICY Global",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hQnhJMWRjNGJoQnZzMU9hRXQzblBQVEo4Zi1wWTNubTBGak9jQzZLUVRlMEt2M0VxYlVZMnF3V1VCMkViLWZNUHNZTUV3VmV4Q1B4Sg?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "TITAN Group makes agreement",
@@ -3877,7 +4053,7 @@
    "sourceName": "Global Dating Insights",
    "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcFF3T3hSUVVBVkJnVVFvWmpZbElmUDhMUU5WRFA3RkRWNHNHX0V0N2ZCLWF0OUU1V0RsMlFuS0M3VEdmSkFqSkxaMmVIWWVaYzZlUU50RkpXQ0dVdEUyOHZQdFl5TllteVB1blhMWVRiYnpEZ1o3RmcyRmtGc1ZDdTVtTjRxSGPSAYwBQVVfeXFMT05jek1Gdlk2MGtfeFJOWjlvcGJLbUlMcGFzS2RFWjZFVDd2OWpOeGx2RWpxT1pvNmJIYkVNT19xMDMyOUtwMW1QekJYVjJHWjBqaWkxNlREck85cm1aYVlSZzN4YklwX3BDR2FrLWdzaEZIQVk1YmtpQTBZVjJ5UmhERXo3VXFuWVVHY0k?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "IM Cannabis Corp. (IMCC)",
@@ -3992,6 +4168,134 @@
    "alsoReported": 0
   },
   {
+   "acquirer": "MD nonprofit",
+   "target": "3 PG County properties",
+   "dealValue": "$3M",
+   "valueUsdM": 3.3,
+   "announcedDate": "2026-12-02",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "MD nonprofit acquires 3 PG County properties for $3.3M",
+   "sourceName": "Maryland Daily Record",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS0Z0aHRrZ0didHpja2hjZVQ2Nm5GdWdmc0RDa0lnSUQ5OExjeGNWNEVhRVh6cFVMR2pWVmpCUTFuOWU0N29CUkpzS1pZUzBFbkNOaTBwOTVSbWNDc1RTZ3JxWERTWFpxXzFLRmpQOW1MTlFtOHhOYTNBOVM4dmljaElndXI2Qi12THJUUTNtenZFNHRSVm80?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "IM Cannabis Signs Definitive Agreement",
+   "target": "51% of Space Defense Innovations",
+   "dealValue": "$3M",
+   "valueUsdM": 3.3,
+   "announcedDate": "2026-12-02",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Aerospace & Defence",
+   "region": "Unspecified",
+   "headline": "IM Cannabis Signs Definitive Agreement to Acquire 51% of Space Defense Innovations for US$3.27 Million",
+   "sourceName": "Yahoo Finance",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWWtDRHBjckUyN3BTM193U1BPRHI4WEd5TXlaZVRySnB5WDRaR2Zxa0N1ZXF4Ylc2RUcxbzJyWnJlZ3J5eU5Ua1lwbF8tRUxqYUtqMHAyZVZ0bmxhX2hmaVpiN0EyN05FU2tXanVZRXAyS2MwZzE3SUN1Q3JMQ0k5UWpERkdBc1B6cV9vTmpnTmNiaVBPSDFIOEZUeGM0dVM3a2YzOW9B?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "IM Cannabis Signs Definitive Agreement",
+   "target": "51% of Space Defense Innovations",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-12-02",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Aerospace & Defence",
+   "region": "Unspecified",
+   "headline": "IM Cannabis Signs Definitive Agreement to Acquire 51% of Space Defense Innovations, Operating in the European Tactical UAS Market",
+   "sourceName": "PR Newswire",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPdkNDdXM2c2hvWXpkdFhNam5ZblFZREJCU0NxYzlPaWVkZDlicVhIbzNqb1BNZWlwblVSOGZJelBrTVYyUWxmNk9FdDNUTDRTWXk1TkE1bS1zNHh6b2Vic2U1eUdYSUNCUFRZekd0Ni1aYXN1QmZRTTBNbGNZek9ra0NPZE80MXFPUEFsTDh0MXJWYWtScHpPVjVOVy16ZXFUMWMtOU1pYXJQeEZwNmxBWG5lb1psRkJTeFZ0LUZ6dzRvMURiMExFd1lORllOUUxGUHhpMllyNU1mOW1fR2lubW5KajNoNF92UzdiSlBKcFJmbllrclFDNGFQcmRZaGw4QVhnSHM1SjNyaWtWY19vYw?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "A medical cannabis company agreed",
+   "target": "51% of a European drone reseller",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-12-02",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Healthcare & Pharmaceuticals",
+   "region": "Unspecified",
+   "headline": "A medical cannabis company agreed to buy 51% of a European drone reseller",
+   "sourceName": "Stock Titan",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWtURXFRSll6dzR4S2NKSF9Qb1lwTW5MajlERjJqTThUVENqYkRPSktBUjVtQWdzdjRlaXM1UW50Wk1tQmgwZHhIMmpTZ1hONjNRdU5nS3JId0lrbWQ0MlNHbHJDU1hyUkhiWnlrRE5HblQ3V0tmTFVza2I1c3BUckktZjQzS1luc0hHS0x0cWpyOVpqV05lbEJrYXlRbjUxR19uN3J3TnotSFVhZ1BOS2xGWUdqYkk?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "QI Tech",
+   "target": "Finaxis",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-12-02",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Technology & Software",
+   "region": "Unspecified",
+   "headline": "QI Tech to acquire Finaxis",
+   "sourceName": "LatamList",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vWWJfaERsNkdUZDVJSDhfZ0h6SXczanRjZHN6ckdIZjd2YWMxZ3VLT3RYY05iOTVuVXhiZEU1WkVFYVhGc1REQWZreWMwNldOMU82NkNhcGpOdWI0Q3fSAWNBVV95cUxOeGt4NVlISlNQSWRvNWZwVDZlcTR6Q2ljWlprakNkZjFteGdRTGlkdEQwemI4UXN6NkpuLU51Q054WFlETEtSV1pQZ0s5dWRJdWpIS3Z5bTlVcm0yQVlNaUhmbVU?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "IM Cannabis Corp. (IMCC)",
+   "target": "51% of SDI",
+   "dealValue": "$3M",
+   "valueUsdM": 3.3,
+   "announcedDate": "2026-12-02",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "IM Cannabis Corp. (IMCC) Agrees to Buy 51% of SDI for About $3.27M",
+   "sourceName": "TradingView",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM0l3dGcxTzIyX2RFSy1PX3Q5ZTBhaGZiQm5DX3NjYmhSS0R6R3NSbVphQjJzdWl4a2RrNUM0SEpNaHZOQlV1ekdyRVc4WGtQN0tpTklYa2hTa1oyZm5vUXZ2UVB4MHVHSVZTNzEzNW5ySHczcmc5YmVmcHpsaHVqWm5wRTZWMDJBZHVMZ3Q5TGs3TlZJR0xSUjV2ZlFSbE1Tbk95SkRRQUFnYy02VXMzd01FcHZuSjJ6aUcyLTJuUHI?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "IM Cannabis",
+   "target": "51% of SDI",
+   "dealValue": "$3M",
+   "valueUsdM": 3.3,
+   "announcedDate": "2026-12-02",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "IM Cannabis Agrees to Buy 51% of SDI for About US$3.27 Million",
+   "sourceName": "Securities.io",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUUNSUjZfbGpkZ1R2YURKdGJFQjRjNlJLcXlCQl9jNjJvaXc1cU1Ob1lKYjhaR3VUMVNuUEFxMk51ZWhNTmhtUmNnQzBjNmY3R3gwOEkzdTVNV182dkJ3ZjZ6MDZvUzF4Y3JkMkhJYWdVWkZHcTdfcVZ3eEpicndLYWZtNnc4a2M1QWxyVlBpWHlDdw?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "Gulshankumar Chopra",
+   "target": "49.82% stake in Niraj Cement Structurals",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-12-02",
+   "status": "Announced",
+   "dealType": "Majority stake",
+   "industry": "Materials & Chemicals",
+   "region": "Unspecified",
+   "headline": "Gulshankumar Chopra acquires 49.82% stake in Niraj Cement Structurals - scanx.trade",
+   "sourceName": "scanx.trade",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVUpwQk1kczNNTzFBZlRNTVE0VkVELU1OR0hhejdDelMtZENkNk44NUZxM0Q4Uk54bFVUc2w1VE5NQTZrZ19HdVVZOHdKSnl4Vk1pWnJkMUNKeUlXeTRkMEdzeXprTnF1YjBlbjhQOFg0bG00b3V4SEZ3bTRwS21PZnozRGN3NDN3eE1ZZTZsb3RiVkNtM0N6WFhHcUlUSDJPMnVkaGpJSXJKa2pkakd6clJRY2xUeDJvWGFnUGVXaw?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
    "acquirer": "Zydus",
    "target": "Swiss Injectables Firm Sintetica",
    "dealValue": "$227M",
@@ -4021,7 +4325,7 @@
    "sourceName": "Advertising Specialty Institute",
    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOODNmZmRiZXRMMld3eUdCTkl3MXVfcUw3bktOZFR3WnJHenctQm1Wa0x6Z2tGcndVZkdvTGxHOUVvRHNZNlg1ZXdqbkFmc2VZQ0RDZzJMekxBblQ2LWNPLTQ2bi1aZGRxRXZCWHZESEFCeFhtR1hsbFcyNjUybnc1VU03N1Mxc3ZDeUV4V3FILTBxMTBHMDNpRVhwWGZGeGdER0Y3b2NJYWdtVXk4ZGlvbkVtdlQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Podcast Platform Acast",
@@ -4149,7 +4453,7 @@
    "sourceName": "Contract Pharma",
    "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Idm1rUFFXTFZiMjh2ZnVYOE03VkVSSGJWS1AxcFVpWjh0Yy0zX040RWl0SWM5OWVOUUxBNVIxdDJzTzFiNUItaWY1a0paTk44MlFhMXItdUVlZDJ4V3JKOV8xZjZmRUhKM0JZczhraVZUX09qU29CaA?oc=5",
    "feed": "Google News",
-   "alsoReported": 3
+   "alsoReported": 2
   },
   {
    "acquirer": "GSM Outdoors",
@@ -4181,7 +4485,7 @@
    "sourceName": "Glass International",
    "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02WTNpNkZGMnkybGttdlE3bHZrMlJmY1p1ZFY2YzFlOTJBT1JOX2h2cGdJR3hCa2xyUnZ2VlI1SG5DTEQ3SmRRNExTcUpHRnd0RzhzTGMxQ2hiWFBtVUd5SmtzTmdKVWIyZ1J3RnpMemNoWnNPZGc2UVVRWUtXZ0E?oc=5",
    "feed": "Google News",
-   "alsoReported": 5
+   "alsoReported": 3
   },
   {
    "acquirer": "C4 Industries makes offer",
@@ -4229,7 +4533,7 @@
    "sourceName": "TradingView",
    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRkRXdGx4RTZPSVNXdzdOY1gyOGxZQldnSl9ta01OWWRKem1WekVueUZVV2IwbTYwTG8yNUJMUEJOVk0zdy1ucTVja0VacURRSTFGbF9KQ2lCMG5WZGN4RGJNVnlvR0d0elZMM01ZWnBHQUN6QlhMell6YmdWLWw4TzVqSXI3Z3c3N1BjTGdzc1hfTUFUU3lHd3lnZ3lyek81V0drU1lxcHE0Vkhoc2RPUkg3bmxabmhMa2RBVFBn?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 2
   },
   {
    "acquirer": "SM Entertainment",
@@ -4421,7 +4725,7 @@
    "sourceName": "TradingView",
    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQlhyRjRwc1N6RWstR0wzNWVsQUZwZ09XUy1PRWNXNjRKLVNRN003akFaMUpWNnp6clhYT29MUUNFVXNRb1hmcUVaeXl5UFdPakZQZGQ5Wk9QbDNibzU3TlphU2FxQml6WkQ5bXJja3dYVVY2V2NacURMeHhENENwOVBqeXl0NTM2dkMwbExTa28tZ0RXVTMxVnJ2MmdmempLbmNnMmkxNEdsY2hucTlsOXNsTW1mY2M?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 2
   },
   {
    "acquirer": "Eugene Investment & Securities",
@@ -4565,7 +4869,7 @@
    "sourceName": "TipRanks",
    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGxnc0NLd1R3MW9OdmRyTUxZVkhmRXNWcmw3MmdVZk94VG4yd3BHN0Jlc2IyM3YxNE1TY0hGRndwMUViVkpqWGJETFppRVFncXA0NWJ5MGhwR0IyZ09GVGJpNEhmcDU5WG55dlRYeFdJZnZuc0Z0dzZ6R2VlaEQ1RUdTUldYbXJzV2hUbS1LS0tuLV9ibXZtTkxUdjU0MkladVJQSDEwTEtmRmhDRXVyaGl2R3RPaS1YbURuME1uYw?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "ABL Luxembourg",
@@ -4645,7 +4949,7 @@
    "sourceName": "Net Influencer",
    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT2FKVlhGRmwtUTJQeXRQUjhoT0JVcHlGaTZZOVBaSzVTNGo1WmRSWEt4Q2cxOVQ0UmFaNkNyeUdLSllmbVNqM29SNjh0UEMyTkt5Y1pWUThrWWZQQ0dUZEVoMEtCb3VGNzdmV0pQaTdkWUd1Mlpsa1VHV2lDSlRwcDQxOU9vb2hCZkxjc1FZdVRXbHk5a0pkYUFaOFd0RldyQm4tclk2UDVJQ1JwYmp5Y093?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "VinFast",
@@ -4757,7 +5061,7 @@
    "sourceName": "Edinburgh News",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONEQ4NGFoSk9uR04yS192cGJNUmpoakFkSEVrTlNvVWZKQ1BjRXBnc2RjVXNOV0hFZVNoSHFVbmY4VzBFMkdLTmU0c2FjN1pINzFpWHBkMGJQZGFDb0RQamxreENiNEV4a0ZYcmZmQ1NmNkktOXRlRHE1MzVVV0lpQ2JSVk1VeXpCMjhDWUZqeUI2ZzJTdi1iVU44S1Y1b2txZV9hcFA4WG5SN1ZUZUJYU3JLUWV2QlYxdzhpTnlJTnYwUQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 1
   },
   {
    "acquirer": "Libsyn Announces Agreement to Be",
@@ -4869,7 +5173,7 @@
    "sourceName": "Securities.io",
    "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbG9FVHpCM0dzSkstZ0pKN0F0bFdpWUxBWmdRbkpOMHdMUmlYUjl6Y1dUNEVhVHI0cXhZa1gtUkUyM09DT2xwMm5YTkFELTNUcU1zTlc4U0FIZHphVVNHa2UwN1RrN0toNFJoQkgyNFA0ZjU5eG1TV0dPQTJWcVJCcnFGQ2tFQXMxSU9VWmNEU3lZN2k0YWoyUTBKMC1mQQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Kistos Holdings",
@@ -4997,7 +5301,7 @@
    "sourceName": "Business Wire",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcmthUXgwTm94YkhXMktoeWR2a2cyYk5EQmJ1WTBKMjJRakxQUGd5M2sxM0ozMHR3dzctRDU1LXY0aWkzMFpJbVNuY0VlT2ItRHNURGNLdklVVldRSzFLUlFDWndMM2FhR25hZ2kzMTBSeU44WGcySGczbmlnN3NlcjB0VXZpM2g5aW9kLXJ5ZGVGX2lkN1RLQ2dNakdFaGY1eFFrWEtmMVlNMU5QV2xiNWdfUTFfMjRyOHdfYnhjR0N2N1k1eDN1eEZfbHllSHg5TlR3dEViYi0?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 1
   },
   {
    "acquirer": "Sofinnova Partners Portfolio Company F2G to Be",
@@ -5061,7 +5365,7 @@
    "sourceName": "VCCircle",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQXhGejVQZHV1cWY0dzl2RVdPUi1faE44cnd4WEI2LVJHUnZkS2JEVlZqeDc3bXg1X3hHNzFhaVNiSERJYmlXZU1XOG9la21qYXRGS2lkUDVxVERBbnZnbmVvVXc1SWt6TG1PVHV1Y3N6WkNiR1pIN0d4RkNQN2d0djEtTk5UblFkWVNTVWo2blRoYTVIWWExdFg0OFdBNzRUUnNVX0toVlXSAbABQVVfeXFMTlpUcEpCSnlpY0paTWRBcTN0VGdOYWRLU2RHMkpvcXI4MjBzZkhhV1M0ZUlxdXJQdW5VVmhiUGdEbDZBNUlfXzBtLVZKWkJ2OFkxbWtoNlpaSG1TQUxFeXNwMXc2cmJmbS1rU0p6bjZXU2NDTUZVZmx3Y0NsakU3Ui1WVXpfRzRmNDU1aU1SQWNrNzcwdTFEeFRyREZtdHVfN0dMYkpyQXhsVFVBdk5GSi0?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Japanese OTA Adventure",
@@ -5173,7 +5477,7 @@
    "sourceName": "BusinessLine",
    "sourceUrl": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPa2tvUEJ3OWFORzBHTG1XVHlUb2k2NElhel82anlEUlEtNUlyVjQ4V3NTSHZfb09PalA4SUs2Z0k2Y0ZTcmwyTzhrY1lKbGdZUS1hNklSaEVkbkJCRlpvNFIxYUdrdnVlU29aeUtTVW43eFpxQUZBanFoWUpKWEZQRFBDYXNqYlZHOHFsT05uX0ZyNm8zR0UzcTRpYnNPVTNUZUYxYmxOUldxVmNrRUwzRk1vTWJIZkdEczZXSGR2ZzU5cWliSkoxczRnbFY4VUFoRUVlUGlMbW9OclRoTXJOQkFnNXZaS0tNMzBHX1BVTHlzalptMHluUGEzNGtBUkVmb1800gGKAkFVX3lxTE5RUUFjdm5pVXh1a2gtazhVOUlyUU1pSjdJRGMzZVBlMVFhdE1OSGNZSklud2gycmxTUHFLYlFSNndtWW8wMVN1bXRzTFlnN0IxOVBnbWRyYmdJYWtfN2RfMGJpb3lrYmI2LTBDT29JOWlMYm9CRjlnRjRqMVlwWUVHbXE3ZFhnb3RFY2NUY3BGa093ODJXUHo2SlFMSmFVNkYtNmRkaGVaLUpvLTBZMWV0NTZDOFpqZE1maDMtS0t5dV9zTE1nc1NBYWRYR0pBZUI0UldiaGw3dGdzR3RyNllGYm1wUDg4UHVSZEo0ZnRXaWNnY3VkYXBBd1dYSndRakdNVmVLbURSVFp3?oc=5",
    "feed": "Google News",
-   "alsoReported": 7
+   "alsoReported": 5
   },
   {
    "acquirer": "Premier Energies",
@@ -5477,7 +5781,7 @@
    "sourceName": "Cinven",
    "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSlJjZHlsVG82Uy1ZbWRISEdHNnNjVXlqQjA4OTNWZ0JEWHVoOENPRnVVSUhKdE1QYkdPNHk1XzUyd3ppY21JTm1ia2FsWkxTcXo4QzVQUVBfYkRFeUdHY0JuT092NE9ucVRoeUplYVgxekRJWHBBSlU0aFdjYzF3cmpqV0l5WTZqTFN5NHFleGRZdw?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Italian railway operator seeks",
@@ -5669,7 +5973,7 @@
    "sourceName": "Skift",
    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmoyWDhCXzdaQlQyQTlTU1BocEE3Y1huNnFBY1FlVjVEYkR1dkNfMWF1aGhhcnZJbUtiWmNiVnlvR2RKT3VMaWlIQ1hvTTV3bHBlUGdDeUQxOUhEdmpITzBwUjJZWnFwNEo1clZRemVVeUJ4S1JuYlB2OGs4aUJFbGRnNHVfdmZIeGZNdjdpNEJCQ1lwMHdoRzJXUEhVRkhpenZXY3ZaVEZqcDhvWDFTQg?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Parent Company of Gill Athletics and Porter Athletic",
@@ -5797,7 +6101,7 @@
    "sourceName": "PEI Private Equity",
    "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORU80SHA2Ri1ZWThYZ0d0ZXJOUkRQd1k0OHRqNUk1NVkzVkxpTzNfb2Z1ck1obzhiTHJJVEIxX2pac1hCam1ua3RCdmkwWUluaFk0Ynl2MmcyRVNfMTB5Yy1QQW11NVQtT0dhOXlYZUQxRzNBeXA0emlncU9UdGdUblpqcjNvdmszclhOWUJWSQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Soundcore Capital-backed Heartland Paving Partners",
@@ -5861,7 +6165,7 @@
    "sourceName": "YourStory.com",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSHZPQ1dmcVExSEM1bVo0QzdET19kX1Bia19tNy1zX0puZUR2QUJUTmlmTzZaRzV4bFdLVXZLR3gtYzVqX3BhQS1ZRXlvbTAxUi1Hbmtwc0pOSXJXd2VQaHMySU1JRVFienl0MFZWYW1vSEhVV3ZZd3B2LUYxODZnclFiWUU2SkFqaVR0UHVLRjJ3NUNFZ0tFMGxic3pvdzdwNXMtMTRrTTBmRHpNUk1jekNaNA?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Stantec",
@@ -6021,7 +6325,7 @@
    "sourceName": "Air Cargo News",
    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeE1rVWRGMGxQajhHU0RMMF95d1Z3c1V3UFlFTmpTOTJtX2VJM3MtSFB6MG8yZVVQZjU3aGxBLUpuWE5XLVhSWl90bVIxOUtWZGVTNjVxNmU4dk4tZGxUS09hb2ExYk5SNnVGRmc2eFAzbUlTWW9scktxR1F6aEg4SEJDbGlFS1RHR2w1RFViYVZjRUd1ZjA2TGpwczdFUnla?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "St. Michael's",
@@ -6069,6 +6373,54 @@
    "sourceName": "Completely Retail News",
    "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVEZyeldWQnRzeW9acmZITUJHeHBYOWd2SkxmZ1RhbGdsUnpOSzR5bklhZFI2M0cwUi02ejZhYUlVUWc1aHRhVlpjWFRNZ3NVWkFiWlFQaDh5QUtmaC15SzJUV2k0UmZsS0ZqZEwxWFVobjY2MEh3aE5FRW82ODJPVzFBRzd4WHNYM1VVMzlVYw?oc=5",
    "feed": "Google News",
+   "alsoReported": 1
+  },
+  {
+   "acquirer": "St. Michael's",
+   "target": "St. Louis Roman Catholic church",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-12-01",
+   "status": "Announced",
+   "dealType": "Merger",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "St. Michael's to merge with St. Louis Roman Catholic church",
+   "sourceName": "WGRZ",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOM2RjSUFEN0VZQWhCa1dTdjdjZ01uQzVpUllwVURKUFplMmN3LUFMZWNOaEUzd3pBUGJSSjRBNE1WZm1WRzNIYUVPR3lCOEV0OFFBTE94MzNubDJxdFNaRDlvNmg4eVhNTy1RZWdDMkl3NWVEUXNZNUFzb3ZBMXl3Mk9RclpKdnAxUlZRaWl3Y1pLdy1sVV9oVm5MQmtSNGh5ZGl4blE0azJHN2cxQm5OcXB2NnBZZFl1SW9lMDQzN0QzTkJXdlRuVTRuVHVfUWs?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "Crosslake",
+   "target": "TechTorch",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-12-01",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Technology & Software",
+   "region": "Unspecified",
+   "headline": "Crosslake Acquires TechTorch, Expanding AI-Native Growth Solutions for Private Equity",
+   "sourceName": "Yahoo Finance",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcGFpbE4tc21VbXdER1RuTy1kTjd5TlZENU5UZmJzc3lIRERRczRxU0pOUGtta2dTbHNOb2JwTXVzQTZCZlplT0VsOUZhLVRFY0E4c09Qdk1aQkpVTEc1RVFuVzZzTU5iRmdhZzFYWTRtTXVNQzgyNm94ZEM1ZGN5SFpGMUg4aFJ3WU1oTnBtMXlLSkRRd2o4SkVHM2IwYWQ4TU82SWRLUWU?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "SM Entertainment",
+   "target": "majority stake in K",
+   "dealValue": "$8M",
+   "valueUsdM": 7.5,
+   "announcedDate": "2026-12-01",
+   "status": "Announced",
+   "dealType": "Majority stake",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "SM Entertainment to acquire majority stake in K-pop agency High Up Entertainment for $7.5M",
+   "sourceName": "Music Business Worldwide",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLWJnRHZmMUQtamoyZkgzcDFzSU01VjZwZDBRM3NHQV96MmR4UXVsa3QzUUZQNzN6bTc2MEEzOGtEemdUOC0ybVdKdUU4Qkx3Rk1OVG5XdEJDQVgzMWszT1EwWTJaUzNHZzhLWl9ja0JkZFY0TlBpNkJaVUNIU2FpZmhYZ194ZVV2RFk2eVJvbFhQX3ludlg2YktoRWxnWkxaOGlMVnpQdkdyaE83YjYxd3VKcDU1U2dUcjJJQVRJR2ZDcUhBNDA3eg?oc=5",
+   "feed": "Google News",
    "alsoReported": 0
   },
   {
@@ -6101,7 +6453,7 @@
    "sourceName": "Personal Care Insights",
    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNODJubXR3UVVpRVRZMHNRQjhvMG11dFFvckFPRkx4VFJTeEozSU9Fa29lblR6bHg4TDBXaWstX0hNTEh4bmx3YjVJVVp5Rk1OYTlPMWViM2FsUUNCeHItSzlzMFdnTVVlb1YyU194cGY2V0pOclJJTjVzdUktMWtyR1N5N3JEMmNPVEpVSjhOTHBHTXc?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Carlsquare advised bluu unit on its agreement",
@@ -6133,7 +6485,7 @@
    "sourceName": "CHEManager",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNkVzbFEzYi1wTElpMGI3dGxQLWdFZlh1akVTOGpFNWlEeE1hR3JmLS1rRUk0ZWF3UTNaa09CU04zNWp4NGQxaTdsdlJjQ2QzYnRUb2dETWJFSW5VMjg5NFhWNW9PQmsyS1d4b3NGYjktZ3VldGNxMVhZVGFFUHlVUnBDWkpLOXlS?oc=5",
    "feed": "Google News",
-   "alsoReported": 10
+   "alsoReported": 11
   },
   {
    "acquirer": "Advance",
@@ -6485,7 +6837,7 @@
    "sourceName": "grafa.com",
    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ1FZTWI2dVh0VVFranF3SnhkdmxwOUpqRmxsckg0Z1FpVFZjTHZxX21lanlIVTU5RWppMWRZVUtUaUZXWnFuampNZXJkaGlQaklHYTduZ2RTZkwxV0t6c3RKdzRPWHJ1U25oNUtLNXJHZFJRREs3eWloWTlxR3NkcXpsdGpIa2RfTmxRaDJQMi01MmpDcmxiUjgyY1NIWjBWY19IU2Vn?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Saudi Azm",
@@ -6645,7 +6997,7 @@
    "sourceName": "Pulse 2.0",
    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcl8yMTczcklEenNfTEtoeDJONjlfMFl4Nmp5enlhZXJKUWpucVpVZXJSOU4tN01paWNzY094QzNlR0FEMG5TeUhUUHR1SXlNWGxlZlF0dGpoTGZlTXExd1ZKWlNLak9QZHRQNUtfVno1ZHdXeEphWFFmYjA2RlJvdEVyYWpLTTllTzBwbi1GMXpNWVMtekZsZTBBWE1nbkRFUWJhTl9B?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "BBC",
@@ -6725,7 +7077,7 @@
    "sourceName": "TradingView",
    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRE8wSGo0M2p5T3g2NFZZOGZvdGFCV0VKd091NlRMaXloaW4tT01fNEdJdzdTYXF1dmdxTVc1MVdJRVNvS1o5Z1piYVlVeW9XaFoyR2Q4MmU5N0xMajVuYVFnenZZN2cxNnItbElEczZGeDVDdEpHck1qRXVvbE1YZ0RXSmh4VUhXRGRQRGRXYnd6ZGpOZWRZb1VFd1BIMEdPVGxWNTNiYjYydkRsSlE?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Verdant Resource Partners",
@@ -6776,7 +7128,7 @@
    "alsoReported": 0
   },
   {
-   "acquirer": "Zydus Lifesciences",
+   "acquirer": "Zydus Life",
    "target": "Sintetica",
    "dealValue": "$253M",
    "valueUsdM": 253.0,
@@ -6869,7 +7221,7 @@
    "sourceName": "theopenpress.in",
    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTTZlR2FhMzg3OWdyT1Y5NlhLaUxrczhmTEN3NEI2c2JZRUdxWTFxMHlkQlhZVXZNa3h4djdHamZGdWtEX1VVbGIzaWx6aDlaVV9lNVJRQWlfSHpBbXM1dy0yN2hMOEZhTlV0Q0hrWFlmLUlHek5zZzJoLXdyUWV2QVUwaFNpb2lXOUdBRUNIRlYzVnVhX0E?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Ellacotts",
@@ -6885,7 +7237,7 @@
    "sourceName": "Accountancy Age",
    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc2ZadDc3OFdtcDRPeklCN3lBaXJkWEZEbGxuRTJ0amdDSWVCLWJiLVRLMFdWOXgzVWN5UzdzUUJ6dGU1SEx1ZUhYdjBsUnZBbXZCaUxkN296MENhVGZVd0xUc0ctaGhyRU45SjlJRzhKM2FXMC1JaG4xdVphcWx6bVBMRGtSeFNzVWNSNHgyd0d5b0hvYWdjN2xR?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Mee Industries",
@@ -6933,7 +7285,7 @@
    "sourceName": "Wisevoter",
    "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSnZyWmh2WUpMdVN0OWtkM2pUdFZxVVZKNVg2YzRBYUtHRnRhdFVSX25GcHQ3VjdtRC16MnJFTVFEb1EwUVdBVVFhUWkzcjdNaHZJVVc5ZldXNEhRMVlhMXlQVFA4a2RJZHNjNXBlU25vaW1uaW05R2pnZGVELVZUelBpWQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "HLB BioStep",
@@ -6997,7 +7349,7 @@
    "sourceName": "ET EnergyWorld",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdnEtbnNWaFpyUjZKWDZycnFzd3NRZU93QmtCRUNXakNBeHZ4UGZ0ME9MdHNXM25HR296VFlvYU9lSTZOS3BlcVA1MmZlWTY2eEdFM2F1cGV1WE9rRVYxamVzcDZfR1B2Qnd5Y1YxQUtaejhiZGZtdW4wcWpCVjJja1F4bFNjcEhuUDFOTEl5ei1VX0t3dTZiZWhqYzd6SlN3S19JQ1hGd2lUZVdVb3lBT0t1NG5Kb3RENXhpdmFmd0x3Z3NHYS03NnlRR2xzVzl5SEJWazhmZ3QyUG1KYVVmN0dSb254UGRmbEHSAe8BQVVfeXFMT1FnbDQyZFo2NW5jQmdaQ2Exc0p4a1RJYm9lSEVkakJwVEdQakFIV1NfZnMweTZMSWdDRDNWN0FIMjdrQ0ZZVTBtOUZSMnpBOVdrMnNKWXJnSXZIZTJkRUdHS0wzc2FiUHNzby1qckZKVklWeVE0bHkxemxiOTB5eU5PSnlaVktnVklXdGNlVWFjTVVQanc5SHdFWVpHdkVuTm5zalVKaFlmcGZyakdGMThpZ2V5T3VjaW5JTkhTejZWWnBIWThPSWxrMjRCUXFoSDhRaWtTY0xxbk9WU0k4Rk5rQlJYMmljWXZRcGJDUjg?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Sky Frontier Foundation Group",
@@ -7141,7 +7493,7 @@
    "sourceName": "MediaNews4U",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcHc1b0R0RFBsbUpvMG0zbzRPbm5qcXJBSnVwYXg4el9oRFBXR3JfSkp2UFlZUDgwaXJYbnZFcWU3M0d1cG83Nmk3LV9nRVpfYlhfYzlYcGhReFdUUlZvY2xRYS1XQTFXcmotQ2NEZjBUdUlQNWQ0NEpucEIzXzR2QkFLNHM2R0JCaVRkVXNBZVUzZUpZSXFJNlVxdVlCMFVqVkN0elZtY2xjU2tyX2R2VjhMR01raDVPd2VlR1FCZkg1OFRfdktaTXowZUpQYnk4Ni1N?oc=5",
    "feed": "Google News",
-   "alsoReported": 7
+   "alsoReported": 3
   },
   {
    "acquirer": "Adventure Board Resolves",
@@ -7157,7 +7509,7 @@
    "sourceName": "TipRanks",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM0JEWVczNGpGRVRTRDJNcGpwRHlnTEI5SjRwWklhTFFSUGJyUE42TkxwRy1rSDlyblNnbWZlSnV3OTVMUU1EQjZjQXlUbGRlZUVxTE1wMTRpdEFLYnQtVWlHQ25kX3Z3eWFDXzlad2dGdkF5N2ZzdEVSNktzRVRPMjV1dnNYUmZNT29Gd3lhWEd1T0h2Q005bEYzQ2FBeWZneWk5U0hadGo0azJMNUZkdVhVbE5FS0Yxc0t2cHV1X1A?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Colas' Subsidiary",
@@ -7429,7 +7781,7 @@
    "sourceName": "Macau Business",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdDl2RE93NjBZREdJSVJOTnYwdEtPU3dZZWpPNlI1Y2xuOWt6dVlrdGU1NUo3SFFyQV90NUhoam16VllZa2dBWW9XS1dZeUJ0UHc2Q3RFUy1iazlwMm9pN2NsNHRwemx1eXRFMTVtSGUzdjVaTDRnX3ZiM2oyODN0Z2lqek9CSl91bmZja19TNFFFUFFuWTkyaDNWMGtTczFEeGVrSjBxcjBod1NUckdpUUprTk9neWtpOEZLakYtTEVselRPaEtFTFktM3B3OW51SFMzZ2RuOA?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Nielsen",
@@ -7829,7 +8181,7 @@
    "sourceName": "PEI Private Equity",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV0RUQVpicEhFWGo3ekVFMC11UTBsclM2a0x6QTVTS0xhY0tRWUF2QWlSSFlFZHNIalVHZ2ZibzFZSmVaMjFhNTlQNWRqZkhtSkU4QktIdHJldFNyYmJNOFpvb1ZkcUZ2d2E0eWFQR1NDMGVPQXhKN2haN1BiUzFTQjJ3OXRObzJRZXM3MnZkbmNjc2dSUzZYR1htRVRxdGhDUEM1QmN2WElRb0NOdGlvRkJfcw?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Zydus",
@@ -7860,6 +8212,54 @@
    "headline": "CRH agrees to buy Australian aggregates firm Karreman Quarries",
    "sourceName": "Investing.com",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM2w0LUZOTkh6Q3kzZFhucWFsT0N6Wjk0UTQwaGFnNEJGNGNKZGJLLXZXRkFOc3FPYS1DQXh1WnJRa2Z5QkJVSWxLYXphaUZhTDRWSTBVU3dkWFRuYXlNNWpBUE1FYjZleEROY3BCXzB5V2s4UmtjOF9MR0JVcXlTTFZteFVzWkpuOGtvY080SjhwNFJlanBqZkt3RU1OWmZ5M3dLRzV1bXVGRzdwVzFaZFpsY3lnU1NHanpj?oc=5",
+   "feed": "Google News",
+   "alsoReported": 1
+  },
+  {
+   "acquirer": "Lindblad Expeditions (NASDAQ:LIND) Surges 25% as Advance",
+   "target": "Company",
+   "dealValue": "$41.0B",
+   "valueUsdM": 41000.0,
+   "announcedDate": "2026-11-30",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Other",
+   "region": "North America",
+   "headline": "Lindblad Expeditions (NASDAQ:LIND) Surges 25% as Advance Agrees to Buy the Company at $41 a Share",
+   "sourceName": "Kalkine",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOWNZMnpuUUtOb1lNWFp1QXRfMlltaU9jRVBraEkxcnQzVVcxcEhqUnJGS0hOTmhpbm9fR3JQUU5Va0ROTjY3bmpFOGF5YmFhMDl0VkhvZGpTYWJ6QXJTNnA3V1hua0pqRm5OelZGOWxYaUVzRXEtWkd3SmM4RXEwQndNMEtsb0g4X2pNMFNYWUtXdjRVZTJGMnRuRWk1bFNEWXhIV05UdTFvT2F3NllXdzFwSHNabTF3YlBKZE1yWWpHWDVTVDhhbjc3NXFhZw?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "Accenture",
+   "target": "70% of Volkswagen",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-11-30",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Transport & Logistics",
+   "region": "Europe",
+   "headline": "Accenture agrees to buy 70% of Volkswagen-backed IAV, Bloomberg reports",
+   "sourceName": "Digg",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mMjU0ZVdCYkZRV3BRVEZvOGg5bHRTa1hKcm9rQWFEdGR1ektqWjFndDMyZjBXYlRLVXc1VWZYUkVIaktwM2FOeFZTMlBsLXdqVkE?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "Zydus",
+   "target": "Swiss co",
+   "dealValue": "$252M",
+   "valueUsdM": 252.0,
+   "announcedDate": "2026-11-30",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Other",
+   "region": "Europe",
+   "headline": "Zydus to buy Swiss co for Rs 2,100 crore",
+   "sourceName": "The Times of India",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOVEwR1ZjTUtFRGNldzJ0V2dvVUkwNGpnOTVQaG5kcUlGX2pJT3VlY05OaXVUS20tYktWSE9JNThydTd3UUhHN0dlVDBlYXV5SDhOUjJnTnY3RXN0WUNiek9SNW9wQUV5RllqOC1UU2Q0RXpValM2ZUFZSFV2aGw1X0pjRDJUaENBY2tHSmlHVjM2ZmJldGVzc2ZpbFo3SXpkTkF2YnQ5LUdONVl1Wi16N0pVRDNUeUozS1k5dG9QZ2RFdEHSAcgBQVVfeXFMT0tCWnJnYkZyd0psanlObUl3REQ4Qmp4NkgwVmZ3STNvaE8tYnI0WWZSU1dTSlJQYWp6cnYydGNaRVF0blR3X0lnbFE2dVlldlZGZjF0Tndld2tCYjFDM0NoTG9mZWl2NUF4X2VwNzNnR1hBTDhwSFJOMllYTTVwZmZfVmRzTU5ZaXJ6OGZhOXFFbl8tTmR0NUU4Ym4wcDUyOVpPZnNuTDN6TmRkQVpsSzFobDBNR3QycGxXTFpqUFRzMHA3bmhpRXQ?oc=5",
    "feed": "Google News",
    "alsoReported": 0
   },
@@ -7941,7 +8341,7 @@
    "sourceName": "Sports Business Journal",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbTlWS0VyX1RRZ2VrelJ1Z09wLWN2by1mR1VXamJJc3JUbzVhNTNzYXZtQm5PWEtvOWFMNXp6UGtKVVlaLWZmSEl2ZjRkM3RvcjVLRWhKQk1RRmhScG1sb3VxTGdWNTNHZ0h1NTdPd19Fak5CZGNrZUtsWmFzNWR6Zi1PdFpJX25jdHdjYXlhTEF3d01LUDdERGxVQW9BMUZTVmVnaUw0U29scWw1SjdfN1c2T2VMUHoyU0Yw?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Chehalis approves internal loan",
@@ -8053,7 +8453,7 @@
    "sourceName": "Multibagg AI",
    "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVWVDX2FONnI3MW5Hb3k5SE15RFhLSzNqYWpmTmVPeWFJSnc3czF4UkpIenE5dlpxM184LXNqSENHYkpNczY0RGJkbldzR2g5OUJWU3dDTmo4cHd2c042VUlBcVJWTWJsUEVzN1FHN0c0WXFZQ1hGNVZlUjJ5VWR2YkFrYWFIY05yUlduZTFNQ3VmSlhNNVFXTmpuMVpnUlMtdm0zOGF6dEJPa0Q3?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 2
   },
   {
    "acquirer": "Craftsman Automation",
@@ -8293,7 +8693,7 @@
    "sourceName": "London School of Business and Research (LSBR)",
    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHVBZmNJdFdsSlpTYzd5Rlk3TTFqV0h1UDNEaVV6SlFXTmxPTTVldG1KcmNUcnpuNWZGd1lneTlqQlRSMTZEdkxsa0ktTFRWZnlXenp6UnBneHpqRDhkcHJ4MEFWX3FGQ2lkTmRoOXA2YTNvN01scWQ5NGVWQXRsMVRUUHltdXpINkIyaThLMzNXdjVrcmVtYXF2SXVHZzBmT3V3a01GX2JhLVMxeE03ag?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "BC Partners",
@@ -8325,6 +8725,22 @@
    "sourceName": "PEI Private Equity",
    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTTQ2cFc0YWRoYnYxQWtWZTJsYWpLd1hwbldCYWdqcjBual9weDZ4dHZVTGdWN2JIb2ZkaDFocDhGN1U2OUZEX21RT0g1UXJpekZBblc0anBXajFmeFFVZng4QnJlMHFObnQzRkZ3UUFVX3h5emtndDNVdkJKcFRIeDF2U0R2MDR0RWxxSDRreHZHMDVTbXU3RjM0NDlVYVVrTGswdi1xdE5qMUZ3Zm9tcQ?oc=5",
    "feed": "Google News",
+   "alsoReported": 1
+  },
+  {
+   "acquirer": "BC Partners",
+   "target": "Stake in Bryson DeChambeau Rep. Agency",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-11-28",
+   "status": "Announced",
+   "dealType": "Majority stake",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "BC Partners Buys Stake in Bryson DeChambeau Rep. Agency",
+   "sourceName": "Women's Golf Journal",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU02U3Y2Njh0VUpqeHU2SkRyaG8zOE9DNG1vYnZmYU00Wnc0OHZ6a3VqRmduS1pWQ0NhS0lOZFBnTXhFZXdDcC0xTzJPNklyV1hEaFZMZ2ZlLTkyaEFQVGpWY0o3Z0hsMDNWVlZMRE1CZEtyWm5TdlFXaXZKTnJCRWtXOEtxV25xLVNWMHBHRlVQXzhGbzlrMkMtdldyVVdE?oc=5",
+   "feed": "Google News",
    "alsoReported": 0
   },
   {
@@ -8340,6 +8756,22 @@
    "headline": "BC Partners Buys Stake in Bryson DeChambeau Rep. Agency",
    "sourceName": "Women's Golf Journal",
    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU02U3Y2Njh0VUpqeHU2SkRyaG8zOE9DNG1vYnZmYU00Wnc0OHZ6a3VqRmduS1pWQ0NhS0lOZFBnTXhFZXdDcC0xTzJPNklyV1hEaFZMZ2ZlLTkyaEFQVGpWY0o3Z0hsMDNWVlZMRE1CZEtyWm5TdlFXaXZKTnJCRWtXOEtxV25xLVNWMHBHRlVQXzhGbzlrMkMtdldyVVdE?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "Puig",
+   "target": "75% of Parfums de Marly and Initio",
+   "dealValue": "$1.3B",
+   "valueUsdM": 1296.0,
+   "announcedDate": "2026-11-28",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "Puig to acquire 75% of Parfums de Marly and Initio for EUR 1.2 billion",
+   "sourceName": "Premium Beauty News",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYlRMRjlwSmRTMF9Pd0UwYWM1N0xZNGRUZjBlWXVUUDh4V19YZWx3UXltcU1IN3U3ZUx3MnprQXE3S0FtOEJNTG5JWkN5QmdSckt2eWRwQlZ5aGlIQ21vX2RPQjVIb1k2WkJGMkF2d1J4WldZdmlwamdoeGt4V0Nicw?oc=5",
    "feed": "Google News",
    "alsoReported": 0
   },
@@ -8805,7 +9237,7 @@
    "sourceName": "kalkine.com",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZnh3a2xQMGc4UHdNckRqemo4Qmk5cVg2RVhPSEwwcnBvUGNUSTBVeUxCYWlZdm9VRVpIV3ZpalBBemZBU3V4ak5nQmZfU0lYWmU3NEZOdnVxMW9LQ1VBTGh0TENHSmwxY25hSUlLNjdWTU9lcW9fZmtONGpNeVhJcWQ3TUh5Zy00M2RXNWE2eGNFSkF0WjlfRFVESlh6cWZKVkE?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Newlook Capital",
@@ -9397,7 +9829,7 @@
    "sourceName": "PEI Private Equity",
    "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbjlqdDBEUTFpeURNSnZGMHBhN2dmbGxZejdDZDN4amhMdmQtMHpvUGplOWRZaUJzUi1rYjdhSzIzRmpwRFZJTkhPa3M3djBrY0NvX1V4dDBPYUp4TzVrY0N1RXdsMVdBZFVIZlpyaVk5WGNBcHZYQ2NfaHlWTzlQYVVNT2dVXzByLXA3TzFoVlRLNnpLc1c4?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Apollo-backed The State Group",
@@ -9413,7 +9845,7 @@
    "sourceName": "PEI Private Equity",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmV2VExnNXRKX0xQY1I4QktPeHo0U2dBV2d3ZFZNeW1nTWJLamlneW0wUEdlaTJVeEdkcTZCdGJuZEV1V3VxclgySVNFQ0RkbXBkcGpCWXFsYUg5WUlGeFl6VHZPS2xMT3NlYy02dkVGU01DSFN0dXZ2S29rdDUzUHQtZl9JUm5iRF9fUUIwTDVvSTZJakdkTE1YOUhCSC1kLTM2VVFDWDQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Brookfield-backed Modulaire Group",
@@ -9429,7 +9861,7 @@
    "sourceName": "PEI Private Equity",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNkE4Q1hwTlRqY0NwQlY2S3RaYmZ3QUdzaW8zZWNLOE5QUThWbGRmakY0TnI3cTlzcmZST0JtckcxRlRFbkpqZGs0TEM3MW5QVWhjR2Vob2dVZUFrT2JIM0lwR0ZwTjlBTWNoTXZIT2poVUFTYUNLRmgyM01aYTNxUkFYdGt2VExMWXlxVVRuZmNTSmN1V3dTd2htcExCWlRuRkFB?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Piedmont Healthcare",
@@ -9477,7 +9909,7 @@
    "sourceName": "World Oil",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORl9kSmNoMk9DSkxzWVoyeGdkVmg0d1FQWXloU0IycVlJdVVqUE9XYXEyYU05WmFjdUJEY1lOdU1LRnV3OUswSFlSZVV2REE1V2x6LTN1QlRhU0pQQXFiUFp2LXVtWll0b3hQYzhERVJfS2YzQi1MOHMyUDFqOVd6TXJ2MlYwajVYekJTbFZhOVY0MnpGOTFPX1VPVnpDWklvUlZmNnhnMW90THdIM2NBTkpfeGNDVWR2SDhrNG53eGNzWHA1VFFZdjB3?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 1
   },
   {
    "acquirer": "EnergyVision",
@@ -10741,7 +11173,7 @@
    "sourceName": "PEI Private Equity",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LX2Y1Skx2MWprdzl2UFVjZ0IyUURnMGQwMWRVZDV0WUQ3cEtNaFQ5emJ2bkZnWkc5aWFSMTBJTV9tVU1HbFV2X3lRSUxkSE5rakVyeXM5RXc1blc5VFVkSw?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Meridian",
@@ -10757,7 +11189,7 @@
    "sourceName": "1News",
    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZTI1aTVDcWhWNWFROHFNLVF6dFlObVk5bWpsYndLNHNrcFBlUjBfdks5YnFWMGFOOEptV1JqRVJRTmw4TDEyRkUzWmxnUzg3ZnZUZFl2WVctcU56TUFEemczQTFrWHFmSG1va1lvNEt2MzFweHc0UVNNS3B4MEQyeE5tVWJTUVVTZ0hPRmxtWmc3YVpndWFBX0hiUllucDU2?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Sanofi",
@@ -10805,7 +11237,7 @@
    "sourceName": "Crypto Briefing",
    "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5neWl5Q29iS0p1bFp1a0FFQmZyZVNfczMxdmtJaFA4SThzcXo2WTcyRlZubHRRckY4ZkpvejZUTEdzc0FoR3dtN3lpeXR4Ujk1dm1WQUxvNGs5eWZvM2ZGQnh5aVNhWkpxODhETnNfOTVhRUVTMjJ3VA?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Primary Hydrogen",
@@ -11109,7 +11541,7 @@
    "sourceName": "The Negotiator",
    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeEpJcERQc2NoeWQ0cVVDM3ZDTDNNbXljaXM2OWN3VnBmZHRnc1pIYjJ5ZWIwZmJ4eGtBd1R0ZTlucXRMLVhBVU9zRFo0WTRzbnN6bVhJa3AwemlzMHA2cDN3Y1V6OF9UR2RsZWlLRS00QjljM0JhTjhhMFVGdmNubm9NQy1yek1JZ0tMN2psbldYS1kyeG1RM1N0MU5jVVR5VEdNMS1DQUhQbDF5MlFuSXN3?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 1
   },
   {
    "acquirer": "OpenTable",
@@ -11429,7 +11861,7 @@
    "sourceName": "Oskaloosa Herald",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNNmlKeDN0UjVKMGxDZG5reW5WalZ2Sk5CMVdNWWlfWEMwNWxKeGJxUXRrMU9Yd0g4U1JnczU2TEctZDRrUENvcHNDdlpKVjhIb0hWU2lRaVJPdzVFaXFYVEFfdmpta1NydmZwMUhqQ1NrYV9peFlWZ0tLNlRLV2FneVROVkl6aUViWksyZnM5OHJsT3ZoZUwxcVozb08yYzNVUjB5OWNYWXNqSWxQM3RqV1FCODV2NUpYZzNqNjFfeG85MldqY0lBeGVJeDZUY0Z6SUt2QmJsejRsRnowRjlqdm5pbWUzdTZuRFYwX1RISUlqbl9BamxKQ2VTZjROdw?oc=5",
    "feed": "Google News",
-   "alsoReported": 6
+   "alsoReported": 5
   },
   {
    "acquirer": "Al Gore",
@@ -12533,7 +12965,7 @@
    "sourceName": "Business Wire",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUWFJVTZuY1NsNm5Oc0tQM2VZSElGb3VzbmFaY0cwZjhQS29kRGdnNURlOWFadGhCVW8yX3dfX3ZabWpUM0JWd05sUVg3dnFhdUpURE5QNUx3ZURfNDRKNVk0SjBaQ005dUVWdTFGZDlrUF9aSGltNE5qcGVWWHlOcEgyTGd3bUJ0ZW9sdm16Uk94NHBLUUtGRVlJam9vX2FvNDdUTDZTV1p1aW1ZMGtpRlE3YW9RRzViVkdiOHNsZW52QXYwYU5VM2dTLTBpNlp6OVhYWEVXdU5Tdm43TkFnaTczZVF3Tm5kYzZrbjZB?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "LS Power",
@@ -12693,7 +13125,7 @@
    "sourceName": "PEI Private Equity",
    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOczhJTEZleTVvampzbU85MFdLZjFoM0VCY0ZoR2pIbEZMeW9HZHowS1VSNXREN3FweFN3ZXZ5Q2hjSG1IZk40MTVJNFpHb2xRcUlWaEU2anc2b2lEeFR1SFEtLXBQdHdYSEctT0RZaGJSanlTSmEya0hJbW5wbVktb0dxMG1xbnJTTlB6VlpHMFJmX1Q5U2twTGdzd3BGckZ1VUpoWGVmbWJ2LUs1NWc?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "FPE-backed Intragen",
@@ -12708,6 +13140,38 @@
    "headline": "FPE-backed Intragen acquires AspisID",
    "sourceName": "PEI Private Equity",
    "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeDBtMW43c0hwa0pLUkl0VngydWJPR2lxSFBFN3pXRklfdHk5ZzVXLUt3ZE15YUJUbUJ2aUpDOHl1QUNOTk51VUQzTE92Q0pBdjROb1F0V1VEc3ZZNnVSY3JSV29JcERsRGFIWEhPcUF3LTlmd09DQkdRN0NERUpDRzZOMUhDSzQ?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "LS Power",
+   "target": "4.4 GW Natural Gas Generation Assets",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-11-25",
+   "status": "Completed",
+   "dealType": "Asset purchase",
+   "industry": "Energy & Utilities",
+   "region": "Unspecified",
+   "headline": "LS Power Completes Acquisition of 4.4 GW Natural Gas Generation Assets from Constellation",
+   "sourceName": "Yahoo Finance",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV1FvTThkR1JjR25yRkRNRVJCeEFlS3BCY09KZVc3ZlVUd05wVHhhWlYxMlBobVRoQzhYN1pIUEVNQnFWSzhIZmkwaENLZWU2QlZrQ180NEt0NTVjZ3dIbm1fUDZYRTQzaXpFYzN6Yl8tanowNlY5XzdFRzdPb1NnRG1UazJrR0J0MWVpMkw3UUtoWkU?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "G Jerambhai",
+   "target": "AI Champdany stake",
+   "dealValue": "$326M",
+   "valueUsdM": 325.7,
+   "announcedDate": "2026-11-25",
+   "status": "Announced",
+   "dealType": "Majority stake",
+   "industry": "Technology & Software",
+   "region": "Unspecified",
+   "headline": "G Jerambhai buys AI Champdany stake at ₹27.14, below offer price - scanx.trade",
+   "sourceName": "scanx.trade",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTHVIYjRUc1hXRlNwWnBzR0lSNlVqUHpCRk0yOVZFTWJoQl8wN09CM0NlM3FVZGhsNnJDemUxNW5DWFVldW1vc2VKbm5iS3NRdGFEcnNtN2MxeXJHTUdLNHRubUtBcU5FYklDamZVSGVqVmNHTU8wVTVSRlFJUG9pby1hbXBGTV9may1nVmRDMHRwU2ppbjRHSG9XY2tNQzRaMS1CX1B5MFFLNy1MMHpqOHpobl9uam8?oc=5",
    "feed": "Google News",
    "alsoReported": 0
   },
@@ -12758,22 +13222,6 @@
    "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRjlCYjJoLWx0SFl4ckNCMk5KSU5qODdZZ0VCRF9ZQUVfdHhxMHAtNVR4ZkhPZnUyTlRuRjdFU0c1TFRFam5UNmVQRm1EYnBFa2dyMEZaNXRiU2NVWkhDVURHekxVU1MydHo3d1dqazBxc2VRMUlpM0wxMXBUTUo5ZkRITlY?oc=5",
    "feed": "Google News",
    "alsoReported": 1
-  },
-  {
-   "acquirer": "Sanofi",
-   "target": "Insmed",
-   "dealValue": "$175.0B",
-   "valueUsdM": 175000.0,
-   "announcedDate": "2026-11-24",
-   "status": "Announced",
-   "dealType": "Acquisition",
-   "industry": "Healthcare & Pharmaceuticals",
-   "region": "Europe",
-   "headline": "Sanofi agrees to acquire Insmed in biggest pharma deal since 2023 - upi",
-   "sourceName": "upi",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ2UyblB0WkE4RWZfcnlHd1B0LXJXZW14c3JFb2pfLUpJanNPb1YwUG0tRUR5WWt1dEZrby1jTFl1MFpaVHVSUnhsWnFUTXlla2JYVUdRRVI2MHY3NXppWERvV29qYU9mOWFGRFU1c28xd1RhZk5HN01VV19sc2pMTGlvX3RDbzY4bXA4bXNyN3FNbExKbmV6YTdTS1IwRU1laV93OUhfSTFiNnZPT3NlcmpHWVlXY1oxX25lcnFKX1RMTDZMcEVz0gHMAUFVX3lxTE10VlI3NjNqZVAyY3hVSkdvWVp1TlI0SkRBc0ZxRjQtRGpTdjNXc0JxM0diTGx2NTlOZmlMT2RiRkVzXzg4Tm9fWlFqNGM3RWxWa3hSekVZblcwUkdsLUtfRFlnSzlnb2J0cWJPNnhlZzBMNXBPeEw4MUE4dGR3YnROemJGRWN5aUJCLXlPcEVOZkhiVGdYdmZzUWhVdDJTZ3dtQXFJRHNjdXY0QmxpWXFhamc0Q0w0Mk9BVkh2b21aZ2EzYTJtRzYyZVF3UQ?oc=5",
-   "feed": "Google News",
-   "alsoReported": 8
   },
   {
    "acquirer": "IRH",
@@ -13285,7 +13733,7 @@
    "sourceName": "Free Press Journal",
    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1NmNmZlOVBNLXhWdTUzZXhtbEZpS2E0NWstV1VKclozek5Rc2o0SWlyRkk0NXA5YUZSVHJjQnc1SG5CRDU3SXZaZDVTMENiY3d0N2ZqQlAxNUxZM0c0cjNJT2ViLWg0dUtnVGh2N0RHZE9halBneHVCODRwcExTZ3JxNXlpbTc1U05xUFlfSWFKM3MzdWx2WThVQ1llek0zaUdDeVdkMHJUTlZPa2ROWVZQZEc3a3B1R1RLWDl3TdIBxAFBVV95cUxNczc5UVJocGphWXp0aE5HXzJVcGhmMU5RZ3dNTFYwblJRYzRHQW1uZmgyWjhYLUNRcVVhVDhKWDdvZFU4WHdSVmdTTkhEanVmRGpKeDhxTEdGSVRBVEl5RTIwSFZnQlRkSnlTdmtqX1hEaTBBeHdxVGN5TVVCMnJsazB1SG0wTm9LS1NzeS1CVkF3eFR1T2drSWhmdTFUaG8yNng0T2xjSER3STI4alRNQ09jYmZQekl1bVV2WWJQM3MxNWg2?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "3B BlackBio Dx",
@@ -13397,7 +13845,7 @@
    "sourceName": "TipRanks",
    "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS2xVeFFrS3Jud1Z6S3dKQnBHX3pNLXZqaXF5d3R0ejlNSXFLZWNQZWliNDBkSlNsQlpGX0p4Y2VxTUFsTzRWaTJkaUJ5YmN3eFNYU1k0ejUwb2JJYWVMc2hEMTRrdUVMRFB3aGQtNGJoZmwtOEQ0UlFjU05LbmxmQVVtTzdVeGNhcWVJbDlNdlJOMWNKLXJla0JBTWxqMWs1cmNvckQwemR1SnI5T29ubXpYamZqRDRPYnA2SXpGQ2l3dWdVRHc?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Strategy has",
@@ -13429,7 +13877,7 @@
    "sourceName": "SpaceNews",
    "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMkFndnh0QUNiRHMyc25BN3pBem1sc3Zpc1RRLS1NdjNqWHhYS2dwQlA0d0x4Z1ZIblRNc29GWUM0c055VlZjQXVOemZEUTFVZjdmc2dzMng3dGlaN3FlR3hRVVYzR2liMlVNOGgzaTZUeFZrTDhERTFnMWV6OUVCTEJ2a1FFRC0zR1EyWlhhU3dGQld3aUZZ?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Ford",
@@ -13461,7 +13909,7 @@
    "sourceName": "Unite.AI",
    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZTNOSGRkU0E5T3p0a1VxdWs5YWZZR3F2Q0pFUzUxTHdrZGhxU1NRdE1hVU9tSTlFczRrNWd1NnY3MHAwaW1vU1JhNElTamxtakdPaFJlRWs5NmVlZm12ZTR0NUV6Z3ZoSExadjliSzg0QzZIUDNSeWJURFFEcGVLeG00aGQ3Qi1qRDhMRzRNV1g1WE5y?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Unith",
@@ -13525,7 +13973,7 @@
    "sourceName": "StreetInsider",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQm5oNml6VnN2bVNIYldRNE1SeXR0LVh2R1J0dXY4Njc5YjAzdEVpSUN3MVFHclJKcU8xUVRabzRfQUxPVzhYWFNTRHNCZDZDbVBybFFWZWlGc0IyWXBXcjFHdk90QWNtT3pHZWs1ZjVkdVlXUVc2bU9GN3VuSXh5SENOT3VWZzhwSG1Zc2lqZ2lnaHJ3NWVYMXA3ZEZHY0pyTU1SdUFLa0lEVXFPMkRBM0pSYmo4Z25ybFRZN3Rxd3ZCNE13RVdyYWhvVzB4aGpTR3ktYVUyNmlsZw?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 4
   },
   {
    "acquirer": "Research Solutions to Be",
@@ -13749,7 +14197,7 @@
    "sourceName": "Inc42",
    "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPejExVmdBNUZOOU8tRVpMX1U1THJaT3NySHFVcTZjeXF5dmdrOUxxalVTaHpFMWpwVjZacTNzUFF6Wl9XR3c2MW02RDlPa25RbkFjelAwX2ZjbXNJdXdhZnRfVFc4LWN1dmhCZExNekZVOEJOc2twUFdxMk9CS1N1aDk2R3NsWkRENkx3RWtTMjlpdw?oc=5",
    "feed": "Google News",
-   "alsoReported": 3
+   "alsoReported": 2
   },
   {
    "acquirer": "California private equity firm",
@@ -14056,6 +14504,38 @@
    "alsoReported": 0
   },
   {
+   "acquirer": "₹14.99 Crore",
+   "target": "25% Stake",
+   "dealValue": "$2M",
+   "valueUsdM": 1.8,
+   "announcedDate": "2026-11-24",
+   "status": "Pending",
+   "dealType": "Minority stake",
+   "industry": "Technology & Software",
+   "region": "India",
+   "headline": "BikeWo Approves ₹14.99 Crore Acquisition of 25% Stake in Green Drive Auto Services",
+   "sourceName": "Autocar Professional",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcTRpMC0tdTdHVG5MckYycUhGTHhnLVN3MHRrN0pmb3hSNndqRTJJc0VTcjVjQnNMWHZOem5jVzlvSmtMRU1HdDZHUDRwQU4zUlVVenZWRDhncHg3U3YxNXNFaHJOOGVBRm9McTdOLXlpSGU5WXc3M3VrRlEta0ZpcTh1dXZRcTZVSUFyclVHUHFGSWlrWmFpMHBfeDMzYUpMLVZrSjg0Y2MwYWFpeGE3a3BPc2prcUNrWGo1dFdPMWhhQnI4azdz0gHPAUFVX3lxTE1TbnNtOGtkVW12UmFiYlBOdS1mcUFsdEFMSUFCTTdUVEVqQmVoeUpaYTRDejJuT0tWeFNsb2N0VkhyVDZWcGUwdWVMZFVtM3RUdy1adl9sMFMzRHF4UTVWY1BXOXU4bllPU1Z3WFBEX0l4bW9jQnJ2OG9DSjBBbEdkU1hQYTg0b2c0ODg5bm1ZZTlzQXNYcXdiempid01GcUdHTFBTR3VpWXRzMWV5cUNMYk1Dc2FsQXhnTEpwNFM1Vm9tZHRPdkpfZ3VGY3oyUQ?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "Sanofi",
+   "target": "Insmed",
+   "dealValue": "$175.0B",
+   "valueUsdM": 175000.0,
+   "announcedDate": "2026-11-23",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Healthcare & Pharmaceuticals",
+   "region": "Europe",
+   "headline": "Sanofi agrees to acquire Insmed in biggest pharma deal since 2023 - upi",
+   "sourceName": "upi",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ2UyblB0WkE4RWZfcnlHd1B0LXJXZW14c3JFb2pfLUpJanNPb1YwUG0tRUR5WWt1dEZrby1jTFl1MFpaVHVSUnhsWnFUTXlla2JYVUdRRVI2MHY3NXppWERvV29qYU9mOWFGRFU1c28xd1RhZk5HN01VV19sc2pMTGlvX3RDbzY4bXA4bXNyN3FNbExKbmV6YTdTS1IwRU1laV93OUhfSTFiNnZPT3NlcmpHWVlXY1oxX25lcnFKX1RMTDZMcEVz0gHMAUFVX3lxTE10VlI3NjNqZVAyY3hVSkdvWVp1TlI0SkRBc0ZxRjQtRGpTdjNXc0JxM0diTGx2NTlOZmlMT2RiRkVzXzg4Tm9fWlFqNGM3RWxWa3hSekVZblcwUkdsLUtfRFlnSzlnb2J0cWJPNnhlZzBMNXBPeEw4MUE4dGR3YnROemJGRWN5aUJCLXlPcEVOZkhiVGdYdmZzUWhVdDJTZ3dtQXFJRHNjdXY0QmxpWXFhamc0Q0w0Mk9BVkh2b21aZ2EzYTJtRzYyZVF3UQ?oc=5",
+   "feed": "Google News",
+   "alsoReported": 10
+  },
+  {
    "acquirer": "Alta Equipment Group",
    "target": "Jackson Group Peterbilt",
    "dealValue": "$399M",
@@ -14069,7 +14549,7 @@
    "sourceName": "Construction Equipment Guide",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYVhfTzVxb29vcW5sWG9VSnd3YTZpMlFKY05YNEFoaTdoVEw2NlVMU09wRGVEWWdkVk4tUUtJcWNaSkt4WElFMXZKWkhoQ05qUzFjSE5Kemlwd0NZNW0zOFAyWnhLdXhsOThLU2tkaHFtSlVCcFlxdlhFZFA1SF9YN0I0WXpLMXB6V2dWVTJqT1hKSGtpWFFNNDU0Skd0TTgtdUhJa3hUbGhrSWxRal9rN3o2NFBBZnpjSmtyaVN4VmhuMktCUmVTbg?oc=5",
    "feed": "Google News",
-   "alsoReported": 4
+   "alsoReported": 3
   },
   {
    "acquirer": "Shalimar Paints",
@@ -14533,7 +15013,7 @@
    "sourceName": "Bike Europe",
    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaUs5Q0RiajFadmRobmZhbXZKYTk3eXdtS3JReENWZjVBV1l3WVNMQmc0bXJpdmo3V3N0ZXJZNTUxMUV0X1pmM0VYNFRBYnA5ZHhKXzJGZG1KZGRuR1ZZcy1uOVU1MUdNaDZRSF9oZE5odmF1SHFsZkxwRGhZUFJTUWk3OUk5UlJTZUE1YXRZWVB1RC1xRmtDNERHZ3lXNEhkUFJscjAybk9pei1sOG5mN0V3?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Nasdaq 100 Futures +3.62%; CrowdStrike",
@@ -15093,7 +15573,7 @@
    "sourceName": "Moneycontrol.com",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOX2JDdHh0YmR3OTMtcjlsUlRpYUFzTDhRMnFUbXN4YXNFYzR1MUZETWhIU01lNEVoMzJSZ01WV1pGeHUxc3Q5cUw3LWp3NDZOWEdHbDZKMXZzenB6ZjdUSTI2UTRGZ2FFZXFxVUJXOHBwNk5iN29WZWJZR0xRQXozb1h5dGtzeGlrR1VGRnRtSTJFTXZnVnpuN2tQMWFGT1JjM1pKMFdqOHE3Nks3ZUp2WUpELW5aQmNwVEFkRmYxUHhIOU8zSEphX0N4TkdZbGlXQktnWUdhOXg1cWF0YV9LTTh0YlRxSURvY0HSAe8BQVVfeXFMTWNFYl9hWnQ1czJwZnR2MTF5dmdXZnRtSzVxb0NRTy1weXIydkZWZDZERVJKWFBJQVBjeXNvcWMtWkNlNG5fWVFUUUlBZmtMOU5tejBHMEY2eWMwQU5Pck1qUWY2aGVOVm5hWkZUeU5DR1dWYlFFajZ4N1JjX09RTmllakthd0pubG1tQXJ3NzZkNUQwdW5BYm9tQjRPQjVsdWVCZm9kVjVpOE9NelVtY0w4dVI0NjZ0SzdZcVJwVXY2Nkhkbmg4TFRuMnp6Z2NVdkhYajFaQTRKbC1UcXRUdUhVamxFeXJlanVfT2w0WE0?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 1
   },
   {
    "acquirer": "Indian Navy, Coast Guard",
@@ -15253,7 +15733,7 @@
    "sourceName": "SGB Media Online",
    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUUlPZ2hBVE8zQ3V2cFpnTUNJTFpiand2aDVBMDZrQTlCSW1PeHBtWlo1a0hHdXUzZENZMlM3MmxVQTZEU3A0WUxrbno1dUJ3UDYwaEhsRHdLblM3eUNIZTNzdVRkMXlubGZ3MUliT3BrZmVxSzBfMVlIT3A2Y2RSLUUtZGRQNXkxR05KRVRwQUlsX2tYMklsTUtn?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Svea Bank has",
@@ -15477,7 +15957,7 @@
    "sourceName": "TradingView",
    "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNd20yU19oaW5ScFhfTmNDVmxBby1ZNEt3azh0Q2k1WWhTX2pMc0trVUNuT3hINzZURlNETV9KZTRQYWVXVWZDYlhyeUp3N3kwdnJPRXIwRTlESExqcWtWbFBCQXM1cjV4LXcyaUhNM0pSV1B0X0NKdEhMM1lERGc0YWxLa3A2YUFEM09tMzNjM1hSbkNGOEFOTm1FSVpJR1FpTVFieXY1OHdKMUFqMk0tSTF1endiM080d2FSVnNnalQ5aDZkLXc?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Local Bounti (LOCL)",
@@ -16037,6 +16517,22 @@
    "sourceName": "TradingView",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRU9FVVRid2h6b0MyUi1fYVRSWFVWUkNTblhZWFVjZC1jUzVLaXFNVmpRZlJQNm51Rkw4ZDZqZ1kzblFuWVE0aXp1Y0Z4dU1BbURhdTAtX3NUM2JEVUUyME1rSm5qcTVYdGVXYkJ1M043M092aFllb3p1SWxEVHJiUkhxb29EWWNSQ1E4VEZKOGZwUmI0dFhHVzljMkd6YWs2VklPR3hXU2k4azFkeVVtSUpweFJVWENJVEd5VFJpTXIxSU5RaFJLNWtlWWtHWkVRcVdBbExTTkY3Tzg?oc=5",
    "feed": "Google News",
+   "alsoReported": 1
+  },
+  {
+   "acquirer": "J M Baxi Group",
+   "target": "51% stake in San Maritime; enters shipbuilding",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-11-23",
+   "status": "Announced",
+   "dealType": "Majority stake",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "J M Baxi Group buys 51% stake in San Maritime; enters shipbuilding",
+   "sourceName": "ET Infra",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdjRWNXdKWDFFenFWdUdobFZUa0xTUWZJMWExVThQNVgtalVGZzRzZEZXWk1KTExaU2J0ODVHZkdMN1BEYzRhdkFicU85aVFKemloT25VOW9FaG9OTGFtVFV2WWgxM2NKQnc0SERYemc5cWVSd0tDWDBfYnpwTWdXLXhpWmJIUmNYUGRRQWZObklKaWVRUW5Wc1lHd09saXEwdWMzdjNwSmhJVmdWX2s2NzhsUkNLMG16Z1BhNHFXUTMtUmE5OFBTdEdXa3phTW92WDRF0gHYAUFVX3lxTE0wQnJCSlJmM0VRTzgzYkZ2THpabkJYWnJUMVoweG9kMktGS09HZjh5ZkJudzRDMGpRQW0wSm9ZYkVYd0tJdTdETTFNZmh0VFAyUjRsUG0ySkY2OVpTUkNxdC1SaFFUdW4yMkV3cERXR0hTa3ZnMHVkLU1HUjFZMktMQkpONGxWRjRPZUpVUmpNc21uV1JpZ3ZUMTBNX1VDLVBENWxEREI0YWZCbk5wbGx2MG00dkFreFVWQzV4TE5hT2hVMjJqa1Rkc3BGemhYZWtwNFR2UmdURg?oc=5",
+   "feed": "Google News",
    "alsoReported": 0
   },
   {
@@ -16085,7 +16581,7 @@
    "sourceName": "TradingView",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY25EQThURFNBQnlac3VJdlpDdzU3bmR0UkNUZjFpVWEyZ3pNa2VZQUFheHUzLUJrYXlsbFdOMFpoYm9kSFJtNzRXRVNZZ3JoYmt5dkxtdGNSTmd2QTFTRjlVOEs2NzhLTVc2YTFaZDAxRzNjVnltVjlhU0c0Nk9lcFFUWnhvUm9DZVBIZDMtMTI1RDNqTUhKa1ZfRnJmeDZQZXRSSmoyU0xqUQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Texas Pacific Land",
@@ -16101,7 +16597,7 @@
    "sourceName": "Bloomberg.com",
    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU24yd25YZFJ4bDI5YWdNMmhqTkRMejRrNTFacTFic3lJOUMwYlhsZUNVREdsM1FlZkhLVkx4c0RZUnc1UGtHam90VGEyMzdUdUNEVDFUdHBYaVBOQjhfb3FiOHRJSWMwbFF5d2VFY3hYbFFtUnQ4OERJM2xrX0pITHlSal95TzZzRW05emh5WFpnMHczX3R1dUtQUjkydDV1QmZObm04ejZ4WjFKcG1FRw?oc=5",
    "feed": "Google News",
-   "alsoReported": 5
+   "alsoReported": 6
   },
   {
    "acquirer": "intelligence arm ran campaign",
@@ -16533,7 +17029,7 @@
    "sourceName": "Investing.com",
    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcUlJVDJRaThvQTlIaDNkRE90d2x4eldJRU1nZmNRZURjVlBpd2lxNWk1UlNtQ0VBRDBsX0dQaW0wSEtEVzRWMlJscnAtZmJVZXFBNnpwOHZvTzU2czdJeE5WRFcwZWhIM1dlX1hlMVBYRmtPOU12MHRxZ01hdC1RRkVzZnNPNEgtRVlSbUQ3OG9ncmJHOXdFWkdUaHhKbnJJbS10YmszRV9pY3BGTHhlSQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 6
+   "alsoReported": 5
   },
   {
    "acquirer": "SEALSQ Signs Letter of Intent",
@@ -16613,7 +17109,7 @@
    "sourceName": "Kotak Neo",
    "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN2xFajUxbVVoODUycWVTeTRZaWRFMzhaQUxmN3RBMWM2aFdkVGVuWEdMWVRmdjM4dkYwV0loUG0xVnhpZkZmNlMzamRYOXQzdWJqY0hscWNjUVVfclo4ZUZBMnRhaEgzUlV5R3dPSGRqeDNhY051OVU0eC1vM0hQTlBVeWFaTEh2MmpHS3JNMWZRRVNtRzZPa0EtdHhxZS1mU3FncFJCWV91WnR0dGJpVWlJVXQxOHpIM3FzSDFTMWxQQ0liOGJyWGdSdGU3Mm8?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Certification Group UL Solutions",
@@ -16757,7 +17253,7 @@
    "sourceName": "Reuters",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZHZtSGVEd3BrTkdBY0Vvcl9mRkR5UU1YQ0FMU21SWTZvM2JNSXRVUS1kNFo5SW80NXM5ZXZneTBLdy04aldsWWZ3Y3VMTEhwOEk2NmhscHhVVU4wekQyV3gtTHRtYU9NdGpvMXBDa2RyNmZGSVVzcnM0QVo2dEd2MDdPa3RFMkgwR1NIVnN4SHFMT3hadGVTVWcyR2F6NVdxMXc?oc=5",
    "feed": "Google News",
-   "alsoReported": 3
+   "alsoReported": 4
   },
   {
    "acquirer": "Chinese ZTE",
@@ -17205,7 +17701,7 @@
    "sourceName": "Insider Media Ltd",
    "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWm5oMmlzTzMxcTl2UFlDT3pTbHZKSGtaUl9oM2wwUGpqRFJsdDlEUEVXVUl5cnNNamFUTldvV3hjMWlKdS1QTFh0aVBWLUVWbGdLakN1RmRPYW9aREx1el8tYnp5OUlNeHhSaWFCU3lrcG96aVVKSUJpYzFCbExJWk9GcGZncEc3SEhwb3M3ZjUtTVM3RmY4MlJiMFYxMlNjVHJ2MG0xNEQxa053R2VCc0JKMnJIYkRjOGRUY2hLOWhkMHgwaDA2VGJ1cGQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "NeoNext+, backed by Repsol, reaches an agreement",
@@ -17733,7 +18229,7 @@
    "sourceName": "TradingView",
    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUnd4Vk52MVRadW0yQ1V6ZWtrM1l4R0FfTDFIbTYtS1JneENWcDlfaURnM1dscnp3SDR0b2FhZGdyMUdTbC04S09sNS1XdnpQWlJkLThFUVlBRjNxRkx2V2h6LXBnWXRjRF9LWXNLR0JlbU1zNExlVVVGdmhER1NLbzNCOG13RzJaX241bS12ak5JWTB1clZ0aV8waklmeEtFNEJGd0pGSkhIY0N6NVl2b0hjbElhdEk?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Berger Paints",
@@ -17957,7 +18453,7 @@
    "sourceName": "SecurityWeek",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVFRtTlFHMk4tLUt1RVU1ZXdJaGVtOE5Tc0l0bEhmVzhPNndya1k2aWVhbXY4eVJrSTdNY3l4cHp2RDZYakE1SE40czRNck9oYmdiMEM5dE1IT3BpVWN5bkt3dzJxcjZ5a2t2S0szMEE0N0hxSW5qUFhtejBoQXl6dDNXb1RnQnR1?oc=5",
    "feed": "Google News",
-   "alsoReported": 27
+   "alsoReported": 31
   },
   {
    "acquirer": "Japan",
@@ -18392,6 +18888,38 @@
    "alsoReported": 0
   },
   {
+   "acquirer": "Private equity firm",
+   "target": "Textron’s industrial segment",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-11-20",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Industrials & Manufacturing",
+   "region": "Unspecified",
+   "headline": "Private equity firm purchases Textron’s industrial segment",
+   "sourceName": "Golf Course Industry",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeWNDaExJRkM4b0VuZm1YSlpBQzkwZVJMcWNVNE5NeDFxUFBpb3QwUXRKOV9qdjhXUFpmS2ptYmRPYzdZRk51SGhyUUMyWmtPTkJFMlBaZGRFSmhlbzl0MUJjZHUwQVdwWDQtSF8tTEJJTzFLRWNZY09HVWt1dFZCeWc1ZjlfOWJUVXptZTFLU1E?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "Vection Technologies",
+   "target": "US",
+   "dealValue": "$14M",
+   "valueUsdM": 13.6,
+   "announcedDate": "2026-11-20",
+   "status": "Announced",
+   "dealType": "Merger",
+   "industry": "Technology & Software",
+   "region": "North America",
+   "headline": "Vection Technologies to merge with US-based zSpace in $13.6M deal",
+   "sourceName": "ARNnet",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMDRodWp4cXV1ZG95eExyMHFyaDhFU1V3b3IxMlRJcThCWmJKelRWaF9OOWl0RDF4TTN5RXk0Q2s5WTQ4UGIxSG1idVczTmMyZldkNnRnQldpNUlyeVFkX1ZldTlsczM5ZnJrV3lEZmhBVUhDN2hWQXJqeFEwY3R1aThPemdyM01rSllQaWc0eG5iU3lPQzd1VUZxMngzSFlmMDZ6NjdobjF3ZWJHcEk0cA?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
    "acquirer": "Hunter Group bids",
    "target": "accommodation jack",
    "dealValue": null,
@@ -18485,7 +19013,7 @@
    "sourceName": "www.businessofsportsafrica.com",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaUNPMVNkVVdHYWxoMnhQcFRlSWVtcmNjdWpFY0ZZWE8wcHR1QUpzZl9POHk0WE1zWFI5eGlGdzdLZ3VjcFA2MGlRYm85M0hKcUZvdkxzOVpUX0NpOUFraDdNLUREQW5Vb0gyVmo4bnNQU0JoQlZqY3QxV08yOVdtSGZwVTNxczA5OVpJSFc5Zk9Kd0ZqMkFhRldkc2g1LXZfNWR0YkN5alkzUDh2YUNiMW9oX1BTN2lwUnFKQzZyLWlhT2p4cnRXVQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 3
   },
   {
    "acquirer": "TPG and Corpay Agree",
@@ -18629,7 +19157,7 @@
    "sourceName": "FreshPlaza",
    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS3BXZXlsWHJUNUl5d2RZRUZfRklkSC05a0JlUE1xZ0l3THlSbE1zaV8yeEVkaFhEeEktcFZyZHFGT09UdFVpbXdLc3BTMTJqUVFsRUlCano5N093WUh1WkxKMFgzc2JhN3FFcDBQT3JPY09hWjRaQmRMNW9aUU4xRmNCZ0l6anB6RF9rVkc2Nk1DRjZsaUdraGJLZ2xRaEp5ZWVPUlJITlZId2xpRzlMUmdnRnhodw?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "EDF",
@@ -19269,7 +19797,7 @@
    "sourceName": "TECHNOLOGY RESELLER",
    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOckRyaGlPR0hTMnBING4tb0t4SWxxUHo2cGVzRXdlZmhSS0JFNUg1eWNBSFRkQ2FWYVJYRzJMY3YzbW8tSW1wbFpUN3gyTjZJUG5uVWpndDY1bUhTU3pyd014WEpkaGxPSGZaQlNMa3FOQXV2dWtQRnFJeTF3TkctU0lUeGxIdk82Ml84VFZtaThMRVg4R3k1M1dJa2d4eW0zOE5Vb0NEa3lXQ2RpY2xhRA?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Cornthwaite Group",
@@ -19509,7 +20037,7 @@
    "sourceName": "Moneycontrol.com",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUVdDUkZ4UHRaRTU2T2MwcDVkRUlKN1BsNjhCY19qNUtyd3Y0T3ZqcHlzRWFGclE3cVUya3pHR2U1SXJUZFVSN0kzOXdlQVJhQ0pvZ1dJVHpCOVQwdXVnbS14NkU3cWNmYkZIMXc2WUQ0cDlId1ZfRTd1RWY3b2pLVWRoYjhiSjJkdk1NbmJRMldhRnhkMXUxWnUyOFBURUEyWFdjYXhRTndrZFcxQkRrTHlBb2YwRWU0STRrQjV0bG52eWFOR1ZYRC1PYlNEcVJlZXREQ2tZVXkyNG1DcWJXZGVR0gHnAUFVX3lxTE9NLWR2ZHlVNWY0TUFTbWw3Q09OV1hSdWxaajBaVEpqYjdxLTdJRUNId1c4RWRBd19YWnhRb0xZbzhoR3k1MmVjN3VZMlJmVUMtVFpmMkNHRmhfQldudzFILUhLWExtX0ZBSEFBamVPMFdOUThINldObTlnMWVqeWpORGQ5R0ZPckpFT2NvMGpEaXU2R0o4YUtEaEd1N2l4aWtDLVhSZldrVU9NdUlHdDNNWG9acmZra0FCZHBlOVRCSHRNV3hUUkRibC1hV18tb3NLZTR5UDRaOTlUQm5pLUFhZFVwRTBaOA?oc=5",
    "feed": "Google News",
-   "alsoReported": 8
+   "alsoReported": 9
   },
   {
    "acquirer": "AIFA Signs Definitive Agreement",
@@ -20357,7 +20885,7 @@
    "sourceName": "Comms Business",
    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQel9qU1FkY1YwS3hfMU1mSTI3eVdxeEpGY3p2a212Y2NtcWZ1cTNRWU5jV19VWDVEQVd6c04xTUhTZDAtX1hucnV3NmtwaDBiN0pWczhpUHlaNXBzSVJHdDVJMUpjSmM4cUZBVzFxUUhuMTdSakJMejdwaTJWN2hzNlJJdm54cUppYXc5SklGZHVZZ3lRUGc?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Swiss PE Firm",
@@ -20469,7 +20997,7 @@
    "sourceName": "Moomoo",
    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOREpLVFdyVmNDX0ZybGxZSUtaWWpBZXJQcEl0cG9lREdtbllqZ05FRWR5d1NITGxkblFuU1d5RHZCNTNydm1tbXlMWWhDWVNnQjlrTHhqNWRvMGtYV2s5RW9DYzFMR3dsVk11M0hzZFJjcVdPUi1sSGdIeUxReVNSNzVPTlg0dHY5QjBaXzhaNXVLOWhmdko0WUVXbHlnSGhKM01YbHhub09seXYwNFpZ?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Serent-backed Raintree",
@@ -20568,6 +21096,22 @@
    "alsoReported": 0
   },
   {
+   "acquirer": "Partners Group",
+   "target": "MLB supplier Rawlings",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-11-19",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "Partners Group acquires MLB supplier Rawlings",
+   "sourceName": "Markets Group",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNclE3RTRzM3FFbW5TQ2w5VVQ3cW1XdnhzUDg1dEJDd0pQNzUyWXpSdFNnZXpfUEd2Y1NxdU9Ob2g5aXRJZ3BGVHpQUlk0ZE05ZnBVaUJ0dFBOOW0tdjNnbnpjSGtSQnRBVjZmT2pIMDh1QlVKUV9wMWpPTTljYjZEMmtUVFFkQQ?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
    "acquirer": "Puig",
    "target": "Parfums de Marly owner",
    "dealValue": "$1.3B",
@@ -20581,7 +21125,7 @@
    "sourceName": "Premium Beauty News",
    "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYlRMRjlwSmRTMF9Pd0UwYWM1N0xZNGRUZjBlWXVUUDh4V19YZWx3UXltcU1IN3U3ZUx3MnprQXE3S0FtOEJNTG5JWkN5QmdSckt2eWRwQlZ5aGlIQ21vX2RPQjVIb1k2WkJGMkF2d1J4WldZdmlwamdoeGt4V0Nicw?oc=5",
    "feed": "Google News",
-   "alsoReported": 7
+   "alsoReported": 3
   },
   {
    "acquirer": "Dacke Industri",
@@ -20629,7 +21173,7 @@
    "sourceName": "scanx.trade",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ1lwSTNRcDZKVUU0NUR1ZU54Sk5odHE2NjRqUGlHZ2FVaTFsVWFnMmxlNV91eFdRVkhJU21FbmZFcG55czRzTXRHWHl0TXJicXVscHY3WHFmLUFmaEVKRi1UbG1rbTc2ZTBlbzIzeDcwdG15bHlGSUo1TUxwVHBrVmoxYTZvR0tVc1BRRUpDQ0oyTUhuSlRTSkhwcGEtTFpXSy1VMy12M3lhcVI1enlLS21WVWVXNFpRdFE?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 1
   },
   {
    "acquirer": "Logisteed",
@@ -21525,7 +22069,7 @@
    "sourceName": "Reuters",
    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmF3MEVWZVZ3c2U4QU5JTTVwOGY3VWxfQjYyV255Y2t4ZnBYZ0xMaVdrLWo5aDZ4Vm5UTkpUV0M1YWk2NzZmMkNNamQ5SGpuenF5T3ZHZ2NxREdJSzZTN2hERUF5Y2xnS1BWeGxkeEpLR2gwa2FFa29YSE9tT0lSaHVfZEVqRno4eGZweGdGa2dWNlhVNHFza3RianE3LTBxVFJtSVY3SmJSbm43azhET2w2em4wRUI1dXI4WA?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Biddeford Regional Center of Technology",
@@ -22056,22 +22600,6 @@
    "alsoReported": 0
   },
   {
-   "acquirer": "News | Alan Bond's grandson",
-   "target": "Bethania Lifestyle Centre",
-   "dealValue": "$57M",
-   "valueUsdM": 57.0,
-   "announcedDate": "2026-11-18",
-   "status": "Announced",
-   "dealType": "Acquisition",
-   "industry": "Other",
-   "region": "Unspecified",
-   "headline": "News | Alan Bond's grandson buys Bethania Lifestyle Centre for $57m",
-   "sourceName": "CoStar",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT2tSVHdCOHVaOEE3TVBzSVZaUVMzVXdPdnoyeEFHU2h6dG9nRnNqRVdpNE4wWWp3d3NUYkc0Tl94LW5jMUdjUm9xNTFWd2J1a3RUUlBxSVQyVjZzUldQeGt6T3BicXlBLWlYU3N4cGVIOWdxV2JudUpKaVhGZU02Um1hUHc2WTRNbkQ3SjNyU1VpVlR5S0hwdjdXamhuSFk2SVE?oc=5",
-   "feed": "Google News",
-   "alsoReported": 1
-  },
-  {
    "acquirer": "Steer",
    "target": "US",
    "dealValue": null,
@@ -22229,7 +22757,7 @@
    "sourceName": "EquityBulls",
    "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOODNmQ1ZjYUpWcjBtX2ViODM0X3A3QUtQNW5aN3dOTjhXdkNHcUlaLUxqeWg4azh1bDJURFFWSG4wR1VXR3V4WmN6eEl6Zk0zdFFRNUVoWTdRVEhXWWN0cm1XUndFNHltRUhPM0VQa0ZpQ29SNHlVX3JPeE1CN2hrb3FoQkszcWZUVFFnclNaeTU?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Steer",
@@ -22581,7 +23109,7 @@
    "sourceName": "Crowdfund Insider",
    "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUVRERXg0YnRtZ2poaGF6MzJOVVZHWkR5Tzd3blhBekJQQlpPb1JFUGhGeUVvZmJoN291ZmtDTVpSUGZLZXI5eHNZclltQnB4LVhMZm5SVW85Z0laQ1lhaExWU3NURU50bW9pS0JCZHJCMzdPcUEzM3hKLW43d0ludENSSUtfSlZfN0t2eENhNXdLWFV1b1E4cE9wVVdLblpvdmlpeW84dlUwTndH?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Private equity firm",
@@ -22614,6 +23142,54 @@
    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd00xalFRQnNMVkJiaGpYdy1Ldkh2UkhFcWtxajlnVC00ektIYm5veXhGN3JGTW9WUUlRTjVaRWZIVks1QzNUY2E5S3RlcXhyV0hNYmJObUxlUWttR1Q0S0NMY1hpcVFBRk0zeU5yb3RqdHZqWU5ZNVVXYzJxRlVKT0tXMmVLNVV2VURGYkdlNHBkcmJwVXBaZTh2RmdWZVJna0RIQUx5OTVtMjB1ZkhqZV94TU0?oc=5",
    "feed": "Google News",
    "alsoReported": 0
+  },
+  {
+   "acquirer": "Steer",
+   "target": "US",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-11-18",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Transport & Logistics",
+   "region": "North America",
+   "headline": "Steer acquires US-based maritime and ports consultancy Mercator",
+   "sourceName": "Consultancy.uk",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUWNiSVRGWnF1RkppX050ME1yTk5nUHdRY2t0Q3pPa0kzMFFUU2hSRmJVU0dVN2RyZ0pOeEdqNnltMjRPdUNfSl9tVklIN0g1VjlNNFdLTWF6NWZpeUR6c2dIYjdLVjlwbW43RzFvVE1QSExsQTNPVmVQZ1F2UUhNb2F3alBxbVFWOFBWcnRPbFZGUmFiLUlkVjllV3N1TjB2Yy1R0gGoAUFVX3lxTE5QVWpRcWZma2p4WVN2cWw0Q2dfd3AyWEhCemxfSERCc3VEbnhCcEhNeVlDUVhtZGtmckhpZDRKQ1g4TExVa1ZUcFRVeE4xOU5TeE9XOVF3NFdLdHRQUW5iVDNDX3ltcmhCcHR2OTJaandtTG9qbnZ1MVVzaGU1RTlpSDJ2TndqV2JnQk01NHMzaUcwRTR4TEJvLVJUMTFjQkI5VTJvRVZuRQ?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "LT Foods",
+   "target": "US",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-11-18",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Consumer & Retail",
+   "region": "North America",
+   "headline": "LT Foods to acquire US-based Maya Kaimal brand for USD 5.8 million - People Matters",
+   "sourceName": "People Matters - HR News",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd00xalFRQnNMVkJiaGpYdy1Ldkh2UkhFcWtxajlnVC00ektIYm5veXhGN3JGTW9WUUlRTjVaRWZIVks1QzNUY2E5S3RlcXhyV0hNYmJObUxlUWttR1Q0S0NMY1hpcVFBRk0zeU5yb3RqdHZqWU5ZNVVXYzJxRlVKT0tXMmVLNVV2VURGYkdlNHBkcmJwVXBaZTh2RmdWZVJna0RIQUx5OTVtMjB1ZkhqZV94TU0?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "News | Alan Bond's grandson",
+   "target": "Bethania Lifestyle Centre",
+   "dealValue": "$57M",
+   "valueUsdM": 57.0,
+   "announcedDate": "2026-11-17",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "News | Alan Bond's grandson buys Bethania Lifestyle Centre for $57m",
+   "sourceName": "CoStar",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT2tSVHdCOHVaOEE3TVBzSVZaUVMzVXdPdnoyeEFHU2h6dG9nRnNqRVdpNE4wWWp3d3NUYkc0Tl94LW5jMUdjUm9xNTFWd2J1a3RUUlBxSVQyVjZzUldQeGt6T3BicXlBLWlYU3N4cGVIOWdxV2JudUpKaVhGZU02Um1hUHc2WTRNbkQ3SjNyU1VpVlR5S0hwdjdXamhuSFk2SVE?oc=5",
+   "feed": "Google News",
+   "alsoReported": 1
   },
   {
    "acquirer": "Amplix",
@@ -22757,7 +23333,7 @@
    "sourceName": "CX Today",
    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeWR2NVplRmpDVTFqRGx0MmdDX19iaEhLRG1tMWZ6bTFwOGw1bHFEbEhIRXhKV1pDUW5uM1lVeVNMdXZMTXIwQ0tCWk16d2J6aURaLTY3TUVONjNjRVY3dTY1ZENTa2lVUFdnb3I2dm5jbVZBN1d4ZGZmakN0WWwwa1NNMkZQbzhMSkgyWnl1VERhNmFtcFdDZzZn?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 2
   },
   {
    "acquirer": "AEGIS",
@@ -23045,7 +23621,7 @@
    "sourceName": "NST Online",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU1hiY21iZ1BxNnAySW1mdWV2eU1wekwzLVh0T0hhRUt4bE9pakdQREVSSVRGZThzR1c4cTF3bGhGOWkwTlM1V1NUNUtjWDNKSGFVV2t4TU9CZmpLN2ZCbDdMdHBOVURuVzdHX3FacWc1LU9FeFA4ZFJtZmlyc0pQT2pra0Z1dVdpdkhEUkg1QmZhQWo3OEtHLVdTTnc5UEJkcDV0eVNudHcwY2tVc1R0QmFGckwyQ1FvbFEw0gHAAUFVX3lxTE5WczJuQ19FQkZQNVZwaEVscVE5VF9ydkpybV9zOXFoc3U5VjM5ajhSanlLUXlLT3ZXbXVRbXJyQkY1OTVXajRPeVk2QTQwOVdBY0tRa1l2N2dlTUQtVjZkbmttWno5TEtXRU93UDBMdWVjWU5CeHZ0bU1OTEN5SVNNdFVOdng1dkduUi1jRVF5OEhYOXltQS1pNHA2RzZRVmRvR0wzc2ZlS0NsMkxGSnJhNU5OMGd5WEhRNTk3U2RNcw?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "€45 Billion UniCredit",
@@ -23077,7 +23653,7 @@
    "sourceName": "TradingView",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOU5hSDRZbDRoZl9jTWQ0TEJTVEtkY3ozMEdZaldCanlCNmJZSVRWaXl6ck5kYnl1VTgzMlBBeEJyWWw2Y09HWHRBdHgxMklKcnl4Q0R4ZFlKU1NoZHNPcDFDNmFETHczeDU2cjhsaWZvcmNpSEpuTEQ1X2ZHeTQ4SDF2WFAzSlFoWW5tdEpsYVRNdl9IckkwTkM0NmFmSWJXNU93bktuUlBBSEx3VUx5ZlVid2lxbjFzLWlYanNZRlcxdw?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Novosense",
@@ -23237,7 +23813,7 @@
    "sourceName": "FT Adviser",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hOEU3b1ljdDVZSTdFeGozR0c0R3QtZGczcUFwbmQyZGJwcERCTVlDMXRRYjgzaHNEelNYQzZUbVA4M1RBTXhINnhvNHJDdXhZR2ZqTzd0TzlGLXFnOVdYSGlCbHdUZGpSODhQQlpMWktwLURoOVJPWFJB?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 2
   },
   {
    "acquirer": "Thiel-backed fintech Majority",
@@ -23557,7 +24133,7 @@
    "sourceName": "ESG Today",
    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT3FKVDZIRk5Ec09BZW1YQTdhbjNabmxpRlVGcVl3YzBMZ282UENTVUhHczdWSWFITEVYWHhQbnA1ak8taFJGSk1GdWVNeFR4bzRFYk5PZ3pXQlEtVVFFVTZVdzdSQ20zQXlCcG1vM1RsY2JqeHdwOGNCWGtCcUppOWh1RTRZZkZlUENWWEVScUlfcDJmN0oxaGJMTXptTklaSDd4NDNWbzZJM0xHcUwtZmNSWmdKQQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "FC Cincinnati nearing",
@@ -23637,7 +24213,7 @@
    "sourceName": "Telecompetitor",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWlVEYTA3RUpGc0ljcUNuTGxMS0VPS3BMdjEzWkNDenpyZ2hDVnBiNk1yU09JMnEwWlg1dTlPazdCM0ZIeC1tTktrMXlicTR1dWFZVFFmMUsxYWNXT25ITENLUVdHTk1QLTExclZ5SVgzaVpsUUlfVUdUY01XYWVOQmJDeXI5a0RwYkE?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Clearwave",
@@ -23733,7 +24309,7 @@
    "sourceName": "Yahoo Finance",
    "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSlZoZVNSYml4X3ByQkFucW8tWEFkd2d1SG9mTGpGdTdxMjhZSTcwQVpqcG45RUJJOXZaeTRqT2pTSFkzVlF6MS13bUI4bDZvbWw3OFh1ckltZWlOWEViRkJSa1A0VHJXdVlTd3dzTGhIem5FbE9lTC1ia2NubU1ZOUdzZ204YmlSRUctU1BNWC1iSUsyR3JV?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Yamaha",
@@ -23925,7 +24501,7 @@
    "sourceName": "Game World Observer",
    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUmN0Wjh4bXVmR1lTcE84ampZNk55TmlFVmRldU5nZkg0YWxBTWM5R1lUandsLWdTdXlzaC1ieHkwZkJHVlJVY0k3aE1SMWxnemhRM2c4aGpyOVdIeDNvX0YyRHlwM2MyRXoyNjY3UDczZkh0eHJCcUY3SjJlWGJfdldHSUV1X3pwcGtjVkIxemJ2SktWUG5GNDB1SmdfNDJCNmQydHR5YjlMYVB6SFpyUFp3?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 2
   },
   {
    "acquirer": "One Second After",
@@ -24021,7 +24597,7 @@
    "sourceName": "Skift",
    "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN0JwNGdnN1Y4NkIxTDRtSnY5WmU0UVdtaEMzdy03SFlLTGxSa19DTk40cmZ5Q3BQSkZEZVFLYlhvSVljR25jSGRWSkVaZW9CMVF1NTM5VlF3RFhxczNjYmxXU1pvQ2dHWTA1VE5pQ3hzV2dpOEcwdTgwM1VydU5XSHkwSFAyZ0ZIZUNBSWI5M0cySURJX2FMWWduVXI?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 1
   },
   {
    "acquirer": "Florida votes",
@@ -24229,7 +24805,7 @@
    "sourceName": "PEI Private Equity",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRVptME96bW5YZGo4SkJMcHJnQVZaakZhaHh2MGdmQVBPdTBvdld2cllua0dyNllSdkpFNC1SWkVnY1RMM0ltSDJhMlg2Q3lMWGJzV0M0WUhURGJSTnh2cHVuSGFMTWFoLXBYaVlheWNSUGZhdTlnS1RuYTJraDQ5NXNtc3VpSmZ1NEFKRDhOc29nVmx2SWNmRFQtT2tFOUtqd2I2RDduMmhuWVk?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "SVCC: Stellar V Capital agrees",
@@ -24853,7 +25429,7 @@
    "sourceName": "Sahyadri Startups",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVlBOd1RCbXNkbUN5ZlFCYVRQTjU0M0pCUzZ3SkhLTkhRdzRLQnpoS1pKRmxvY2QzZjhtR1pjLVFhMDh1ZEVETml1VDBzc2tPcGJsTjZPRnVmQ0ZfVDFhWVB0SG5zc2RrLVc1Zm1td1ZIRDRPX3hhTU01WlRTVmFCRW9OOXdxX3FSMW9taXdpaVFmRi1LT05HdkxhcUxWX3BqNlpYVFBtWGxLUDZsRFVXdlNxbHhpZUpBYkp3?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Private equity firm",
@@ -25192,6 +25768,38 @@
    "alsoReported": 0
   },
   {
+   "acquirer": "ElevenLabs",
+   "target": "Japan",
+   "dealValue": "$100M",
+   "valueUsdM": 100.0,
+   "announcedDate": "2026-11-17",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Technology & Software",
+   "region": "Asia-Pacific",
+   "headline": "ElevenLabs agrees to acquire Japan-focused voice AI company Kotoba in reported $100M deal",
+   "sourceName": "Music Business Worldwide",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb19pZC1OUEZLVUUybmhmUnhxbkswVkRoYW9HSk9SX2pNOGVXQTVTbWhxWUd3MEVaQUVBNE9sM3Jha2JVcUQySjNLTVBVb2MxZnFHVWdydUVkS0h6dlFKcnNBaGhmd21XdFpPOXFBdTY4UmUwS1ZVNElzQkZpa1VVNGhzeUVwUkczc3pJbEVIMEpFbDdwTFhpRzUwMFFTNER6TUxVR0I3TmRJWXV0RFp6a2ZBaU1SYmpKUkRQdVBNMFRmTEtWWm9B?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "Private equity firm",
+   "target": "Weston Homes",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-11-17",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "Private equity firm acquires Weston Homes",
+   "sourceName": "Show House",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdTNwM0k5cFZQUWhsZ0FremVpdUprdEFFMUgtZ3RiRmFkLVJSN0NtaXZUc0xmZ0kxcWxxZFJmNkMwVExDaGZQM2pkS2lzZDdocW1JQkhhN1FXTlVfVGE0WExIUWFMRDRLY3VVYm9TX29FLXNDelRldUlpWlJVNkRjcw?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
    "acquirer": "VAT",
    "target": "Atonarp",
    "dealValue": null,
@@ -25349,7 +25957,7 @@
    "sourceName": "Reuters",
    "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeVZwVTIyUlI1TTE2elVDeGp2Skg2LUVlLVItSWpPUEVrSVp5MzVtcDNua0xHZzhqMTlyWDZjbDNRLVVWRXJFSGJSSUVqUWN3cVZjYjRhalFscFVTZVBFTXBkWk1Yc2hjUTVoU1QySF8wakRUN3JiWTFaSDRnY1R1TjlRM1hVbWFsczVnM0FYZ2J1YmZncWRYSlhyYnlHb1ZTQTFITTNyQnJzTHpi?oc=5",
    "feed": "Google News",
-   "alsoReported": 5
+   "alsoReported": 6
   },
   {
    "acquirer": "Yamaha",
@@ -25413,7 +26021,7 @@
    "sourceName": "Reuters",
    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVlkSEdUTG11TUMzMTctOExYOVE0ZUh0amNlazF6RmNjS1FLT1VjLWxRdmYwTnBySVRzU1BvUm1EQmFidnZici0tbFdXMGVQTGxJZEFDbGt5M1dQZ2ZHbEw1cVQ4bk1nNUVsZTNwdVJDaUFsY2dCaUpXTUlZYWNRZTh1b0FtaVJYeWRqT3d2WEs1VDI0bjhCclNPWHpNVjA0Si1Cak5VT0VrNXRkSDcwb1cxdzZOYnhfV09PRg?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 2
   },
   {
    "acquirer": "ABCB: Ameris",
@@ -25525,7 +26133,7 @@
    "sourceName": "TradingView",
    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdmVJZzFCdWZxWWxNZ0h1U2h1ZkQwQXR6bzdnSWNBdUxqb3M4LU40ZDJSS2o4TmZ3aUJJQWRTaFhqeVMyUTZiNWVaY3kzbGVkMXVENGtQT0tIVnVDUzk0MWhYaWdRTklVTExXNHlvRVBJN004RWxMRnM2VWFyOEllYnYxQi1mbXJlUFBuNUFOTl9seFVlWmlGX3I4UTA5UHZSanRuc2dnMzVyRW1pQnlyV2I4a0dkTXc?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Medtronic",
@@ -25925,7 +26533,7 @@
    "sourceName": "Dealroom",
    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTzU3dEZtb2VNM01LZTZKU2lwbXc1REpnbzVBaGdOaG5MUVlDN0pmU1o2eFpGRkRiNkVSNVdlUG1PMHRzMDBQdnplQlRqVWcySlJodlZkZjRkSERUT0hDUFFkN1MwVmcwNzJBMlVxdkNkMEJDdlVDQy1XWFlkSnZvNDFuYUtMTTFUcHdXNUw2RGpVZXBObHdSeDl3NTlsdGFFUk5KbGJ3?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Supergroup",
@@ -26261,7 +26869,7 @@
    "sourceName": "Dealroom",
    "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN3MyYTVvMTIySklsSk1SS3hvV3BPNl9OdE5wSENnTWd0X3lFREtRLW9ieldvRFN3Unktd2JMdnd4cFNIUmNjOHNNM09HanFCc19VVTFUU3BQcUZ5LV81SXh0bHNfeG1sZjZycnV4WlBnODJDbGVvTHJXMnVBNTA4ZU42Z2FxRjlvQmM2Y25XOA?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Loftware",
@@ -26277,7 +26885,7 @@
    "sourceName": "Label and Narrow Web",
    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZXJsbTVxc3RJTTdVcEtTZDFmSzFCUGpCS1U0c05ybmhzR05YMXdLdDFxOUk2OTVDS1Z6WUZ6bDZybXdtSV93S1V6dzJGV09xTHV2NkcxZ295MUpHek9vei1lbUlNd2xpb093eFFqQThWWUh3UzhhQWl0TWoyQ3NIaFZ2OU1uZnZINHRSOFhKVW4zM2M?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 3
   },
   {
    "acquirer": "Nomura Real Estate",
@@ -26501,7 +27109,7 @@
    "sourceName": "Green Street News",
    "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR0JPU1ROZmozaXVMeFhYQ1R4UUJIT20yWTBJSVpKWC10bklqaVhJSnA4MDJubWlZS1F6SXVfRTI4Tk9samcwMmkwTmRPVThIY1lqVGt6UTg5N1BUbjBLOG1vLVpFS0dCWDBfVHExekRHeW1yVGJZRFhraDc4Q25Fck44XzhLV1ZiellCM1ZXTFBDcVFPeHFCNkg1QQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "NVRO Metals",
@@ -26645,7 +27253,7 @@
    "sourceName": "The Times of India",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZ2N3eUJvekluQkRGQ0lPeGxzSm5DMm1WRzFXM1FvbWwzTU1rMmJrU2hJODBBb01PQjZ6bFJzeTIySDM0b2tqUDJqVEhibVdZUmFwcmF1c2k0eGpYajV1OWxPUlBTMkdtY2ZUQ3NHVHFjejNHaGhrSDVsSmNUS0ZZLW1XOWhwSEVIZkRoZTVrZjVCbElCWkZoTXhha3BWSVA0Xy1TWlU2b0c4RV8zNDRsSFlmd0VmcW5wclJHdDI5TVFIbmZfS0ZwcDUyMmNwWllKbm5TbkpOYk8zQmI1R0JiM0w3YUlQZDNqdEJsM9IB8gFBVV95cUxQemxHUURSZUlJNVo0Njl5dkI3eEtvdU03M1VPbzhCM2lUWHhFckM4OHhGWnlyY0tvazFJemNiLVFvLWQ2bjdJSXEyUGdtb3NWSE5raWxRampxd3puRFVSX2xVaGhHTlRWeDNVR2R3YTU2d2dhbUlLVmJhTFJqOXRkUWtfVnFOY2xCeE1TVjlkWWU1SXlZay16Wk5nMk01dERfR180UkVpUVBNbFJqR0VtLW1ndV9kRGw1ajF4SVpfd2JtTHJWbVN2VnNoa2t6S0xjOWdUMDRReDNxaVFCZWxlS00wRnByMTAtSnJmZm0wOF8xZw?oc=5",
    "feed": "Google News",
-   "alsoReported": 3
+   "alsoReported": 2
   },
   {
    "acquirer": "Worldwide NFT",
@@ -26709,7 +27317,7 @@
    "sourceName": "PEI Private Equity",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVi0xWXdHRFQxTkRNdUtuMWxRYWRjRHV0cnFPTnpNVjFsNU1qLWJrN0JBbXJYajFJTXllNHRDeTBzQ0NDNFNQNndwOU9ubWh1WU01dW9tZk1ldFpfZHFfazU3TWhScHpGTEdJYjBwS0dxOTdwaGJqQmpURmtFaWFSaHJPQ1FpaXFMSGhnQ1hyRnVMbE5CbmRzUG5vUkIwejU3X2dkNXptMmxGQWs?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Hänsel Processing",
@@ -26949,7 +27557,7 @@
    "sourceName": "SpaceNews",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1odTN1aXlvOFhrZnU0UE53UWFlR21KZTNSMHc5cXQ0bENRSW9rSFZpZDFZdF9JZGwwQl9tN0VieGE5LVk4VlMtXzNOemFJQ2d0OVFlZ21EUVRxbmNzY2dlWGx5dVdWRlhv?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Eagers Automotive",
@@ -27349,7 +27957,7 @@
    "sourceName": "Pharmaceutical Executive",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNMGRraldzRkMxSHpPRmhCcC13ZlVVZk9RQXZhMUp3ZUVvUHRTVjdib3pCNlVCS0Q1ckNrY0xmMTRxWFZQdVRLVU80a01FTmtoTEdVTlBPLWM3ZG1aSTR0VE9aY093a2ZlNjdlNDJZU09EbG5xREo5SWVWdzlhQjFNUllCTWJCTGdMQl9DU2JZQ0VoMF9qTHJZY2FLbXB0blBXWmFzbG5xdFRRNmFINkZ4QjFjTXh4X0ZVM0xPQXVjcUpvRUF2RzRkRThzbnZ5NEt3UnRvMzhXeENydTdDTjM3SmVyMWhpcEdXS1dYX1dKVElmbkdNclRGcnEyRQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Hänsel Processing",
@@ -27893,6 +28501,54 @@
    "sourceName": "Financial Post",
    "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTUJxMzR5T3VfcURuYWotelRQZXc5WWdNQmFOX0pQWGRiV2ZBWEZWWXZDaENmUmJGQXl5S2pULVp0V2ZjTmxHeHY5UHFDUWxHeVNwZDIzWHlyNTZCcGxnUDRDRzJvTENuWVRuTmZxRFZOTi1aU2ZfdFZ4QUNCYVNndmRwc1Fud0NyUzcyQWhsUDJsRUw3WnRnek80eUp4TUZpRGtRZA?oc=5",
    "feed": "Google News",
+   "alsoReported": 1
+  },
+  {
+   "acquirer": "Private equity firm",
+   "target": "family",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-11-16",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "Private equity firm acquires family-owned housebuilder Weston Group",
+   "sourceName": "Housing Today",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNck9JbWJyZGdpLXp3VWpldHR5Y0pjbWZhMUNleFdPRzZDbmVTR3JKd0U3ckpLdUZJRkFWclBHVUVVV3VEY3VaU3dXSWZyQmFrSDZzR1dTbEh0VUN3SE9Oc1JzRGdWR1BDTWhYbnJ0OWlVVEo0WnQtOC1nZWhjc093Y0VkNms0OERWcU9GVEVLYVA1YTM0cHRDSUtzVkV0UUhKbGhMckwwODJlVzFUWF9sa2REcw?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "Hänsel Processing",
+   "target": "majority stake in Executive Candy",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-11-16",
+   "status": "Announced",
+   "dealType": "Majority stake",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "Hänsel Processing acquires majority stake in Executive Candy",
+   "sourceName": "Leaders League",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbE54Ym93b2NEU0kyRFBvMDlmNml4cV91ZmtTb0FXMy1VNlpIb0tkLVRfd2pnZmw4OXNaZ0hJbkhzTFlyVDFrUUhjRUZWYmZoR0tvd2NFbTF5ZEpsSkVTcV8tVXRzaWQ3UHRtMl9tajVFZmQzdElMY2xneG44eHIwdzE1TndrNVh0aExuZkItN1d4M01jZlliUm1BZnBkZ2M?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "Kansai Electric Power",
+   "target": "Virginia Battery Stake",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-11-16",
+   "status": "Announced",
+   "dealType": "Majority stake",
+   "industry": "Technology & Software",
+   "region": "Unspecified",
+   "headline": "Kansai Electric Power Agrees to Buy Virginia Battery Stake",
+   "sourceName": "Securities.io",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa1llWDEwSS1LSmxfX1NVNXhFXzM4X3d5LTJUUDZmZDROd1dyZ3dSdzVDM3JrS3gyMTR2cGUtcVMxMWN4RTNndzhXUjZRS3Y3RXNlbXNBSW5fT2dlMkRpZlFUM3VKcml5bWJQYjh3ZnNsb1hjRUZ1UzBYMWNrU1R5cXV3R2tyM0xBLS1Sa0FB?oc=5",
+   "feed": "Google News",
    "alsoReported": 0
   },
   {
@@ -28357,7 +29013,7 @@
    "sourceName": "Legal Desire",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNFZQeG95dGkza2Z1T2NqTjhERXhBRzFZcXB3d0FlT1oxUjlmczA0SVBkOFh1dUZjTDRnM3lHOFJ6NFRYWEd4MEtERTQ5SlQ4OVo5VGpQQlhycnJZSWJQbW5nODA1NGN6cHduY2ZVTEJOYWhNaUwyakZtN2VkeFM3aXptS0QwbEI0ZGE1UGZPalpkNVg0bnJUOG10c3VvVG1vc0MtazhQZlM?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Broncos announce trade",
@@ -28805,7 +29461,7 @@
    "sourceName": "BetaKit",
    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYlU0MEo1YllpWGh3T251dmNoamI4eGphSVNfRHFKOTJnV2tXemx4ZERJM0hZSVZKM241aWI2NTdzRHI2M2gxMW5jc1B4ZW12Sm1pVG5DSGVlbnFFcXFDejVBNjJ6N0VlcjR1eGJUS3phcGlMWWhTcHZrS3d6aTBsNVZVMllTbGd0U01pME55dTUzZVowLVltMzF3?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Santa Barbara",
@@ -28901,7 +29557,7 @@
    "sourceName": "Securities.io",
    "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWRndktHVXR0dnpaQjc3SVg2VHB3c3JPTEEwcVBfcmJQR3o4R3EzRnRTWFd5a0QzUzVQWVRwNXZhYmk0TFVHOXpjTHcxRGl0RWcxSVVqS2VwZVhtZGF5VW5XTWRYZ1VUZDNzYUYzRWdZMllPT2hEUlR6Sll4VkszMDhlT2R2NjNOZUNXeXNn?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Coffee Stain Group AB (publ) (COFFEE_B)",
@@ -28949,7 +29605,7 @@
    "sourceName": "TipRanks",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZkZKV0U4azlPbU1sS09oRWRYcFc5VGRLTU5jQjJyUy1DVGJpZXdPV1o5d0REb01aMnF6Szdzb2hMU3B4UHJFLUpBZTdaaWpXNHotNGg5UTRzeDdJWl9qbGczekRobC01LV9PMzI0RkxnOWJaNEFJZ2I0OXhIWWs0a1UySTI4cFdBdlZ0LTcyM25YbmhyNWo5R00xVi1CbFRBeklmVHZKSUFORzdPZEJlcUVfUG1Vb2dDUVotYkdLbmNtdw?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Wolters Kluwer",
@@ -29925,7 +30581,7 @@
    "sourceName": "Insider Media Ltd",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbVJMTnQxbWdyQnNKYlNJeXU0MElsOVFfQ2MzeElRemd4WUowNWdTdmN6NnhFdkxsUWRLaEM2LUgzTkotYVJJZGtZWmxaUlBrRTdoazh5NHlnNDk5VUM0ZmJGQ2hTUXoydExfUmVCOVUyd29JZC1yTUVOcVVCN3VCUWphb25sNFlpQkNFTzcxcXMwQlNWWEpFcjNrVGZOVGhPa1V1NGV6R2M3RnVrWnRNVEMxYW5Gdkt2RHNnV1NoZGZISHNPdFhnQg?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Last mile courier company Stuart",
@@ -29941,7 +30597,7 @@
    "sourceName": "The Grocer",
    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWFFXRVVKYlNoS0hvdEtaRHJrYTdZd0ZmeVJmYUNlbkVDWVc5Wlc2ZktQN3RFLVgtUW5QN0hHUWdFTTZYbXMyYkJZTGtHUFNzcFVybmJBckVweFE1MjJ6cGY4bHBuek56dk9McXpLYkhrRUh0aUQ1TzdjdWJDVkY1WFZHUVJIY1JtNTd6aXRXY1ktVWp1TGxCSFlFU0hQTmlQYkYtX1ZHa1Vnb3J6ZDBUV09CMlI?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "JD.com",
@@ -29973,7 +30629,7 @@
    "sourceName": "Seeking Alpha",
    "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRXgyRUJuclFGVWNWdF9mT21QNmlZYkRXYktZSlNENXFSQTlsbWlOcnNMNXdES2c1ZHpXWms1dzNPdEMxNTBVT19YMjhYSm5rZV8ybHBLazVsYlFteWtJakh1aVRJSkFEZXVYVUtJYVhhZzhnYnZsR0RCNldTdEhVQ1VKTHJfNHEzdm80bS1OSEtkQldaeUZz?oc=5",
    "feed": "Google News",
-   "alsoReported": 3
+   "alsoReported": 4
   },
   {
    "acquirer": "Education Watch: OSU’s Written Blueprint",
@@ -30549,7 +31205,7 @@
    "sourceName": "New Hampshire Union Leader",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNjRLOWdJbHpDMjF5a0FSalpxQmlDVWhqN0Z1TTlpWUFySE5Lb1IwclNfX3I2dnRQd1pxZVZoME1RQ3Z3eDlwV20xTVQydzl2UzZkNXQ2eENheEc0UV9pUllnUDZyVUFCNlJCcEs4bFc1MDA3bWZNZzlCVVh6aS1mcUJDMzV5Z1Z0VHhxenZnNHhBaFNrRnZBMVJla25QMTVVTUpoZ0M5dEdoS09VSW1lcE9IRDdNMWN6bHgtOWh6dS1UZDhuang5cVhqWC0xVmJqTGc?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Jewelers Mutual",
@@ -30837,7 +31493,7 @@
    "sourceName": "The South First",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSEVUdGlBekc3UjZjVV9BMGNCTXJNblJzWFdBaGdndzdzdHVVM3JJblpqN0lIUUdEX1JmaklGX19yMGd5ZXlUU2JfQkpWS2ZmNUxFUVh1QjZYMWJ2NTlVY3p0TVMyWER5LU9BWlloaFJPRGVlUDBoQnZEMTMxNl9Ba0E5MUFoWGR6cmM4Ukw4bkNNT3E0RFRBMWZxZnRqZjlES08yWjFleV9HY3JKZnlwU1hlRmZYRmJBcEZCZklBZ0Y2Vi1yMTFDUGpxdUo4U01kS2NEVG00cw?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "HLI",
@@ -31812,6 +32468,54 @@
    "headline": "Private equity firm acquires Floratine",
    "sourceName": "Golf Course Industry",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa2h6SjlibmNNb1hUWnNmWjJpRzlwZk42QS15cElMbEpydHE2TEV3Z2JWc0JDQTgtZ3c1alVaNU52cGlvR0NFOFpRN0lBcDN0TU4yQ09XZThWMnNQaUdRQlY5NVZWMzlzM3Y4V1VnRjVjWjZaZ1RGRDF4UW5Vd1VBQ0RQTGRrQUNOQVE?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "H.I.G. Capital",
+   "target": "majority stake in go asia",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-11-12",
+   "status": "Announced",
+   "dealType": "Majority stake",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "H.I.G. Capital acquires majority stake in go asia - mandaco",
+   "sourceName": "mandaco",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ubUFzUVh6LVRrNXBKdmdWVG5naG1QT1NQanFmM3RucTJBRno3TFZqeG9FOTZXUHBsRzJEeFJBMS1WSXlUWml1dUhvYkVZMElMVnNPbE5YdWZiLXgyVFloWDFaSU5SVkpGcVUwS1FUOWkyQWpnem9iY3BKOHdoUQ?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "Private equity firm",
+   "target": "Floratine",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-11-12",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "Private equity firm acquires Floratine",
+   "sourceName": "Golf Course Industry",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa2h6SjlibmNNb1hUWnNmWjJpRzlwZk42QS15cElMbEpydHE2TEV3Z2JWc0JDQTgtZ3c1alVaNU52cGlvR0NFOFpRN0lBcDN0TU4yQ09XZThWMnNQaUdRQlY5NVZWMzlzM3Y4V1VnRjVjWjZaZ1RGRDF4UW5Vd1VBQ0RQTGRrQUNOQVE?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "Motive Partners",
+   "target": "control of LPA",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-11-12",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "Motive Partners buys control of LPA",
+   "sourceName": "PEI Private Equity",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM3ZzMGdRX0JXYmFoMFpJaVpzYzdZRW1ZYnAzTlNuLWJwNldJMEFLcmVhS2lwNWk2dWk2dXFsalhVdEZtNlM4RHUwVGtmdTRpS1JoME9ZOUxhVDM4bmE4V01VQURlX29ROUF2aDhtdmZQbnIzdEFVY1JJRWNNVUxNcWF1VzRrUQ?oc=5",
    "feed": "Google News",
    "alsoReported": 0
   },
@@ -33464,6 +34168,38 @@
    "alsoReported": 0
   },
   {
+   "acquirer": "H.I.G. Capital Signs Definitive Agreement",
+   "target": "Majority Stake in go asia",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-11-11",
+   "status": "Announced",
+   "dealType": "Majority stake",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "H.I.G. Capital Signs Definitive Agreement to Acquire Majority Stake in go asia",
+   "sourceName": "PR Newswire",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSjZfWmgwdnJiSmpmUmFpbG1MMHpmbkYxbm1PbGhQZll3RGxrOGxTUjRLXzFhU1QzQzJWMm0wMTdzazNHdUg5ajB5QXZ5RmVjSFEtbXpsS0JDN2hKdEVFX2sxcXg1RFl2RmExNS1VVjYtLWpPSWpYczJfYkhIT1Mwb0VyYUE4Y0pMS0N4dEhMcnNvWWwzdXVpN2pSSFk5RTNTTDFsME9vWlVWYVY3dEs1djB5RnNQMzJqeTdpNFRjTWtjX3ZsS1pkUDZpcw?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "St. Luke’s Hospital",
+   "target": "St. Louis healthcare giant BJC",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-11-11",
+   "status": "Announced",
+   "dealType": "Merger",
+   "industry": "Healthcare & Pharmaceuticals",
+   "region": "Unspecified",
+   "headline": "St. Luke’s Hospital to merge with St. Louis healthcare giant BJC",
+   "sourceName": "STLtoday.com",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdzBNSzBLdTJSaGQ5dDg4WEYxODdldXdfRlE0bF9kbFN1bTJUWnJCVG9TdWRKaG0zdTZoLWdybzZZYXJKdFAtcDlReXVLdWZzS0EtVXg5bWtib3lHUjdOQXduaXR3bUdTUUQ0cHJUYm01N09FeDBGRzM4MTYtLVI0cG1XVGJhM0Y5Q3drY0pwWlNuUVlyMExyS3lB?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
    "acquirer": "Marian University slated",
    "target": "Pennsylvania based university",
    "dealValue": null,
@@ -33493,7 +34229,7 @@
    "sourceName": "Windtech International",
    "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOczN4TUtaMHNfU1BTcG5FWlJpMDVXSXEzWVlNUUQzUS1mTDRwN3NmNDNaU3FyVDl4TUQwOWhkRmZFUnc1RFVhR1pmR2JsUG83Z05hMDBVa2NPakRlbWtLTDkyN2xSZXBTWFhIdmowakJmR1VuSWg1U3NEalh3U0hnTjBfeVZXSUN6eXBNbA?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Arini founder",
@@ -33653,7 +34389,7 @@
    "sourceName": "Hydrocarbon Engineering",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVmVjajJWM2l3Z1JsNnJMMWxhSjlZS1JXNElCZURLbWRLbElpQ1R0bjNpNlpaWmdXOGtSY0h5blp1alcyVlJhU1pwVzVBM1Z0b3Zodmc5QTZablNCVmdrVDZqR21ZRlpBcmpIWWtxdGdoZVRJNW5YTmcwY1lBQTlSUHlNQUdvWlNFU3lRdEVwQTRkdmE4S0REcmVYVjF3LTNaQTlORVlsUXVzaEZZT1NNQlhuYXhONUdxUC1xVkd4X3JmZENmSkwxY1hvQXRGR18xOGFKcjVJVm4yWms?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Enghouse",
@@ -34661,7 +35397,7 @@
    "sourceName": "Securities.io",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeU56NVBkVXprblJjeDFHUFItSHZFY1FqcUh0WEE1U2t1Rm1PRndqLUhJMkJ6UmZIajIzTUxQQ1hkX18wSWpFU1hEMWNTWkg3b3B4Tks1MGxXZzYtVVl4UDV6dzdGVXUxTlpFMVk0cjlQRTFLZmJFeXB3dEhyYjlXaDA5VFlHNHZTREE?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "OpenAI",
@@ -34997,7 +35733,7 @@
    "sourceName": "Bloomberg.com",
    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLVlUT1pYZC1Xcm5XYm9VcGVFdlpvVk5lN1VUejRaMVVJa1VQY1FyZmxWQWlyVXpIYjlIaTh5TnNuUzRpbmJNV0dtMFhkSjUzcUgxeG1DSkJvR3dMTHhrQm5jSFFsTTRXNkphdGozbjJxVWYxQi1BRHY4Ym02VnNGbjRFcVpDaFZNeHNCRzBkM0h1NEdMdkdUcE95X1Ezek9mVXRzQ1lLREdvRUJlSDJYVzU3anZ2QQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 1
   },
   {
    "acquirer": "Novanetz",
@@ -35397,7 +36133,7 @@
    "sourceName": "TechCrunch",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYkN3bE9kbEZlZTJMZmVZM2xfclJ6OHp6X3kwdVNfX0MtZmF4THg1cWlQRkRIRno5UmFUVEI0WWh0SVQydmt2N2U4VWt2N0p4bjFlOTFVbTU4cG5ZdHNuS0NHVzFvRU9MUFdoVnpyWFpTRDRPUmxHbi1KYl8wc1Y2ejRianBXbm5pX005cUZQWENrZ24td243Z2J6NlV4UVlNd0ZLQjEzUUw?oc=5",
    "feed": "Google News",
-   "alsoReported": 3
+   "alsoReported": 2
   },
   {
    "acquirer": "Private Equity",
@@ -36200,6 +36936,22 @@
    "alsoReported": 0
   },
   {
+   "acquirer": "Private Equity",
+   "target": "Motocaddy: The Case",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-11-10",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "Private Equity Buys Motocaddy: The Case For Cautious Optimism",
+   "sourceName": "MyGolfSpy",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUWV2WFI0VGxFTHhqOEIyUkxHVjd1VFk0clVncV9CT1FUSmo3b056dnlfaTVJQ1VwVnRVUW5KalVOZ2lGWnlEa1c4ZnR5Uy1USWlMQko5RFFqbEZPYkdqZ1FzRl9pbDBlOXkwOGtJUW9rb1JOMmY4cFpXUHp5WGl4ZFFGb090VEh1MncydHc4b01TdHBhVWl4bFpjT2Y?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
    "acquirer": "KPS",
    "target": "MM Packaging",
    "dealValue": "$2.7B",
@@ -36213,7 +36965,7 @@
    "sourceName": "Dealroom",
    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNlhMUGpDRWhnRzJuYjk0RU5Ea0xBNHh1NEU3SXJPMFlocVpRN19aajBvQlVBQ0R6aVdTRkIwQk0tUUc3Z2VoRnkzTGFMZWN1VHBPalo1NDZ0R1dUTWc2b0hwTUw4QnB6MU9ENURuS1QyWkMySHRfck55SjN3Y053MXB5S3FrRG5FelI1dlJkZmtZalRa?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Greenville city council",
@@ -36565,7 +37317,7 @@
    "sourceName": "PR Newswire",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPV2d6OWdSRzRra1RHakFVRmxSX1dFMTBfc3lIdE15TzdOZU93OWN3bHQ2eXRBNERta0tYTHI3alc4WjVEZklVYmpTdkFXWk5WRHY1di1IM1N1enhKSlN4WVFZZDkxcEhZXzktVXBIb0ZvTlRKRFllMnBTQ1NHZThBaWc2VzZ1ZFhzci0tSVJFalNKeHFLcDVTX3VsVTMxRFgxUjJTbzRDaGRSSnA5c0ZIUEtBck9FOTcybGVJR0h5UGhlcURjdlZFRFFrakpWV29SUzR4TlF3SVRJbzg4SDkwQjBiVVVhamhmR0R2cnBLbUkybE5sbjNTNG5GWHF1YlIxSTE1c2ZmWm9wZ3ZwbWdWdGJMR0M5dFQxei1XYmpaYXhaYm1sLWtpd21nUGtURjJtekdsTE5pdWN3MUxnZWoxYkdBUXB3NUpaRmtZY2gzNGxjQ0xWc2ZmY0pHM0xWUQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "CTP",
@@ -37221,7 +37973,7 @@
    "sourceName": "PR Newswire",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOd01ZTzVHcmJ6NDA4VkJOVjNkSUctdXlIaGw3RGEtUzFRQy1RUFZ2ZHBEQkllbGlHamJpamhfZU5JU0NQdVdUV2tHamd5OHJLRFUtbElWZlplb3BCN2YwN2VOU3JKNlJkLTBiMWF3R2tOY0JPdnlJQkhuVC1VeWdSajg5TERIcnlhb1M3WnN6X2ZmTkVMcnhEYWRRRTRBamxhNUlGekdPbzRQUFpDb2JmQ1ZhdC04eFJ6UmwzalphYV8tci1qRkpzTkhmMWttZ0k3U25BenhfM1AyQ3p4RDNNSlNrcm8xZkJGWTZyNGlUM0dIcHJLYnc?oc=5",
    "feed": "Google News",
-   "alsoReported": 3
+   "alsoReported": 4
   },
   {
    "acquirer": "New Amsterdam Invest",
@@ -37781,7 +38533,7 @@
    "sourceName": "Startup Fortune",
    "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdUdabWJ2bEJtNXpxNGFsZ3d2d3RnOXBNMUdmSWN2RTlGclFfeXd2WVROTnVha1hMUVd0Mlk1Z1UybDZuYnBrUlMtV2dnczUtM2hrcFBFZE5RcW8xcm1xVWtzWi0xeUc4MmNZWnFOeC1fVE44NThSc09yWkRBRkwyZndEMkUxSUV4RjdUekwzZEVqN3hWSjJ2QjhhQjM3VjRpODhxbHdIVQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 2
   },
   {
    "acquirer": "Aryaman Financial Services",
@@ -37861,7 +38613,7 @@
    "sourceName": "autoevolution",
    "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMmN6VmVLdkVLNWRDc1Q1MUlXTXROSnUxdE5ERDR6eHRZcVpDbFNpcUotTzNFbmx3U0RDaGFEMkdSdWIzOHZJTzQwMVJySkJPSnRTVGVRZE9ud2tyaldiWkhKYU1ZSkE5Q2tRTGhpNlVtRFF6Zy1MQlVqY1hTWXJOcDV4a0ZkUVBtalAzV1V1aHJyZW5ycUhjUjF3TG5pbU1QRV9PVkZWZHIxOHFraGFWSHlINklKSlN6WGxRVlBobWgyMmlRMVE?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "IOC",
@@ -39589,7 +40341,7 @@
    "sourceName": "citybiz",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSlk2Y2Vzc0NBU19lZGZXcU04MG9zZFJmb29GNDB3YWpwVlNJR09HYVRyTjIzNHFkcmR4dU1TTi03ZU5GNTFIazNiS0lDQjA5bFpVTnpZTTFHRlZXZUJielNJT3F3Y1VseHdWWWc4TE5RX1FvNko1T1lyX2Q2c1lDak1FODltc05LOFBfWXlUUnUyVVREOFlTcVFUQlhrczhiU3Jz?oc=5",
    "feed": "Google News",
-   "alsoReported": 5
+   "alsoReported": 7
   },
   {
    "acquirer": "Nebank",
@@ -40424,6 +41176,38 @@
    "alsoReported": 0
   },
   {
+   "acquirer": "Strawberry Fields REIT",
+   "target": "Indiana Skilled Nursing Facility",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-11-06",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Real Estate",
+   "region": "Unspecified",
+   "headline": "Strawberry Fields REIT Agrees to Acquire Indiana Skilled Nursing Facility",
+   "sourceName": "The Globe and Mail",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZmp6OGo4YTN1YXBZT05pYUg5STlKQUZUWUdwMjZLZ2luRGVCYk9abWtsVGZpcUlFMzFIbFpoVnJtNkM4Rk5SOVh1MkV2cjNmclM5WkkyY2lnSm9UeDZLUHBmTG0yQ0otQVVwRklidFRHdndLQmc2dkV2NXJNVm4xc2VsSVV0d1dCYkRoT3dCLXRqUzlfQkhRalpJM0tzM1VjYXhNQlZBMDctbGowODRWZUNHYnRZRjkyX1lCUmJYa2N0bjRhcTlaWllEbWZEbldLQ1lwQ19zS0dJeWhhTDBJX2tKbkVNYXNveVZNRWVhZndfUQ?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "A.GAIN",
+   "target": "majority stake on Real Zaragoza: advisors",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-11-06",
+   "status": "Announced",
+   "dealType": "Majority stake",
+   "industry": "Other",
+   "region": "Latin America",
+   "headline": "A.GAIN acquires majority stake on Real Zaragoza: advisors",
+   "sourceName": "Iberian Lawyer",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWmM3dGhLTnJsbTFIWnp5SmdLbEJwWWx1TDZObVVYRWVGbERYM3JOd2VxeGRrRjZzZHlqTUtzS2oxR2VVOHJkb2YxajBPWjVpMjZPSkR3V1hkMG5fTkNYU1pGRTQ2bEdYYk5CeVptQmkwNndkTkZ4LWtSa3Z1SjdDQ1hR?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
    "acquirer": "Enhanced Group",
    "target": "77% Of DEAG",
    "dealValue": "$115M",
@@ -41029,7 +41813,7 @@
    "sourceName": "Reuters",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYVoxS1hOYU5WTVlxSFUyMV9DUklYb1JrS3ZxamtqMWw2eU9HS2NBOUIzN0dZYTRrN0hIdlpBeWJLMTU4WmV5X3N4S0dsVlRjZXotNFVnTWZLMkJyY00zdXBXQ09VREh5U2o0R0U4MjdEYUQycG5GYWc3enNpVWgxZEJiQlpmWDZubVpYcGgtUkhveEVuc2pMR0p6MkNmR0xfQTdZaVJ5NmZNYjlSRnJLelhTdGQ3Wngtc3YtaDduRHhpVXFQY1hMN2d6R0N2b2JrSFctcFpn?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 1
   },
   {
    "acquirer": "Shield AI",
@@ -41285,7 +42069,7 @@
    "sourceName": "TradingView",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUnE1VEoxazUwSkhYWUxxSnFiWVhLVm5sVllKY29QNWxHa0s2eS1DaXBEV1dNMDFNMWh5Y2N2eVExN25QZlI5U3lzMjU1VkZkeEx1OE5IbmVTZXRLblVtbDE3MjV4QVNSVWQ3a0Z4czk3dDREZW1IMEwyTVdDM290WlFpSWRiZVAycGNHcDNCYUVzUHJwQnM1bEFDX3BVRzFXS3VEUWNxc21yb3hTbENVSThoV1pyRWNRLXFPdU5CMXY1VkZWdURoNDVCeUk2RlBTaS1N?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Alta Performance Materials",
@@ -42197,7 +42981,7 @@
    "sourceName": "Private Equity Wire",
    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbXVqaHVYRng1djZuZkFlQ3FBTXJKTlZkRjBkRjBRd0RXX3V3QUJuRjJzNXhFMjVMVzdLbi1uZzNhZk9jNmNyRHhHa1pPZ1g4eUlNXzF4cUVLUGhxUXY4aUR1eXlXdGFjXzhDQVhqR1FvRkdHc3FZOUZmRENxMmNsREZWeVBHTjFUZG12M1BwdVZSTDA2dmpYcEJLeG8tVk83RnV0UzFYMnFqZWo1eVlV?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "AerFin",
@@ -42277,7 +43061,7 @@
    "sourceName": "Modern Healthcare",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPazlJMEpqX0hUZjR5N2tfUElGMWRUTEpmZ1cwWjRWa0VnZUxzY0w5WHliM1FJRU91YmRTQlNqaGlBMnUxX0RfNkQ3VGVqQUFUN0lWdl9FRjBMZjVzZlBvako1bGxPb1JWdF9ndWtEOVZORGpURktzM2RVODdCZHdpUzByOEpkNTl2OWhobUxlb05aYUJKSUJVcjdzU1NkWlZiTG9zV0haX3U?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "CrowdStrike",
@@ -42389,7 +43173,7 @@
    "sourceName": "TradingView",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRGFZNFNhUUJXTWdtM20wWkh5OEhmdXZtcWpvM2l6MEhGTmNJb1JrVjhBSUt3bFIwa3J2aC1NT2pQWHk4S2dZUjVsRHFmWGRYbVpyWV9DV0t6QjJSR0V2UmZFNVo0NTRqUlpRa05yTDlmSml1eGpKeTNKVG1fOHFpQ3c1aWVHaFhVYVJoblhVWHNmakNwV0kxbWJ1Y1hvN0JKcV81Z24wWFlnSkI2U1dyN2hOYzBoSGllN2d5WGxxZVdnaUdiMHBEVGRlN3JVYXIxZW5CczZjNHdkSlZPcnJTdzZ0UW9YN3lrMFRWYnpn?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "ARRAY",
@@ -42405,7 +43189,7 @@
    "sourceName": "Investing.com India",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQTdlMXo3Rjg1blpOSHFmMVNvRG05R3pBVmxhUUtWZm5WU1k0Nko5UDhwSmxCM2ZXZkR4NlZoVGR6YkJmTFhWTU5CejBjakhlMFUwQjR5Y1RtU1JFQkZ5dHo1Q0VZUE1BZ2thTklQSmp0b0lZczZqbktWNDZ3aXNiMkVqRTJTT05udXF0WDQtZkRJUElocGtfTnZMQnNCblo1cmRwd0ZJaG05bE9XUXkzWXNmc25rQnR1Z1lJUld1STd3Rzg?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 1
   },
   {
    "acquirer": "Worksport signs term sheet",
@@ -43045,7 +43829,7 @@
    "sourceName": "Private Equity International",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTDFfNVhPbEgxQVgtT09hM201Yk1pQi1EWG1ON3lSRTl1VHJUUEE2ODByVGw4eWF0RWY0VkEzY2N4RnM1R2VPa0JrWXlwREJQSUxYTEs5cUVVZS1tNURMZXF1ZTNLSGotcGo2NU1qcGRBamhnLUtGX0U2YnJ6WTJYdUpSNXVRMFZ0TXI5cnRNZVdBMHZDSmdyX3Q5S09YYXMtRDBscUh1UXJWUkszb3BPcGJ2bHdYazFtZy15Y2thWXM0d1Zya0ItaQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Cree LED to be",
@@ -43077,7 +43861,7 @@
    "sourceName": "citybiz",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTjFNZG1XUmRBdEdBWXJGMnlmSkU3TEpXcU1vS2ZiR1dtbkJGUXFXWHd5SWlCQndRbjhZcktvb0M2WmMwU1J1X2U1eHdER2wxamxPSnNKWWxYQ1lKeWZna1pvNTl4WmdDVHFrMlV1UjZqQ19kUmZZOG04WHZvNU4xYkhqbWJuOTZwYVBjTHNLZlRmRnM0RDFGc3dDMW9WTkpicXBoR3pvMmtGZHc5bDJQX0lSMmNGc25NT2d0X1NLWlJWbl9zb05acTBB?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "RNST: Renasant agrees",
@@ -43541,7 +44325,7 @@
    "sourceName": "Scioto Valley Guardian",
    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbldMZExKOFF2dmFCWFBtSVhSd0Q2Q1hlT3cwNmlsQkNvRjZXV3k2bl9UQXNPdnNkS09faGs1THRiSFp2RHZObmhwUnpHVWhlWFBjVUlGSXFLQS1oYnJUejIxOXhSa1FTdThMbXNacXYwR012UmFodnVSVGVPTTZiTmNBU19lSngwVXJ3emVMelBXZ3FzR1dndk1xdWd4V0RCU2xWbE16Y1NRVzhOX053TU9YZTVaeWc?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Norway's FSN Capital",
@@ -45461,7 +46245,7 @@
    "sourceName": "SiliconANGLE",
    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSFFyR1hhNU5PZVpFeXBPdW4yQ2o0cFlUWEdvUmlLbGFmNUREQVlKelJQajBUVDBUOUVTQTJnWmM0UzdoaF9uR0kwUk51ODJqSjR6andPdGUtQ1pWVnh2dzQ0LU44R3JTSG52NkpvM2ZBX1FWdWpMZWZ0QzNRZ0tWYTdkRHNkU1I5SlB6My1MVTZhX3BOUFE0Y1NhdHNkM2ZTbHM5S0ZERWhqQm9SZVhqT1J5UHJSZmtXUWhORU9R?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "CrowdStrike",
@@ -45476,6 +46260,22 @@
    "headline": "CrowdStrike acquires observability startup Fiddler AI",
    "sourceName": "Verdict",
    "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ybl9HTGRaQ2VZLVlZS3hiOUt5UEZXdW9ERlAtYmwwbUtiUEhGckFfOHhFUmRIbkh0Y2FHMmRKZU5VYzJLRXNuMFRyZkNBaWlzTnNhMWlkaGpGTzIyZExQaFhlSUFXRWV5ZnVhYjgtdVBRUQ?oc=5",
+   "feed": "Google News",
+   "alsoReported": 1
+  },
+  {
+   "acquirer": "Holding company of Immobiliare.it founders",
+   "target": "majority stake in estate agency network",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-11-03",
+   "status": "Announced",
+   "dealType": "Majority stake",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "Holding company of Immobiliare.it founders acquires majority stake in estate agency network",
+   "sourceName": "Idealista",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOb2ktdXI2bGdEZlRLUHJESmp2SFJ1bWlqb3FQRy1lOVRjM1NDN05Cb0RXeV9zWk41djNscHNfT2tFanZkR2tzcEtQcDBqc1kxYWo1VDRGb3ltNjROcFZQVDUxTm4xNUpVd2JYZkFadWtlRGlyNjlmUmNXYVpOcy1OQUZQQWw2dUxXY2hVVURvUVNERXotM2FfQmRPOEtsdGxFMm85dl9fc3NNaGZ3VmFveThJZWtWQzN3TUVsQVhzc3I1Q21SNXNlcTFCZ0tuVllkdlNsTXBRUE4ySERiMFBvNFZjVFRFVmFEeTEyddIB8gFBVV95cUxPRTl2TnpzeU1IUmhjWVRmX0RsQlhWUHpyS2duQ0tYT2UyR0hqOUVQaHZpeU50V0puYTVZZjdlNTExbFN6eEh0TDBjaGlvekdSbjl4RGR6aUc1ODhXU1EyZnZOd1pXcVRyRkNoVVVYU0NKR1dub1Nxbk9falFSZmJ0X0NlYUxOb2VWVzI0X3ctS1FUTGI2dldTdGZncDZ5WWJMbFdKdnBmRTh3dnNsd3pWUkVoczdSZ19NMDNab2d2cTVVZ09DYzBWbFhuREhJaTNIT3ZZMWRMWUp6SkJtTlJRX2V3RkxDUEp4bFpROVZ5c2VuZw?oc=5",
    "feed": "Google News",
    "alsoReported": 0
   },
@@ -45496,6 +46296,22 @@
    "alsoReported": 0
   },
   {
+   "acquirer": "INEOS",
+   "target": "Vynova’s EDC",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-11-03",
+   "status": "Completed",
+   "dealType": "Acquisition",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "INEOS completes acquisition of Vynova’s EDC, chlor-alkali Runcorn operations",
+   "sourceName": "ICIS",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeWhsbDN4ZWk3MXBQUFFqSUt3aEd0M3pDMXl4ZGloTjB6NDhpV0pTQmx4d0hGYmRCWVVsb3NSVVFBZmZhSmJVckYzTnVwZTRLTlUzVzNaX3JzWHVaZ0VESEJvMnBHZDRLRS02anpUdlVuNEpmZV83aklZQ0UyUU8zWThBNEtqRUZ0S2UtdnpJdmpiQnh5OTJsdjB3VWxQZ3VzWFBPaGxtRWtleUdrMzZOVTF6WmRoM0hzbUJxdnBUbVZmRHRjekU0dkV1bFRFWUNTMEg1UA?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
    "acquirer": "Lumentum",
    "target": "Marvell",
    "dealValue": null,
@@ -45509,7 +46325,7 @@
    "sourceName": "The Business Journals",
    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMXA0RlZ6YnNfZXh6enBNRUFfNnZpUlRxYTg4T2JRUjdKOWVjOHNydUNtbVdaVFBqTi1HaXUwUTlVN1FTVFFUNnluU2Jud2hSUWhpMjhTV1lnNjRTOEpWdU5PSXk1YUd0ZWljSTd5dy1iX2h4b3IycnY2ZkViUnFVLXBJbG1XeHZIdzRVeWh5eVA5RnlmZkY0bWl3?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 1
   },
   {
    "acquirer": "ABB",
@@ -46693,7 +47509,7 @@
    "sourceName": "Crypto Briefing",
    "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42dWFEcjg2UnY3a3hWMDdWTmp2NXdVdE16WUc1cjJOb09SSVpIRWFRWFNNS3prR3JyUEVJLTRFUzNnU01kbVJhemFuQ3V5U1dfRF9CUHQxWjl0UDNtMmpYeDY2VHFjM3hHcHF2NFF3d2tIajA?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 1
   },
   {
    "acquirer": "Weekly Recap: Revenue rises 5.8% and SLB",
@@ -46837,7 +47653,7 @@
    "sourceName": "Avi-Go",
    "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSWmxWWkFNOFRkSkxfaGZKdFpOVFlCV0hRUFJuVkQwbDh1QW1laElsZ2ZfdmFnb2ZvVjkzOEtOOVMxaWJsZ29XSEdnUDR4UkVhNlpwU01vZVY5RDhQTFlSbXlJa09GOVNpRWE0TXVUMmZiSms?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Texas Bank Has Signed a Definitive Agreement",
@@ -46965,7 +47781,7 @@
    "sourceName": "PR Newswire",
    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQTJhUG5oMkJJMkFwT2VubDFHNXF6NXR2S3JDWkdZd0JGY2NKTmVxZjBlZ3lrNWVieDF0RnJ2UDVfTWhZaW1FN3RSNXlMZXk2LUMtWWdTcGoxcE1FdHJrTzFFcGY3b3NPeHR3QjNpWWlwR3pwR2NfWkVWenNZWlVBZDVFTjI2S0VPeFU5THRYTXJuTUVTSVB1TmJNY0RXSm1HNS1kZUFvcjNCMGZfQm5PbkJsaUhJOGc?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "DPE-backed CirQono",
@@ -47157,7 +47973,7 @@
    "sourceName": "PPC Land",
    "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONDJSdnpOWEF0b18zT2RWX0NxZGI1QTJYYzJNYXEzN3ZaS1JmUWkxWXl6Z0EtTzNPSzFrdmhjMGFzQm0tMmpNV3Fid1AzTjEycjF1VGxvRjhJcGYxZG5TaTdxSXZWUGs1SElUcnZjb0x6enhiUUt6Y0lTZW5MY2wwM1RMMm4?oc=5",
    "feed": "Google News",
-   "alsoReported": 14
+   "alsoReported": 13
   },
   {
    "acquirer": "Mehler Systems",
@@ -48213,7 +49029,7 @@
    "sourceName": "Securities.io",
    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQWVCUVltMG1KUlIyTXVjWUYzaHFSa3I4Wk9XdS14RHBHU0pLQ0o0VV91MGNYc0hDVVFBanB4NkhPQ1libFRYeVRFSW1MNklDZ2g1UUpSNzYxN0tldGo1NGhoYWRtUC1kVS1HdVAycHZHN1dRNEphU0J4MS1oTGNVTm50czBNYWJQdkE2YUpjWTAtcHlIV044NFdn?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "American International Group",
@@ -49576,6 +50392,22 @@
    "alsoReported": 0
   },
   {
+   "acquirer": "A&M Capital",
+   "target": "majority stake in insurance investigations firm Delta Group",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-10-30",
+   "status": "Announced",
+   "dealType": "Majority stake",
+   "industry": "Insurance",
+   "region": "Unspecified",
+   "headline": "A&M Capital acquires majority stake in insurance investigations firm Delta Group",
+   "sourceName": "The Insurer",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONlVzaXBsVVV5RDd5WGNVNmJtWFVZWkprNllvMktVRjluaWphaXBFcG5rQnFDdmRva1RIYkpYX0d3djBIN2VCemczZUdCVXRITEJUc2J5ZjRteHJUZTd6ZFdLUDlqZXBRMFpCeTdtVnRWNDBMNVFtc1Q3TE1jSWFUQml3MEdjU3JqNnVDTmdVV0pFbEhka1FhZlFiVGo2OFVyWjdmckhZb21ad3QwNW9kRjRSMG9JQV9qWEZrZndBSkw0VndF?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
    "acquirer": "PAG",
    "target": "51% Evergrande Property Services Stake",
    "dealValue": "$4.0B",
@@ -49749,7 +50581,7 @@
    "sourceName": "Electronics For You BUSINESS",
    "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNVBfNmFuTTh6cmdWVldrSFpRR1kyRFBBdWF6U0kxRk9tRVBHYXoxdll5dUN5d0xYTlZOaU1Xa3FjTWZaYkJzNHliQ3ZZSkNxX1hFWW1Va21hS2hVSDh5cURLUlZiWXpBT2JNQ3V3OXRJY0U1NmFYYUk0QTFxMk95UUl5YURxdWFKaTNtNWx6Qkc?oc=5",
    "feed": "Google News",
-   "alsoReported": 8
+   "alsoReported": 9
   },
   {
    "acquirer": "Cohere",
@@ -50149,7 +50981,7 @@
    "sourceName": "WKZO",
    "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUVFPZHFuUFRzQWdRX3JDUlE1a2QtcG41QmhNaG9wS0dWamhrWTNMelUteUhtWmxqSlF6UGw5dWhlRmxHTlgwZzlHNGZpMWdieU1KVmt4RzRFai1JZkc1WWRIQXdOWXl1NnBzdk1ucGxHMXZUbTdCQl9EZXMzdk1wa1prZ1A3dEFNNjlvQnFEaHpxakFPMWRFc3l4RQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "OpenAI-Backed Thrive Holdings",
@@ -50917,7 +51749,7 @@
    "sourceName": "EquityBulls",
    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQXzlrZzVjYnNQczZ3aThRem45ZzBTdVVEMmVxYUtrdklvZkJNbmVlaENyaXFNYW5lbWlic3FzOVlocHBGS0E4aTA2SmdoVi14dzJ4X196bE8zUmJOU3N2ZFdCczdob1RkaHZLZWV1aGk4NnlNZWJWOFBidnktTllVSHc1aFk0Rzl0NkFSWGlBbjNGcFdoSHNwcExNb1g5b0U1b3U5TkJlb0xwRjgwNkNFZ085WG1MRk5BWWtXcg?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 3
   },
   {
    "acquirer": "Trian Fund Management offers",
@@ -52949,7 +53781,7 @@
    "sourceName": "BW Disrupt",
    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcG9tNHkwbXRDbGtXNFJzMUw0WXIxVnpIVjVGT0QyRXZrbHkxWWpDamNuc3Rkd1ZIMlgxcFRINVFLQTdHMzFiSnBaWjU5QWZCT2ZMVUVJcGxfQWpTazZ5b25PNXd1T0hmRDNPNjVVSHBfTXBnUnA1VFBaaVZQbS12ZE13YnpLVGdpb244ajBOQmVCOEEwbll3Nm9IRmxZTFdObXhfRFRlRmRka2EwSlBiXzdMOFlXdWM?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Freshworks",
@@ -52964,6 +53796,22 @@
    "headline": "Freshworks acquires AI startup Robusta to strengthen IT operations platform",
    "sourceName": "The Economic Times",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMUJKcHRqR1JBd3RlaXVQSC1JMWlhSmNMdjJiTDVoNmxKdTFFd1Z0NWF5RGo4R0hkNVFWai1hdHpTS3RMYV9hNWN3RExxVVl4emJWejdoMmNOUk93MFYycTF4SEx3RGNUX3dkYW1GYnU5ZmZ3OVdjRnpyd1FaSHNmRlBBck9pX042Tmdzbk1fR3QzR2YyWU5qcXNYbWdrTG15UXdIdFhYcTQ5X1BONWE5WlVrRGNadnhpbDJkM1UxeE5icGpWbjdORGZ1R0F4WmQweFJZeW1yX2R4R0XSAeABQVVfeXFMT2ZPRkN0QjZJRGczUllNVGpuOEFwelM3WU8wVGZTUVFXMGptNEZKSW5rUzlpM1JidDgzQktIVVFwWHdNTms5TnlMY1RqdEY5YTR3NUVSbnZaZjF0amJIcFJYU0c5QXo5UngxRE1kR2FRTTJYQTZveXhjRHJTR3pfTWNjVnNRbDNRSHJZRGxUX3JURlE4SXpOX0htRzFXS1lJRXBnZFJDaTdrT1o5eUtnbGZRMkY0VlYwZGo4TGVCbFMyZ25zckRuaklKcTN6clQ4M0s5RG1VOWNMS0pTMmJnbkg?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "A&M Capital",
+   "target": "Majority Stake in Georgia",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-10-28",
+   "status": "Announced",
+   "dealType": "Majority stake",
+   "industry": "Other",
+   "region": "Unspecified",
+   "headline": "A&M Capital Acquires Majority Stake in Georgia-Based Delta Group - citybiz",
+   "sourceName": "citybiz",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDltUnJVQWhral9LY2FDelJ0X3V3RVA5eklLTFV3NE04VVdmNkk2RnNZaVdoaEppekg0OGZQeEh5WGpoTGRIN1NXcThTeE1UdktEVXJaR2FzeDRlZmc2TlppOFF3RDlzb3p6UTlwNTJzdS1jeVhfRUx6alZOczJpSlVEUHhjWTJuWF9qbmRWdlBQb2dDejFTa05XZUhnVkgtUzEzWQ?oc=5",
    "feed": "Google News",
    "alsoReported": 0
   },
@@ -53029,7 +53877,7 @@
    "sourceName": "Stock Titan",
    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS3JONGp0Q1BVS21jSXlMbVBBcjlvZzVNaDR2QmhPSjJudFpKQktUSVA0NlRBOXk1UllZaXRuY3otTXA4djgtS243NTBCV1lHcGd3aTlSRU1TeW0yWnNQWFhPRTRsM2U4dlJaQ0loSU9TWDVFV3FyNFpMRHdaZ0taZVNoNW9mYTZoSVIxTVBkQ0E4Wmc0QkI0ZkZTOTJ5T01PaHFnNWJrSjJXSDBjX21QejByUTZMUQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Cyprus",
@@ -53253,7 +54101,7 @@
    "sourceName": "Food Processing",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdExLOW9hWHlfOEk0cFNHUUFJanNSQnZpc3dYUHppQTI2VDR1T25oUkxTVmtkdGtfdkZKRTFmWGppcGNwYWtCVnBvMTJjTkR4Z1VLXzc4eVlpV2hZM1UwVTBheldURnRsX2hZcks1UE5yV1U0WUJhMktKSEU1NFhteXVvS0lBMFV3N01iNTVMUXlkd1RERTl4V085dF9BUE5zZDhmczJNUTctZHlQcWJUekhXaHJZa2FXNElLZHRrR2ZqYUF4bDFLM2xvSV9OLUg2WWNXTnc2TFJIZnVnX0FMa0FCSXc3bjhVUURv?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "UAE: DKSH",
@@ -53925,7 +54773,7 @@
    "sourceName": "TradingView",
    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVWZZendNSW5HZkljY0dCbWZBLVl0U1BYRkVKeENMaVdvUGgySG51ZkpSdEhPUEQ5SFM2Mmdkd2ZQOWUxWGJFblVkRVNwa0RERVV4a2twRFhYMmM0MGV2OG9mQms2Z0cxSnBpVkNCQ3BtOWFRQTRRdzIwUklGblZCVUl3MUtzRzV3QUZaSGhsd0VZQms3a1RmXzlrZzRvTnJGNW5lQ3J4cmRUcmNsRy00SG9lVkZ6SVk?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Cyprus signs agreement",
@@ -54117,7 +54965,7 @@
    "sourceName": "Utkarsh Classes",
    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb2pOSkxhREJPOEhvX01HWW9sdTM0YXRPLTNTaWgyeDVIc2otQW5ENEg3UGRHeU1TblQwbWpGRGt5cDVHNWQ3ZnZBU0pUT19vTFRZZzlXMTNhbHhVTjZ2QWlkU2ZHRVJlZGI5TGFmTHNveDBNaWc0dE5aTjlNWE1LcUo5V19fMlRHczNTelRwM3ZIYk1ob0dmUXVjLTMzcXhMbDdwbmZ0N2ZMbGxWQTV0MmtWSXVnM1k?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Jupiter Life Line Hospitals",
@@ -54437,7 +55285,7 @@
    "sourceName": "Legal 500",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRzNVVEs3dTU4LWd0WUh5bTcwclBOanVmc1Z1WWZ0TE9pd1VSTW1NRDJlWGdPSXp1VkRIVy10TjQ4RDA4MUp5Zi1wV2hkbnEyb2gxOXFNQUJyMnpHS0V5Y3BIUmFjOEtULWJHWjlMa3hoVVdYNmVkOVVkTTc2NFdJOTRHRklzRlhuZDg5UFVac2FHYzRHcEwzZWVDSUE1NHZ6bU82MjB1S0E3WmF1d2VrajNBSXQxM21PREg2M3ExU3lWVU03SE5hbWpwc2FTT1NVLS1iVEFHaw?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "DoorDash",
@@ -55269,7 +56117,7 @@
    "sourceName": "Inc42",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNHVhVFc4UU54RkJNTElTdzEwRjlSa2pQMXZqTWNBR1h4OTdpQXgzOWRrUHRMZ05OUVlxeEtCX3g4M0pfQ3ZIQ2RuYksyWHdvSk8tTnA4ZHlWQXdVQkVIWU9OVmVIZGwydHplX0NFcnQyc0dscWRFUXdXeUJvVlJ2aDZydDBKYlZkN3Zv?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 3
   },
   {
    "acquirer": "Ovintiv",
@@ -56148,6 +56996,22 @@
    "headline": "Hg to acquire majority stake in renewables software firm 3E from ReNew",
    "sourceName": "PEI Private Equity",
    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU216ZzluU2p4a1NUMDBjTHBFVjRUWkhlQUx2WTZWeXpyWVAtSVg1WEd2VEVVUG9TbUxGc01SbXdWSThkMldmdWFHS1RkTVBUOHQtYXo5U3pnMDdlVDYyZHlYNVdwNjdCQUpZR1RYM0NmQUlERmlKY3QwbUE2TnNwREdncU1TZVBBdzJKSEhPaU1tOERpS1hMQzNoa0pCUzRBN3RYWFE5SkJiblMzRTlNQlVGSTU?oc=5",
+   "feed": "Google News",
+   "alsoReported": 0
+  },
+  {
+   "acquirer": "Zafin",
+   "target": "US",
+   "dealValue": null,
+   "valueUsdM": null,
+   "announcedDate": "2026-10-26",
+   "status": "Announced",
+   "dealType": "Acquisition",
+   "industry": "Other",
+   "region": "North America",
+   "headline": "Zafin to acquire US-based Naehas in nine-figure acquisition",
+   "sourceName": "BetaKit",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdFNrcUg3b1IwS05aMEh1OUVMWlRWUHdyVzFnbU1lOHBPdHZTU3hDcmNVOWljSnFnRUFfVExsUG5qZnBEaUpMMDlUZU0tWkhkc0dZT01VaHl0enNzMVg1UEE2X3QxS0FjcTd4THh1dDlGTFpibTF1QnhqWVJscTNtUGZFMS1zMU0?oc=5",
    "feed": "Google News",
    "alsoReported": 0
   },
@@ -58485,7 +59349,7 @@
    "sourceName": "WSJ",
    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbWp5aXZ5S0NEWnlIX1dUdzVFTktfdkVUcWljeU1JcF9YU05acS0zcVNhSVNfNnQ4aXdROVFPU2htcUF5UmlCTUNKbXBJeno2WG1XWnpHN1Z2bHo3cWo5SGtBVzU0clNEd2RsMmlJSjkzaVpsZVcwdnR6a2tBcWpZZkt4M2lhMTRVeXRnOU00V09rendkemlHT3pWNmdQWGtTNk1jZ2ZERU5BMFFuRTJkTFdodTJKQ3AzS082dw?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Qiagen to Be",
@@ -58517,7 +59381,7 @@
    "sourceName": "https://news.brgbuildingsolutions.com/",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNi1LdUNPdGo1eEMtMWhjUzAxdng5SzZ0RlNLSnBQWkZIbDJ4cEhjSXAtMWp2VXZocU1BbXpxcTFBY0VEcXBIS2hZYm9nU2lUS3hMel96ZndZOEJuRnlaNF9zMGZBbzFfazhJMTRkQ1FKNGVTbW5rdWpYZk5kVkx5bF9SWG54OTN3RnlXSVhERmFyYi1hNGQ3dWNrWFJZd05zbUgweHM1am96VjRFaXViU2FvNDhmeEdiOXRNV2pTMFJWZDZwZExhSWM5djl6bktX?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Australian fund",
@@ -58613,7 +59477,7 @@
    "sourceName": "Fortune India",
    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORDFSSjNGOTljWjZnS1F4RGN2TV9jdS1PNDBwejBjc3c1cHlBYlpESExQZmh0eFEzd0VBcHNNdkVIaDFHcXowNHRyOEh2M25kSERVVDZ5bnVVdzJ4ckpQZ05EQTRLckppb0FQb3MyZjBRVnVNeFl5cFlZbTlyZDI4cGo3ZEtJamYwMFlsNlJiSUlSQ0lndVJzdF9BQzJxbTlVMG5NUGJUTWJnZXJkSkJHM3lfeWljd1ZoSmZpbFZ6eFcwcTI20gHSAUFVX3lxTE9jeTVIcUc2TWR3cU5ublVteWJtUXRIWmZ4MW1vSk9BZUdCQ0RGWUNfTmpWVm1EQnA5RlBhZktZN2VJSW9Dci1qa2hBRXBtMGlIZEI0cU83bV9PZXVFZVRfOGFCMlNhNTVFNUZpak1IYWJOVDNETExzOWhIVkprMmtBYTJQdFNyMTVtdFJSZHdUbWNHSndnMURSa19saldLX3E0R3JCcjNhamtiN2JRY21sMmxJY0lQdTN2UFRmMWZFV056ZHBRMWhFSXdLTUMzOC1Kdw?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 0
   },
   {
    "acquirer": "Nidhi Granites",
@@ -58773,7 +59637,7 @@
    "sourceName": "Cooling Post",
    "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTEpsTUdyUlNjd3FJT0JKUUZpWVA1dVJFQmhIUVllRl9vLTgwMDVsQVlpUkhIY2RtQjAzdDNxTjltVDFvMm5ZMW9RZVludDNXTk1qQXdCaUlNU251ZkY5VUpGZlo2MEpnNm5wZ29zaE11Q3Mzc3Q2VDd4czVOd0xXRnBVYw?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Unnamed bidder submits letter of intent",
@@ -59077,7 +59941,7 @@
    "sourceName": "Coverager",
    "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZNHJPLU9LV2hVY3M2bmNfc2tlMFB4X3FHZ2lhejlWcEtWRndRVmxVMHg2NVRjV1djb201VU03UHA5SnMxOTdfSl9mR2tJeUdLNkNvS1FsWWtTMm1iRjhNWUhaTWxtT1RJWUlpS2lTSGpVd3prQnl2ZzM1d25nem8?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Körber",
@@ -59109,7 +59973,7 @@
    "sourceName": "City AM",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWVtQVlWQ0pPWE1HX2sxT2VTZmNFd3NsaXRQMEctMlk1RC1wY3JyWG4yQ3hrQnVSaTJid0pIODVBMUNVS1ZVWlJWdEp1VnlhalJvSzdNZHkxMU5jSXBXZ28wYnJkczBYY1d6VW9CenRfT1lPNWszYnJkdTlQdU5ZQWFUR1NoSVJrMjNPbUZvZHlqNlVkS2dPQk1sMklXLXdlNXd6cXozdzYzNGM?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Kcell",
@@ -60357,7 +61221,7 @@
    "sourceName": "Briefs Finance",
    "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00alFYZ0RlbjMtTnhhNkppSlVlSjNuQ3lpSVQ2WEc4aWd1aEFMdHBaUnpFc0dNT1lJTVVhMWtDLW0tdndhSWVtOVNta1NBenhSV2pTWVo4MDBMM1ZicUpqVFh5LXVZSzBRcjZ4SDlvLVVKR0pTdm9sWWZtNA?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Horizon Blue Cross parent",
@@ -60917,7 +61781,7 @@
    "sourceName": "Healthcare Dive",
    "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVldLdmNoalhEeEFUQkFDZElSTzlRc3ltNDJZaFU4U0lNZzU2ZkhRbkJYNUNnSG5TQWVCdXJjMkw3RTRkdTBZRDZzaWxtbFZWUXBKSlVtSVBtc3c4WW9aYlpHWVdfRjJ1Rmg2VG5HR094dk5Qa1hEa01lTWRJXzdpYUJaWTVnZWlQYkNRQk43TDVmVVRiOVZqcW12V0J6UQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Landry's",
@@ -61861,7 +62725,7 @@
    "sourceName": "Salesforce",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNXhmdXRROEJ5N1RhZGJZU2t1WG52UWRYSmZ0VDNmZmFmNWtDRHlqcC1Ha2RNbW1RVkdQb2w3eFhQcXRIcXVxaUs2bHZOVzhEeWZZNWNsNEEtdUZJb29fODllOTQ4S1RiSThzOEN2a2VuUGQ3dTJFOUlycUpwNWpjWExYRVhSN2tXUHNmbG5QVF81MWNYVHJ3cTRfYjRCRmhzam1lM0lwYkhQMnJBZkFRNk1qYw?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Maximus",
@@ -65317,7 +66181,7 @@
    "sourceName": "WANE 15",
    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNTRxYk9nVnR4aUp2SjdIMjVtVFo4aWZDYWF2b2tBWFdHaWM2eTZRN3Y2NTN1NWl5YzNvVmFxaHFYa3hUTzl2dG4tQmQ1cGJKQ3FGcjFqQWxzak44STVhUUNLSEdUbHNJOGtONWRVSmtxTDlydFFSUFFITmFKS180S1lhUFJUR09xQ1hGQkZNV3hFYTh4YlQxLWJiVFlRY2RpQWtOQnJsNlQyQS13UmhJ0gG0AUFVX3lxTFBoTkF0UXNvWEU5S2Uxa3E3cE9sREo4RGZEUnNydDdza2liNUUtd0N2MTJCT1gxeXJlTTBSUk5KcU9ybEZEc0MwRUdOVVhUbmN1MG10d0F3TVcwV09xckhuLUFKS0Z6NG5GYzJyWXdGTWNBc2pla0JWa1RhaG9xMUhsbHdaNHFPak90d3F4MkpYZElCQVdPQzYwMHBTb2Fud1Q3U0VWenJfUzUzYmlaY2ZUaktpbQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Arity",
@@ -69525,7 +70389,7 @@
    "sourceName": "PR Newswire",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR0ptR1dRaHk4aE1fWi11T2YyR0xQZS1XYl9sbDF3NDdLMS00bmJJaVJfV3ZlN0hIc3BSdGdGVkVwcVhZQ3pQME1Sd1lNWUZFMS1oSHFaNldYVGd5RlFVZU5DTG44WF8xazE2YkZlekVWMl9aVFZmX25GWlF4MDNfYTZvSW1fc3hkTEFxMU50WkVqVm9uSHl2OFZKYjdreDlrUkF3aXFMdnRyMGJaX0FiU20wMGF1dlhKTHhhc3VIVE5nOEhmWDZ3d1JSbVNRQzNsaGdn?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 1
   },
   {
    "acquirer": "University of Utah Health Receives Board Approval",
@@ -76373,7 +77237,7 @@
    "sourceName": "Yahoo Finance",
    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcmpaUHVDLVY1YndoZ1lINU1uakZ2OWlabzVjVGtQVnBhZEFmQkIwczFjTFdHNWZhTUJqbTJubXdhd1hJX0oxVHNBQ0lsM3hpZGhTNnFoTm00aHV6ZDRGT2N4RG80UUxOTWR0U2JaOEwxTFJKaXFGQzRqdUZ5UE92NnV0N0x4OXRGOVhRUjB2aGp1ZkFvZU1aNVRGVzJzbjQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 2
   },
   {
    "acquirer": "CD&R, McKesson",
@@ -89429,7 +90293,7 @@
    "sourceName": "National Technology News",
    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNkp0LWhBRUlXY3JKM08tZTRONndBY0czMHJHV01ua1pibHAzZElVRWNkbzlKMl9PSXVTSHN0MU56ZU5keVdfWTJfN1owMFhQSzBXUkxSQjVDdlJkRWVSOVVrLXBDWDBaMUV6cW02YlRNeW02djdvSlJSdHdoajlaMElDQUVGdmxJNlpxazB5ZHUzbm9WX0E?oc=5",
    "feed": "Google News",
-   "alsoReported": 4
+   "alsoReported": 7
   },
   {
    "acquirer": "HCLTech",
@@ -107653,7 +108517,7 @@
    "sourceName": "bestmediainfo.com",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV2hWVGxpajE4LWJNd0NtX1RWbTZuN1JFQUtWTHk3VDlOS3FiUjYzRm5UZXFjbjJtVHl6VzZ2b0lHSUxKNkcydFVrWmRyS2t5eTM5Ry0tcTVELUFzcjdqZ1h5TFRmWjdaTzRSYXNtcjFMTnh3MktKdFVtTHFzVmNmVTl2REY0cXM0RkdjOC03WXJ5b3VnMF9MVl9fTjBHbFVmQTAyRTJyUmwyNHJ2TEJxQWwwYTc0T1BMbWJteG1GVnVaNFJVaXdSYkpOM1ZXZlNHMWZGZm530gHWAUFVX3lxTE9XaFZUbGlqMTgtYk13Q21fVFZtNm43UkVBS1ZMeTdUOU5LcWJSNjNGblRlcWNuMm1UeXpXNnZvSUdJTEo2RzJ0VWtaZHJLa3l5MzlHLS1xNUQtQXNyN2pnWHlMVGZaN1pPNFJhc21yMUxOeHcyS0p0VW1McXNWY2ZVOXZERjRxczRGR2M4LTdZcnlvdWcwX0xWX19OMEdsVWZBMDJFMnJSbDI0cnZMQnFBbDBhNzRPUExtYm14bUZWdVo0UlVpd1JiSk4zVldmU0cxZkZmbnc?oc=5",
    "feed": "Google News",
-   "alsoReported": 4
+   "alsoReported": 5
   },
   {
    "acquirer": "Spinnova Launches Bid",
@@ -108933,7 +109797,7 @@
    "sourceName": "Securities.io",
    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS3BuUXFyenpPaG12SDNfN1VtcWdHR1hRNTk3VVBrdGxrajNyX3VRa3NHd1duZ2dVTUdtd1B6MUNJUkM2bHJmVk52LWt1cG53MXotYXNmZ2VpV1JyZ1ZPNHVnYWVYZzdCZ3A5TzllZGhvYVE2SUoya0oySzBua0liZGwwbjZBZmRqd0dLQXBSVmNmQllzb19pb1pn?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Share India",
@@ -112249,7 +113113,7 @@
   },
   {
    "acquirer": "Harbour Air",
-   "target": "Pacific Coastal Airlines",
+   "target": "Pacific Coastal",
    "dealValue": null,
    "valueUsdM": null,
    "announcedDate": "2026-09-15",
@@ -112261,7 +113125,7 @@
    "sourceName": "Airways Magazine",
    "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTkF1UXN6b3BFYXVtTVFKZXpNa0V1QUdnQUN0a3NvVGRNOFNMNndrTVdWdU85T0RQQkZKWjN6ODVUQk5ySzZmeTFwRGRaSW4zWXJoUHE5bk9NMThVNWY3SjFxZk0wblpiVVFMSUtnWGJXcXhUTnl0WnRsSzJGSjB5cXJaa2s1WnM?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "OpenBet",
@@ -119957,7 +120821,7 @@
    "sourceName": "TradingView",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTHZhQ015WDV3OXdGeDFPSVRtcWQ3UUpjU0UwVWd0WWJUUGRuNGo4M1ZJX05HWkl3RWQ0dTAtNXZjaUp5TVFrZUtHTXlEaWFCTERJRk1iYzRqd21tMHl3MkJNLTBUNVp6cjRlTkRpeC1idzdtTDZNc2NCZ0VVUjZIcVdBZ19ta05OZFV3emMtWVdXTEZvbF9yOXFYSnlTUkpNd0RQS0ZjbTdNMWVwNVg5a1JFbVNtVkY3bkhNbmdDVEo2SzU4NVhuNk1ZS2xhVzl1S3pCX0dFY3hpTG0xNmVrX2JUWEppazdXM2hIZXgyREVuelBkS3c?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 1
   },
   {
    "acquirer": "Birchtech reaches",
@@ -124181,7 +125045,7 @@
    "sourceName": "ch-aviation",
    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZWJFSnpzQU9ZakpqeHBzV3hKQzhLczRtR0QwdDZrUUFTWnVSa0ZfbTNVT0NNaHc5RWZrbmhNb1hqbWszT3NQdVpaZUZ5T3VtQ3hoWnRLNHpoSEQyVXlTQ2JtU1pMUENHeGJObEVkNjMyejlwenBCeVh1NnVrdXRINldsQ1MwdmdZYW5ONnh4UmM1QXVHRlhMNHlOU3pyc2s?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Jets",
@@ -162997,7 +163861,7 @@
    "sourceName": "GuruFocus",
    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUDdvWnI2dXNKeDBMWUM3eDlrM25FVjI0eklpSU94ZFBkb0hVSnRrX2Vmc2tfLWY2ZFg5bVU0YkwxRTZlQWJ6N0xDZDloZnFDd2wwb29VMGJfZERWTHh2U1dHcG1ESnRxd1lNMDVPa3FhZm1NTkxyUjQ4Q1FkQUlpTTFabUZodEY0Q3otYy0yVFNnRTYzODZZdXk4RW5NRzg?oc=5",
    "feed": "Google News",
-   "alsoReported": 4
+   "alsoReported": 2
   },
   {
    "acquirer": "Solairus",
@@ -168597,7 +169461,7 @@
    "sourceName": "WSJ",
    "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWF84SFNmZXoyQW42SmY2N05KSWxNeURWeWM4NlFZRnlmTk03dXcyRXRkT0E3UjhQMmloeV8yQ1hySzdKVV9oLXRKSWs0d1Y3OUctaGowdkNDTVdBZjhSZHBXcUdvUGd3OEQwOFJVWUs2aGZKdm1RT3J0M2k4a3d1TGItZ0tvZ1RxMlg5S3o4X0YwbXJZbGZzR0MzRGRucHIyNWRFYW04NEJRZVRC?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "KKR",
@@ -168645,7 +169509,7 @@
    "sourceName": "U.S. News - Money",
    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQlJoN3dkZzRjWGkyQzRFbWUzRnlCUHczbUZJQnRzN0NrRDJxUXkyZjB1cGVrR1dOMXIxeWN6ZV9uRzZ5V01peE94QXlGZHpkalNuMDhJY1M0RU1GZGV3OFUzVU1lWGViREY1Rl9wWm8xQ29lVkF4eWNsaVNfM0NJZFVaWjdsRWdnYk9yYmstYVJCbVU5MWp0WnVIb203Y1o1dHVkejVRVDhSdktPWUtBQkp4dGNxQ0hXY18wXw?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 1
   },
   {
    "acquirer": "Integer Holdings to Be",
@@ -168709,7 +169573,7 @@
    "sourceName": "marketscreener.com",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUUFhZDJOTklmVl9JNFdVTmg1MURGdzFreE9ZazVReHIxVVpiME1LclE1TXFlN0lZdDFwRzBpUkpFZ0JJeVo0SGEwTXdSMmpuMURzMWZZNnhXWGE2WkZuOWdPNVFxVXJxeDhUT0xoOEMyRlJlV25NclR6M3lvYjBuVElKVXBvYXpBaTluOXp4dU5pNlhHOVQxMlhCaWxVY2I3QkdrYUpLU084aXRJOU94N0RQUGVkNFMtZjhMdGJRWXpCM0pTLUZxQ2UyR0Etb1I0MEN3UHNsRXNiTEVuVXNlS0ZWSQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 3
+   "alsoReported": 2
   },
   {
    "acquirer": "q.beyond",
@@ -186165,7 +187029,7 @@
    "sourceName": "ESG News",
    "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93SVFEbVkyRkpTekE4NDFLTm5QWUFLUzlBc0NpbjFBRmVqazBJcElpcmVKUDhGRW00TTJpU1BfYlh2MFJsbE5Yal9oZ1VlbTRSUmtoaVIyTkVmYVJLNHoxZWxsNFVWUVh1bVFfX3JXYVZZVHY4RHc?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "NOVAGOLD Resources",
@@ -195013,7 +195877,7 @@
    "sourceName": "BusinessLine",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcWtKd1VFcEtPUDM5dzJ2RTZjajRXdjBiRmRYdTRSWHdUM3N5QUdIV0dEdWhaODRraDZveTg2Xzdja2VlalF6dU95eC1sU1VrQTZEUFBCTnV6TmthUnBydXA4UmRUckxsMjNZZTg5LWFLMGZFTGxPZVNtVFljSUZUa2dGWlB5YmxLOEJIT3ZIeWxvZ3h2NHpYRGhuV3N4SVFUczVON2tIcnkwZzJzSmNpb1RNUDdNZHlVVEplWE9iTW1Gc0V0Z2xIckpyQlV1ZHNwZGFn0gHaAUFVX3lxTFB1UGJ0YUdLejVNOERMaTVGRlFFRU1URGF0MkZRTWh5ZUc2LUU2NG9yYnFuSUdzN3NpcTBIQUcteHAwVTF5ZHBFdVFtU0lmQXlhMEh0aEhlVGVtV0Vyb2otYVhhRGxzMG1mVEpZR2JRZlRIRVNMRzgxWTZVN0t2a2hYV0VPY09hbFpGTkpjclJzUFgyRVBVMnBxTnRGamE1N0NCZS1wS0FmNm10N2sxWjlGLXVld1JTbm85U0FPQUlIZHJYVGphSjJCcUlCa0pjSVYyN1ByYk9mVVVn?oc=5",
    "feed": "Google News",
-   "alsoReported": 7
+   "alsoReported": 5
   },
   {
    "acquirer": "ITC Infotech",
@@ -204325,7 +205189,7 @@
    "sourceName": "scanx.trade",
    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS1JCUTVyQUNLVS1RclpUYzhvbks0bHlVeTRJbHZybmQ1cjd3NVZwbVRDcTgxZXlfVkNRX2l1VkZXLWhwcHJVTWl1a3NUaFNwbW5VNVhKcVpLei1KcDhkYzJqTW9ubHYtdzBnT3NCTDdYdVVXLVhlbVE1ZUM2Wi1VQmdsNmEyenFjOEY2ZVh0d2ktUFFac1pBamZLV0xxdjZnemEwQ0xwaE9wWkU4SkwyUU9n?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Foreign Companies Need RBI Approval",
@@ -212069,7 +212933,7 @@
    "sourceName": "Dalal Street Investment Journal",
    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdTRmOXBxUG9CbFg2R0RaSURJemlDYkZISTMtT00tTlRjNWtjazFmLVoyMmxhYkx1ZjF0MEk2Z2JMb00tZWRqQXFTT3hzcFRaV2owamVzRVhYVmhKWlVQNndyV2pad3paMkQxVmVWeG5DUE5BLTlQUm1DSU11a3JBTGZ0UlB0eExhd1hXNERzNzI3WDRlZ3lNS2ZMSGlYOGFpOENDX2pidU9NblJrR1QwZ0NSNVRWNURTbW5rQw?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 2
   },
   {
    "acquirer": "EXL",
@@ -213813,7 +214677,7 @@
    "sourceName": "Indiatimes",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcmFkVEhWeWxTU04xdUh2QkhJYXBPUklJaHdzZmVWY1BMMzNxdmNiNGR1QW02NTZQM3BfTjJjV2pxbUpOWnpwOURPMlVRWVYwVWpCNHRTeVh3VDFERVcxemE3S0R6ZlJybjZkSDc1dHcySzgzN21SV0xVV3dOamhxQURUUU01am5Ka3hLeWhsY3pJaFZVYXJlS09JNTM0eWZxeVhGOFJpbW41UWtZSHdxdzc2MVh2TEtHRGp6T3lzNENlUEVQQ21LOVJjeDN6U2hYMDNvZlhnUGR4TThHbkdlUnFPRGRaZXNwd1hBS0hzaGpSTVpiYU8ybzR0RDkyanBraHc?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "CRH",
@@ -215125,7 +215989,7 @@
    "sourceName": "GovCon Wire",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzN1U0T1g5X0xrQ3J5Z0stWnBqMUZ1Tjc4OHV3TlNyWTd5X3V2Y1ZHRXZES2pFanJWV1NmZ204MVBEYVR5SHp2VU9iQzgwMEVNdFdqT210THg4NlBtVVRweW9pZ25UcWdNZ2xrTUhLT090ZWNSQ3NEbU13?oc=5",
    "feed": "Google News",
-   "alsoReported": 8
+   "alsoReported": 7
   },
   {
    "acquirer": "MDA Space announces definitive agreement",
@@ -221781,7 +222645,7 @@
    "sourceName": "Yahoo Finance",
    "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSWtnOWJnb055TUswY1lJS3dGaVlES2ZvYmdNSURUSk9JREhZTEJDUnRMWjhPalBVWk5haWszOVNlYVBTZmZHSk4xUHRNMlYwOHhpWDZUY3JvZGViY1EtM3dMZ2xRNXVuT281Yk12YnhIelByTUk0YTdCMWVWd2ptaTNmeDRjYXFlM2dmSXN4c043T1BVQ2hZ?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Salesforce",
@@ -232293,7 +233157,7 @@
    "sourceName": "ABF Journal",
    "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOTlppQ1RfN2FyZEx4b01IVHF0REFILUpaa056SnBQbzVWa00xTEVrc3lkLTkxNUhWbThsenM4UVpDVFBHSjVSRGt6UjlmNzIzYkpSN0pjXzI1SU5sZWhLcEJGMEtRcGxSbElleFVvU2M2Zw?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "CoStar Group",
@@ -263701,7 +264565,7 @@
    "sourceName": "Business Standard",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObmtmazd1YUtqWGpDZndRRG5RVGdPWHJwWS1zVGVpd3d2VUMxaVgwSFJKOWxjbnF4MjBFVDl5THpVc1FhaXpYNlRzSUFPOHlyQ1piamN2aXl3WV9PSDVIR3VaRm5BMTB0Y3VGNEJnOHludjVEaV9zQ3NKbmY0RjFTNkZ5bDhidGQyOUxtc1V5djU3Xzl0Z1dxV19wVmN0Vm1HY2NPX2ZSUFZfcGhZdzFFY21hX2Z1MWZWX3ZPOGE2ZXh2Sk04NVIxak9YbWc4LWJnLUpoa3hERdIB3AFBVV95cUxQMWIwRGtpa0FMYzZSNHc4TDVqRU5DX3dQNDFjX09aMjE2Z0hDYk5XaVd3RHNiMERxLV9WV0RONkp4U3FQNTFLZENaWk81cFVpeGdwN2RBend4Y0lfN2NMZVBHajN6dmFEcDQzeVRVbDF5STc1ZVJtcUt3c2tjZmRmQktHb1p5OGFSdndLSHg5OGNETlFMQVYtVjRVRUp0M1R2ZHV2cWdVS0g1T21SeWlTU0VaTXJhV0lpcVdDMVpTNUltdlVtbFdKMWxWSW1GQVE5UGNFMTMtYS1rU2t3?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Indriya",
@@ -275653,7 +276517,7 @@
    "sourceName": "TradingView",
    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbWlVMVBpLTRzTGdKaUt2QVZfdS05bWZMaW1ad0pIUmZiUjMxbndXeUYwZzBpMm9rekc2dE9Vb3QxWVpnQXp2dWZjQ0pRWjU1TUJ2YlBiQXQzX2lCdk8wQ2wycnl3UkY4TllDdTJ6MUJRRFJEaUhEcV9OcU1BYnpCdU41R2hMVlpkYm9XQWIzcWRmX2RiU0JfX1BJa3l2WHA1TTJSNTg0VTBTX3JhcDFGRXZfRjhOWm1EdWFHSVlxWFlVNTEy?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 2
   },
   {
    "acquirer": "Crescita Announces Definitive Agreement to Be",
@@ -281829,7 +282693,7 @@
    "sourceName": "The Arc Web",
    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU0Z3UzVYVlpYZFd0TlFIWnJmX3Q2WVE4anFaZkNTMHRqaUl3SmRFVWdfcWkwcjVsUnc1SVU2QUt6NjFSN1pTVDZKLU1UT1VkOHpUS0ZIQUZDY0pZNmtLd1VkbzJaeW01SzM4bjlHRWY2NkdYd0JHdm5hTDgzNmxQSnhaQXVOYkR4bUQzMFB4cmtSVWNXcXdkTms3U1NnV1o1X2htTEhMalRod29MSW5KZw?oc=5",
    "feed": "Google News",
-   "alsoReported": 11
+   "alsoReported": 10
   },
   {
    "acquirer": "Lin Bin",
@@ -287429,7 +288293,7 @@
    "sourceName": "CoStar",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeHlkdE04dWM3OFRocHNhMkhMSjNuSVMtWXBOSTR4NGhOSndIX2ZQOElpNC1jQ3Rqa2wxSEl4R19QMTZHZTJLLThPeUlYVmhxdGRfbF9TRTRlUW9ZMmNjNmtoT2FoeGczQ1dTYmI5SjdxZEhaNXFCaVdfVmVWSTRJZ3Atc3VwdEhYQWh6d0M1Y1VyM1hod08zOEFla1Z5aFk4MEFaRWFXMWRVVVVreGZHVW45czltZDJJbk4zeGJueXZKNFUxcWRBU1lxRQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Enel",
@@ -294133,7 +294997,7 @@
    "sourceName": "Yahoo Finance",
    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSTlOWjZOQ1BETzJzQXZBTS1XZUtZSGpSMkVsU0tub1Vjenprci04eGpMNDR4cXR1WFc0cV9lN2Fidl8tWV8wYXV3a2owNmhaN1FmcmE2d3o5VUpKcUZWMGJVSFJrMExHU2dCZ2hJVGQ1WHRZQ3lfY2pYalRuV3Roc1Nqek9Ld3hCRVotaVFwX2JwX1R2NzQ5TGs2UGpPRWM?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 1
   },
   {
    "acquirer": "Donaldson",
@@ -294309,7 +295173,7 @@
    "sourceName": "Logistics Management",
    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMnJYSk1xeWdLWDltTERIT2o4b0JGbGhVMkUzNTQwcDJDaFlMNHRMNHVsRm9MWHFRZUNfRlgwR0dhZWl2ZWtDRk5LcG9zN0U2QzBLMGRoRmpLYXR0eklGUTBLb25HNi1MTHdBYWVWUGFQU2JPTm5NbjM5UUtRQXZ3M3pTOHlIeXVITkszT2p2c01QMVh2dnItMWlYNFJxQjZlekMzOTdIbG0?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Investor Consortium, Including FedEx",
@@ -317301,7 +318165,7 @@
    "sourceName": "Reinsurance News",
    "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLVdzTjZfYThGN05QcFJqbGxkNTVFLXhTNWNaRXVXV1AxOTdFSlMwdjNKcndyeG9QX0lGV1lOZ2xHamg5TFRwSlVUZFliVW16LTVRQWJnb0RCMFRjWjJzM3MtQ2lqM1BjTmNRREpHa201YnM1cENxWjAtQ2Zramo1SEVSZHQ3cXpnUnpzTG9Sd2hLS1d1MFNFUFdIbw?oc=5",
    "feed": "Google News",
-   "alsoReported": 1
+   "alsoReported": 0
   },
   {
    "acquirer": "Meta",
@@ -332149,7 +333013,7 @@
    "sourceName": "Medical Product Outsourcing",
    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdzBuN2ZSTHVwMUZ0bWlKZjR3WERnTlF3dHN0NnF5N0lSanBkbkNXVHRWT0JSa2pySEI2aVYzdm1CTDlWNXNaM0I4MUstTHF4ZkFrb2ZXUG41Y0x0aVMtNHpvY3dWMzJjelJGTXdKZUpNY3dxUUJBYVV6am5rQ1dFcEFtNl9xQXpxbnduS1FrT0d4TUxFdXN2ckF4OUNiRDBm?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Apax Partners",
@@ -334597,7 +335461,7 @@
    "sourceName": "Business Wire",
    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS1FWdlJZcXBTMTQtcTZIZ3JwYTFuUEVtblVscG1EbXJja1hnTlltWTZySWNmSi0yN0JqM28xbDA3RkhoanpqX191WHZZWHBBdkxUNkVTYXpFVU5NMXc5NkV1NDZrRnVzdFV1R2ZKUzhFMlYweUVoWlU4U0VzYlVPRlBna21YWVpQNE56UXYwdy00UGlhOF9xVG4yS25pbXc3VEM2aGVSX094Y0Nub0FTRTFmXzQ?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Petrosea",
@@ -421013,7 +421877,7 @@
    "sourceName": "Innovation News Network",
    "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ2ljR2NhTmw2enZ4TXlmWkhNVzQ1Z1pIbTJZS1dIMTZremlqM2pyTVpHNmpaRm14QWxJY0dJaWFKNTkySVBUMTU1X1NRWjhFWWRmTWV5Ykc3a1BwbnYzWlk3bWNoeEttbmhOUVVLZVJ5Z0xWeE5yQ2UxOXNzMmp0c3NmYW1KTVd3cnU1ZTlnd2dWUm93RXNrYw?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Ascension",
@@ -440217,11 +441081,11 @@
   },
   {
    "acquirer": "Adani Ports",
-   "target": "Australian terminal",
+   "target": "Karanja Terminal",
    "dealValue": "$2.5B",
    "valueUsdM": 2500.0,
    "announcedDate": "2025-04-17",
-   "status": "Announced",
+   "status": "Completed",
    "dealType": "Acquisition",
    "industry": "Transport & Logistics",
    "region": "Asia-Pacific",
@@ -440229,7 +441093,7 @@
    "sourceName": "NDTV",
    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTGg3YmNzdXpCSGJmOENDdTYtODN5dGE2aDFMQlpIdTVFVHYxd21nVU9rU1lPODRUQWFrYkFIdjZhVEJsQURjOW9ZaGhRWjNpNDRoam5VRG5FUEJhV1JnR2t0akJvTVo1enNKVGhHMmlwM3ZZc0tHTzVGbzdhY0lFTVpLaUdFbUtaVC1EaWZ6T2U2Z2FQZjFXclp6eHotbXpBTDA0cUJxOHFRTFpuOVlmMNIBuAFBVV95cUxPNkVFazdWYzdZX0lGNnN3ay0xcmxxem5icHFUeFpjN0k4Y0RuU2M0Y2N6OGhzZE4zbVc0aDQ1S29ETVloMG9kcGxmTlNSMjNuLVc4RG96bnhwd2ZuTWcyeWU3bmdYNC1FSFlQdmtiUDFONDhSY1hTUTAwNTJ5NDVXUXBaLWF6NmJOdFlzY3NEbEJxYldZMU9RMXF2cjBQWm5tNm1nai1PYXlJZ0hZYnd2dmpjR0RwVXpx?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 6
   },
   {
    "acquirer": "Tishman Speyer",
@@ -465013,7 +465877,7 @@
    "sourceName": "Yahoo Finance",
    "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRmNqSVc3U2VieVNCcDBFV3RDWjFuZUduMVJYSmRqZWszbWpFakx2d2dsYWJRT1VxN1V6OGM5X0VvbjBWS2I1NmZHWHlJdGN2OTA5c24xV0ZEOWM2MDNuRjBQRmgtenM5cFh1NldPLUFkSlBFX29LLXFEWFU2YlF5TTZaVGtIbjlXdHh6SmlKY0RtNkhndEdhVw?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 3
   },
   {
    "acquirer": "Asbury Automotive Group",
@@ -515272,8 +516136,8 @@
    "alsoReported": 0
   },
   {
-   "acquirer": "Kinterra Capital Affiliate",
-   "target": "Nevada Copper’s Open Pit and Underground Copper Projects",
+   "acquirer": "Kinterra",
+   "target": "Nevada Copper’s Pumpkin Hollow Copper Project",
    "dealValue": null,
    "valueUsdM": null,
    "announcedDate": "2024-10-09",
@@ -515285,7 +516149,7 @@
    "sourceName": "Business Wire",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcER3b2dURVJLZUpCQ1k0bnZfNUNmU21BQTVZY0xXdGw1ckprV2tLTDZ1a0I1VDA2dVFYSk5aRXVuZlUxaXR6ZjNQQVptSWhYNkViYk5JdU9QM1VXZHZ0TjlMSGVaUkNDVWVzd2pSTXo5V21weXRFT1dxQXNHTi10dUNsT0hBOXBURi10bEg2NERCcHBWTGd3UzM2UmZQaEYwV2J6YkctbGVIbFVNMjVtaEpCNWc4ZjFwdGxaRXl4TDNEa0hrRlJSbURXdF80YTR4ekVnVWVOU3oycmU0QzJvWEV6N0ZTT0l5NTc0dzh6X3hGckRVZ2hZ?oc=5",
    "feed": "Google News",
-   "alsoReported": 0
+   "alsoReported": 1
   },
   {
    "acquirer": "Lesha Bank",
@@ -540645,7 +541509,7 @@
    "sourceName": "Elite Agent",
    "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NdDdtOTUwM1dFWGlZd1pwZGdBb0NhUzJhbzE3SEl2ejFvd1BSM0xsdE5ObW83Y1g5cF83cG5hYVdIVHp5NGlLOWNraE5Xcll2REFXckRvd2hVdzBOTU5SMUZ5UVR0T1JXR25GSWNQRXltdlk?oc=5",
    "feed": "Google News",
-   "alsoReported": 2
+   "alsoReported": 1
   },
   {
    "acquirer": "Tata Power",
@@ -542997,7 +543861,7 @@
    "sourceName": "Moneycontrol.com",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNWxMY2xJSndadUw2SFJHUnVEcUtWM283SmxsQVdGSnd1M3N6ZDRQeGU0ckxKSUlIc2sya2JxS3hFd1VmT0NxOE4zZEJPdXgxeHd6RVFJLUp4S2FkVzZiZ1pRUlktei1LTTNHSFZYTFdYd0IzUkJQRE01X1FSekxHVjNDeTJSeEprdUhlQ0YyQ2dyNUloWGVuRXVkZWFiXzRfcGNNVkdpc2M5OV9pM25VYUdidFNpcmxUanB3bDVTLUt0TjhjODJrVTN5OWROOGtTUjVVREhpUnVIRVlsWUdR0gHkAUFVX3lxTFBTaWtkYlF2QWpFZ1k2Y296STV1ZmlsNDYza01ydmp5c3FPMlVSSFZBcHVQNVpacUpVN0JQUk5NbEVFVVFWVlUwVWJRQnUtZnFMYXAySzJ6WHd6WU16NndVblhIbElHMTFMTjVETEdYMThyemY1dFlfUDg5VmFjTm9qR0hzeVA1cXR0RWpXYjVKc0MwdjhCMUkzam5rdzhYeWt6dUhOektSbm5VcXI1SEdxOHlFSlNGNU9Fdk9JTTBxLTUwMktJeWtjR3VSLXY0aUpwOTVJNVRWeUU4cDRMcmlhTnJWYg?oc=5",
    "feed": "Google News",
-   "alsoReported": 3
+   "alsoReported": 4
   },
   {
    "acquirer": "Kylian Mbappe",
